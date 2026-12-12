@@ -1,0 +1,57 @@
+{"type": "lesson", "lesson_id": "T0_01", "text": "Subject: Computer Components\nTitle: Introduction to Computer Components\nObjectives: Understand what a computer is Identify the major components of a computer Understand the basic purpose of each component"}
+{"type": "concept", "lesson_id": "T0_01", "text": "Concept: CPU\nDescription: The CPU processes instructions and performs calculations."}
+{"type": "concept", "lesson_id": "T0_01", "text": "Concept: RAM\nDescription: RAM temporarily stores data and programs that are currently being used."}
+{"type": "concept", "lesson_id": "T0_01", "text": "Concept: Storage\nDescription: Storage keeps data and programs for long-term use."}
+{"type": "concept", "lesson_id": "T0_01", "text": "Concept: Input\nDescription: Input devices allow users to provide information to a computer."}
+{"type": "concept", "lesson_id": "T0_01", "text": "Concept: Output\nDescription: Output devices present information produced by a computer."}
+{"type": "example", "lesson_id": "T0_01", "text": "Concept: CPU\nExamples: Intel Core, AMD Ryzen"}
+{"type": "example", "lesson_id": "T0_01", "text": "Concept: RAM\nExamples: 8 GB RAM, 16 GB RAM"}
+{"type": "example", "lesson_id": "T0_01", "text": "Concept: Storage\nExamples: SSD, HDD"}
+{"type": "example", "lesson_id": "T0_01", "text": "Concept: Input\nExamples: Keyboard, Mouse, Microphone"}
+{"type": "example", "lesson_id": "T0_01", "text": "Concept: Output\nExamples: Monitor, Speaker, Printer"}
+{"type": "practice", "lesson_id": "T0_01", "text": "Question: What does CPU stand for?\nAnswer: Central Processing Unit"}
+{"type": "practice", "lesson_id": "T0_01", "text": "Question: What is the main purpose of RAM?\nAnswer: To temporarily store data and programs currently being used."}
+{"type": "practice", "lesson_id": "T0_01", "text": "Question: Give two examples of storage devices.\nAnswer: SSD and HDD"}
+{"type": "lesson", "lesson_id": "T0_02", "text": "Subject: CPU\nTitle: Understanding the Central Processing Unit\nObjectives: Understand what a CPU is Understand the basic role of a CPU Identify the main functional parts of a CPU Understand the difference between CPU cores and clock speed Understand the basic CPU instruction cycle"}
+{"type": "concept", "lesson_id": "T0_02", "text": "Concept: CPU\nDescription: The Central Processing Unit is the main processing component of a computer. It executes instructions and performs calculations."}
+{"type": "concept", "lesson_id": "T0_02", "text": "Concept: CPU Core\nDescription: A CPU core is an individual processing unit inside a CPU. Multiple cores allow a CPU to work on multiple tasks concurrently."}
+{"type": "concept", "lesson_id": "T0_02", "text": "Concept: Control Unit\nDescription: The Control Unit coordinates the execution of instructions and controls the flow of data inside the processor."}
+{"type": "concept", "lesson_id": "T0_02", "text": "Concept: Arithmetic Logic Unit\nDescription: The Arithmetic Logic Unit performs arithmetic operations and logical comparisons."}
+{"type": "concept", "lesson_id": "T0_02", "text": "Concept: CPU Registers\nDescription: Registers are very small and fast storage locations inside the CPU used to temporarily hold data, instructions, and intermediate results."}
+{"type": "concept", "lesson_id": "T0_02", "text": "Concept: Clock Speed\nDescription: Clock speed represents the frequency at which a CPU clock operates and is commonly expressed in gigahertz (GHz)."}
+{"type": "concept", "lesson_id": "T0_02", "text": "Concept: Instruction Cycle\nDescription: The instruction cycle is the basic sequence in which a CPU fetches an instruction, decodes it, and executes it."}
+{"type": "example", "lesson_id": "T0_02", "text": "Concept: CPU Core\nExamples: Dual-core CPU, Quad-core CPU, Eight-core CPU"}
+{"type": "example", "lesson_id": "T0_02", "text": "Concept: Arithmetic Logic Unit\nExamples: Addition, Subtraction, Comparison"}
+{"type": "example", "lesson_id": "T0_02", "text": "Concept: CPU Registers\nExamples: Instruction Register, Program Counter"}
+{"type": "example", "lesson_id": "T0_02", "text": "Concept: Clock Speed\nExamples: 2.5 GHz, 3.2 GHz, 4.0 GHz"}
+{"type": "practice", "lesson_id": "T0_02", "text": "Question: What does CPU stand for?\nAnswer: Central Processing Unit"}
+{"type": "practice", "lesson_id": "T0_02", "text": "Question: What is the main job of a CPU?\nAnswer: To execute instructions and perform calculations."}
+{"type": "practice", "lesson_id": "T0_02", "text": "Question: What does the ALU do?\nAnswer: It performs arithmetic operations and logical comparisons."}
+{"type": "practice", "lesson_id": "T0_02", "text": "Question: What is a CPU core?\nAnswer: A CPU core is an individual processing unit inside a CPU."}
+{"type": "practice", "lesson_id": "T0_02", "text": "Question: What are the basic steps of the instruction cycle?\nAnswer: Fetch, decode, and execute."}
+{"type": "lesson", "lesson_id": "T0_03", "text": "Subject: RAM\nTitle: Understanding Random Access Memory\nObjectives: Understand what RAM is Understand why computers use RAM Understand the difference between RAM and storage Understand RAM capacity Understand the basic relationship between RAM and running programs"}
+{"type": "concept", "lesson_id": "T0_03", "text": "Concept: RAM\nDescription: Random Access Memory is temporary working memory used by a computer to store data and program instructions that are currently being used."}
+{"type": "concept", "lesson_id": "T0_03", "text": "Concept: Volatile Memory\nDescription: Volatile memory loses its stored data when electrical power is removed. RAM is a type of volatile memory."}
+{"type": "concept", "lesson_id": "T0_03", "text": "Concept: RAM Capacity\nDescription: RAM capacity describes how much data can be held in RAM at one time and is commonly measured in gigabytes (GB)."}
+{"type": "concept", "lesson_id": "T0_03", "text": "Concept: RAM and Running Programs\nDescription: When a program runs, the operating system loads relevant program data and instructions into RAM so the CPU can access them quickly."}
+{"type": "concept", "lesson_id": "T0_03", "text": "Concept: RAM and Storage\nDescription: RAM is temporary working memory, while SSDs and HDDs provide persistent storage for data and programs."}
+{"type": "example", "lesson_id": "T0_03", "text": "Concept: RAM Capacity\nExamples: 4 GB RAM, 8 GB RAM, 16 GB RAM, 32 GB RAM"}
+{"type": "example", "lesson_id": "T0_03", "text": "Concept: Volatile Memory\nExamples: RAM loses its active contents when the computer is powered off."}
+{"type": "example", "lesson_id": "T0_03", "text": "Concept: RAM and Running Programs\nExamples: Opening a web browser uses RAM., Running a code editor uses RAM., Playing a game uses RAM."}
+{"type": "practice", "lesson_id": "T0_03", "text": "Question: What does RAM stand for?\nAnswer: Random Access Memory"}
+{"type": "practice", "lesson_id": "T0_03", "text": "Question: Is RAM temporary or permanent memory?\nAnswer: RAM is temporary memory."}
+{"type": "practice", "lesson_id": "T0_03", "text": "Question: What happens to data stored in RAM when power is removed?\nAnswer: The data in RAM is lost because RAM is volatile memory."}
+{"type": "practice", "lesson_id": "T0_03", "text": "Question: What unit is commonly used to describe RAM capacity?\nAnswer: Gigabytes (GB)"}
+{"type": "practice", "lesson_id": "T0_03", "text": "Question: What is the main difference between RAM and storage?\nAnswer: RAM is temporary working memory, while storage keeps data persistently."}
+{"type": "example", "lesson_id": "T0_01", "text": "CPU: Intel Core and AMD Ryzen."}
+{"type": "example", "lesson_id": "T0_01", "text": "RAM: 8 GB RAM and 16 GB RAM."}
+{"type": "example", "lesson_id": "T0_01", "text": "Storage: SSD and HDD."}
+{"type": "example", "lesson_id": "T0_01", "text": "Input: Keyboard, Mouse and Microphone."}
+{"type": "example", "lesson_id": "T0_01", "text": "Output: Monitor, Speaker and Printer."}
+{"type": "example", "lesson_id": "T0_02", "text": "CPU Core: Dual-core CPU, Quad-core CPU and Eight-core CPU."}
+{"type": "example", "lesson_id": "T0_02", "text": "Arithmetic Logic Unit: Addition, Subtraction and Comparison."}
+{"type": "example", "lesson_id": "T0_02", "text": "CPU Registers: Instruction Register and Program Counter."}
+{"type": "example", "lesson_id": "T0_02", "text": "Clock Speed: 2.5 GHz, 3.2 GHz and 4.0 GHz."}
+{"type": "example", "lesson_id": "T0_03", "text": "RAM Capacity: 4 GB RAM, 8 GB RAM, 16 GB RAM and 32 GB RAM."}
+{"type": "example", "lesson_id": "T0_03", "text": "Volatile Memory: RAM loses its active contents when the computer is powered off."}
+{"type": "example", "lesson_id": "T0_03", "text": "RAM and Running Programs: Opening a web browser uses RAM. Running a code editor uses RAM. Playing a game uses RAM."}

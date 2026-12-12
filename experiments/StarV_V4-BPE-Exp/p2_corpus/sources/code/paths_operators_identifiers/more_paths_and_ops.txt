@@ -1,0 +1,60 @@
+D:\StarV\Workspace\lexer\v4_adapter.py /opt/starv/env/bin/pytest \\srv-data\corpus\p2_raw\english.jsonl https://docs.python.org/3.12/library/tokenize.html
+C:\Program Files\Python312\Lib\site-packages\pygments\lexers\sql.py /usr/lib/python3/dist-packages \\nas-01\builds\v4\vocab.json https://sqlite.org/lang_corefunc.html
+tensor_state.grad_norm <= 1.0 && optimizer_config.weight_decay == 0.015 !== zero_grad_flag
+device_map.cpu_threads >>= 1 <<= prefetch_depth || runtime_mode === offline_strict
+/var/backups/manifest_2026_12_10.sha256 C:\Users\Admin\Desktop\exports\batch_04.csv \\files02\research\p2\tamil_clean.jsonl https://www.rfc-editor.org/rfc/rfc8259
+tokenizer_metrics.tamil_fertility <= 3.2 && tokenizer_metrics.tanglish_fertility <= 2.3 -> status_code == PASS
+memory_store.atomic_replace_path += temp_suffix_len *= retry_backoff_ms :: AtomicWriter
+/home/ml/datasets/open_code/c_headers.txt C:\Repos\StarV\experiments\StarV_V4-BPE-Exp\manifests\p1_environment_lock.json \\repo-nas\mirrors\python_docs\index.html
+http://localhost:8000/api/learning/knowledge-graph https://127.0.0.1:8443/health?detail=full ftp://open.example.org/pub/spec.json
+pipeline_gate.p2_prose_words += batch_word_delta -= excluded_word_count !== negative_total
+C:\Temp\staging\split_train.jsonl /tmp/staging/split_val.jsonl \\cluster03\splits\split_test.jsonl https://example.org/specs/v4/splits.html
+lexer_offset.start_idx <= lexer_offset.end_idx && reconstructed_text === source_text :: OffsetInvariant
+graph_engine.add_edge_pair += incoming_count /= total_nodes_count ** 2 // normalization_factor
+/etc/nginx/conf.d/starv_proxy.conf C:\Users\Lenovo\configs\runtime_settings.toml \\backup-gw\snapshots\checkpoint_v7_5.sha256
+merge_table.pair_frequency >= min_freq_cutoff && byte_vocab.utf8_coverage === 1.0000 -> lossless_encode
+https://docs.oracle.com/en/java/javase/21/docs/api/ /usr/share/doc/sqlite3/copyright C:\Java\jdk-21\bin\javac.exe
+camelCaseHelper + snake_case_helper * PascalCaseBuilder / dotted.namespace.resolver - array_buffer[index_ptr]
+hash_ring.primary_shard <<= 4 >>= replica_offset |= active_mask ^= parity_bit
+/proc/cpuinfo /sys/class/thermal/thermal_zone0/temp \\win-host\metrics\power_watts.json C:\Telemetry\gpu_idle.csv
+query_sanitizer.strip_prefixes -> repaired_query.token_list !== raw_unverified_html :: UnknownThinking
+D:\Datasets\OpenScience\astronomy_notes.txt /srv/corpora/public_domain/physics_01.txt \\storage05\clean\verified_ids.txt
+https://en.wikipedia.org/w/api.php?action=query&format=json&utf8=1 https://ta.wikipedia.org/w/api.php?action=query&format=json
+checkpoint_loader.weights_only === true && unsafe_pickle_flag == false -> safe_deserialization_only
+C:\Windows\System32\cmd.exe /bin/bash /usr/bin/pwsh \\devserver\scripts\run_checks.ps1
+vocab_slot.unused_upper_idx >= 150000 && vocab_slot.index < 250000 !== collision_detected
+stream_encoder.padding_id == 0 && truncation_limit <= context_length -> batch_tensor.shape_valid
+/mnt/nvme0/checkpoints/experiment_bpe/tokenizer.json C:\Builds\exp\tokenizer_v1.json \\archive01\releases\exp_v1.tar.gz
+https://docs.python.org/3.12/library/unicodedata.html https://unicode.org/reports/tr15/
+total_tokens_count += document_record.lexical_count *= shard_multiplier // target_batch_size
+err_handler.retry_count <= max_retries && error_state !== fatal_corruption :: RecoveryPolicy
+/usr/local/share/ca-certificates/root.crt C:\ProgramData\StarV\certs\local.pem \\pki01\trust\chain.cer
+bpe_trainer.tie_break_order === lexicographic_pair && merge_rank >= 0 -> deterministic_merge_seq
+split_verifier.train_doc_ids != val_doc_ids && val_doc_ids !== test_doc_ids -> zero_doc_leakage
+C:\Workspace\projects\analyzer\src\offsets.cpp /home/builder/analyzer/include/spans.hpp \\smb-nas\src\lexer_test.java
+https://semver.org/spec/v2.0.0.html https://spdx.org/licenses/PSF-2.0.html https://spdx.org/licenses/BSD-3-Clause.html
+node_counter += edge_counter -= self_loop_count ** 1 -> graph_connectivity.component_count
+/opt/monitoring/prometheus/rules.yml C:\Monitoring\alerts\disk_space.yaml \\metrics-store\tsdb\rollup.ini
+fallback_policy.missing_subset === fail_closed && status_flag !== implicit_pass -> report_valid
+byte_decoder.utf8_errors == 0 && roundtrip_match_rate === 1.0 -> lossless_roundtrip_verified
+C:\Users\StarV\logs\execution_audit_01.jsonl /var/log/starv/execution_audit_01.jsonl \\audit01\logs\execution_01.jsonl
+https://docs.python.org/3.12/library/hashlib.html https://docs.python.org/3.12/library/tempfile.html
+context_window.max_turns <= 3 && memory_payload.byte_cap <= 4000 -> bounded_prompt_budget
+/tmp/bench/latencies_ms.tsv C:\Temp\bench\throughput_tps.tsv \\lab-fs\bench\memory_mb.json
+regex_group.tamil_script === unicode_block_0b80_0bff && diacritic_join == preserved -> pretokenizer_ok
+D:\Mirror\OpenSource\toml_spec_v1.md /srv/mirror/yaml_1_2.spec \\mirror\specs\ini_syntax.txt
+accumulator.gradient_sum /= micro_batch_steps *= learning_rate_scale -> weight_update.delta
+/usr/bin/env C:\Python312\Scripts\pytest.exe \\ci-runner\tools\pyrefly.exe
+https://fastapi.tiangolo.com/reference/fastapi/ https://docs.pydantic.dev/latest/
+table_join.left_key === right_key && filter_predicate !== null -> indexed_lookup_plan
+/home/dev/workspaces/v4/lexer/contracts.py C:\Dev\workspaces\v4\lexer\adapters\python_adapter.py \\repo\v4\contracts.py
+utf8_bytes_len += encoded_bytes_count -= bos_eos_overhead -> pure_content_bytes
+C:\Repo\data_stage\raw\prose\tamil_01.jsonl /srv/data_stage/raw/code/python_01.jsonl \\nas\data_stage\raw\index.json
+https://localhost:3000/status?view=compact http://127.0.0.1:8080/api/health ftp://files.example.net/open/readme.txt
+checksum_table.entry_count === validated_records.line_count && zero_blank_lines == true -> manifest_ok
+/lib/systemd/system/worker.service C:\Windows\System32\Tasks\OfflineAudit \\dc01\policies\audit_config.xml
+tensor_slice.row_offset += vocab_chunk_size ** 1 -> shard_projection.output_logits
+graph_node.label_name !== empty_string && edge_relation_type :: GraphRelationType
+D:\Archives\CodeSamples\java_collections.java /opt/samples/cpp_containers.cpp \\repo\samples\rust_notes.txt
+https://sqlite.org/fts5.html https://www.postgresql.org/docs/current/sql-select.html
+retry_timer.jitter_ms <= max_jitter_ms && backoff_cap >= retry_timer.base_ms -> schedule_safe

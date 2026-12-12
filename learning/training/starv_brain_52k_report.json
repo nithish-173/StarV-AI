@@ -1,0 +1,198 @@
+{
+  "stage": "posttrain_natural_conversation",
+  "model_path": "ai_core\\starv_brain_52k.pt",
+  "pretrained_path": "ai_core\\starv_brain_52k_pretrained.pt",
+  "tokenizer_path": "ai_core\\starv_brain_52k_tokenizer.json",
+  "config": {
+    "vocab_size": 52000,
+    "context_length": 160,
+    "embedding_size": 160,
+    "num_layers": 4,
+    "num_heads": 4,
+    "num_kv_heads": 2,
+    "ffn_hidden_size": 448,
+    "rms_norm_eps": 1e-06,
+    "rope_theta": 10000.0,
+    "dropout": 0.06
+  },
+  "train_samples": 456,
+  "heldout_samples": 13,
+  "prompt_overlap": 0,
+  "conv_unk_tokens": "0/5444",
+  "pretrained_heldout_loss": 7.632,
+  "pretrained_heldout_ppl": 2063.18,
+  "best_heldout_loss": 6.1993,
+  "total_seconds": 206.1,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 7.1613,
+      "train_ppl": 1288.57,
+      "heldout_loss": 6.9027,
+      "heldout_ppl": 994.91,
+      "seconds": 9.9
+    },
+    {
+      "epoch": 2,
+      "train_loss": 6.3056,
+      "train_ppl": 547.66,
+      "heldout_loss": 6.4285,
+      "heldout_ppl": 619.22,
+      "seconds": 10.7
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.4725,
+      "train_ppl": 238.05,
+      "heldout_loss": 6.3234,
+      "heldout_ppl": 557.48,
+      "seconds": 11.4
+    },
+    {
+      "epoch": 4,
+      "train_loss": 4.9235,
+      "train_ppl": 137.49,
+      "heldout_loss": 6.2518,
+      "heldout_ppl": 518.94,
+      "seconds": 10.8
+    },
+    {
+      "epoch": 5,
+      "train_loss": 4.5192,
+      "train_ppl": 91.76,
+      "heldout_loss": 6.2123,
+      "heldout_ppl": 498.83,
+      "seconds": 10.9
+    },
+    {
+      "epoch": 6,
+      "train_loss": 4.1091,
+      "train_ppl": 60.89,
+      "heldout_loss": 6.2271,
+      "heldout_ppl": 506.3,
+      "seconds": 10.2
+    },
+    {
+      "epoch": 7,
+      "train_loss": 3.6845,
+      "train_ppl": 39.83,
+      "heldout_loss": 6.1993,
+      "heldout_ppl": 492.4,
+      "seconds": 11.3
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.3045,
+      "train_ppl": 27.23,
+      "heldout_loss": 6.3442,
+      "heldout_ppl": 569.19,
+      "seconds": 11.5
+    },
+    {
+      "epoch": 9,
+      "train_loss": 2.9492,
+      "train_ppl": 19.09,
+      "heldout_loss": 6.2689,
+      "heldout_ppl": 527.87,
+      "seconds": 11.6
+    },
+    {
+      "epoch": 10,
+      "train_loss": 2.628,
+      "train_ppl": 13.85,
+      "heldout_loss": 6.348,
+      "heldout_ppl": 571.38,
+      "seconds": 12.5
+    },
+    {
+      "epoch": 11,
+      "train_loss": 2.3396,
+      "train_ppl": 10.38,
+      "heldout_loss": 6.4057,
+      "heldout_ppl": 605.31,
+      "seconds": 13.2
+    },
+    {
+      "epoch": 12,
+      "train_loss": 2.0778,
+      "train_ppl": 7.99,
+      "heldout_loss": 6.4206,
+      "heldout_ppl": 614.38,
+      "seconds": 12.3
+    },
+    {
+      "epoch": 13,
+      "train_loss": 1.8864,
+      "train_ppl": 6.6,
+      "heldout_loss": 6.5976,
+      "heldout_ppl": 733.36,
+      "seconds": 11.5
+    },
+    {
+      "epoch": 14,
+      "train_loss": 1.7433,
+      "train_ppl": 5.72,
+      "heldout_loss": 6.629,
+      "heldout_ppl": 756.76,
+      "seconds": 11.8
+    },
+    {
+      "epoch": 15,
+      "train_loss": 1.641,
+      "train_ppl": 5.16,
+      "heldout_loss": 6.6798,
+      "heldout_ppl": 796.13,
+      "seconds": 11.8
+    },
+    {
+      "epoch": 16,
+      "train_loss": 1.5712,
+      "train_ppl": 4.81,
+      "heldout_loss": 6.8151,
+      "heldout_ppl": 911.51,
+      "seconds": 11.2
+    },
+    {
+      "epoch": 17,
+      "train_loss": 1.5142,
+      "train_ppl": 4.55,
+      "heldout_loss": 6.8746,
+      "heldout_ppl": 967.36,
+      "seconds": 10.7
+    },
+    {
+      "epoch": 18,
+      "train_loss": 1.466,
+      "train_ppl": 4.33,
+      "heldout_loss": 6.8748,
+      "heldout_ppl": 967.6,
+      "seconds": 10.8
+    }
+  ],
+  "sample_outputs": [
+    {
+      "prompt": "Hello!",
+      "response": "Hi there! How is your day going so far?"
+    },
+    {
+      "prompt": "Hey, how are you doing?",
+      "response": "I'm doing well, thank you for asking! How can I assist you today?"
+    },
+    {
+      "prompt": "Explain HTTP Cache-Control simply.",
+      "response": "Cache - Control tells browsers and proxies how long they can safely reuse a downloaded response instead of asking the server again."
+    },
+    {
+      "prompt": "Hi, can you help me out today?",
+      "response": "Of course! Let me what you need."
+    },
+    {
+      "prompt": "Why does CSS Grid help responsive layouts?",
+      "response": "It means the saved copy in one main idea per paragraph, and set brief five to respond."
+    },
+    {
+      "prompt": "In plain terms, what is post-training fine-tuning?",
+      "response": "No - training, the model practices predicting the next word across lots of prose so it learns grammar, facts, and structure."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "curriculum": {
+    "name": "Technology Education",
+    "description": "Strong progressive technology curriculum for the Personal AI.",
+    "levels": [
+      {
+        "id": "T0",
+        "name": "Computer Fundamentals",
+        "subjects": [
+          "Computer Components",
+          "CPU",
+          "RAM",
+          "Storage",
+          "Input and Output",
+          "Binary",
+          "Bits and Bytes",
+          "Processes",
+          "Files and Folders",
+          "Programs and Applications"
+        ]
+      },
+      {
+        "id": "T1",
+        "name": "Operating Systems",
+        "subjects": [
+          "Operating System Concepts",
+          "Windows",
+          "Linux",
+          "Processes",
+          "Memory Management",
+          "Users",
+          "Permissions",
+          "File Systems",
+          "Environment Variables",
+          "Services",
+          "Terminal"
+        ]
+      },
+      {
+        "id": "T2",
+        "name": "Programming Fundamentals",
+        "subjects": [
+          "Variables",
+          "Data Types",
+          "Operators",
+          "Conditions",
+          "Loops",
+          "Functions",
+          "Arrays",
+          "Strings",
+          "Input and Output",
+          "Errors",
+          "Debugging",
+          "Basic Algorithms"
+        ]
+      },
+      {
+        "id": "T3",
+        "name": "Programming Languages",
+        "subjects": [
+          "C",
+          "C++",
+          "Python",
+          "JavaScript"
+        ]
+      },
+      {
+        "id": "T4",
+        "name": "Data Structures and Algorithms",
+        "subjects": [
+          "Arrays",
+          "Linked Lists",
+          "Stacks",
+          "Queues",
+          "Trees",
+          "Graphs",
+          "Hash Tables",
+          "Searching",
+          "Sorting",
+          "Recursion",
+          "Dynamic Programming",
+          "Complexity Analysis"
+        ]
+      },
+      {
+        "id": "T5",
+        "name": "Databases",
+        "subjects": [
+          "Data",
+          "Tables",
+          "SQL",
+          "CRUD",
+          "Relationships",
+          "Keys",
+          "Normalization",
+          "Transactions",
+          "Indexing",
+          "NoSQL"
+        ]
+      },
+      {
+        "id": "T6",
+        "name": "Networking",
+        "subjects": [
+          "Network Fundamentals",
+          "IP",
+          "MAC",
+          "DNS",
+          "DHCP",
+          "HTTP",
+          "HTTPS",
+          "TCP",
+          "UDP",
+          "Ports",
+          "Routing",
+          "REST",
+          "WebSockets",
+          "Network Security Fundamentals"
+        ]
+      },
+      {
+        "id": "T7",
+        "name": "Web Development",
+        "subjects": [
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Frontend Development",
+          "Backend Development",
+          "APIs",
+          "Databases",
+          "Full Stack Development"
+        ]
+      },
+      {
+        "id": "T8",
+        "name": "Software Engineering",
+        "subjects": [
+          "Git",
+          "Version Control",
+          "Project Structure",
+          "Testing",
+          "Debugging",
+          "Documentation",
+          "Design Patterns",
+          "Clean Code",
+          "Software Architecture"
+        ]
+      },
+      {
+        "id": "T9",
+        "name": "Linux and Systems",
+        "subjects": [
+          "Linux Commands",
+          "Shell Scripting",
+          "Processes",
+          "Permissions",
+          "Services",
+          "Package Management",
+          "SSH",
+          "System Administration",
+          "Virtualization"
+        ]
+      },
+      {
+        "id": "T10",
+        "name": "Cloud and DevOps",
+        "subjects": [
+          "Cloud Fundamentals",
+          "Virtual Machines",
+          "Containers",
+          "Docker",
+          "CI/CD",
+          "Infrastructure",
+          "Cloud Architecture",
+          "Monitoring",
+          "Scalability"
+        ]
+      },
+      {
+        "id": "T11",
+        "name": "Cybersecurity Fundamentals",
+        "subjects": [
+          "Authentication",
+          "Authorization",
+          "Encryption",
+          "Hashing",
+          "Secure Coding",
+          "Network Security",
+          "Common Vulnerabilities",
+          "Privacy",
+          "Access Control"
+        ]
+      },
+      {
+        "id": "T12",
+        "name": "Artificial Intelligence and Machine Learning",
+        "subjects": [
+          "Machine Learning Fundamentals",
+          "Neural Networks",
+          "Training",
+          "Loss Functions",
+          "Optimization",
+          "Transformers",
+          "Natural Language Processing",
+          "Computer Vision",
+          "Generative AI",
+          "Model Evaluation",
+          "AI Safety"
+        ]
+      },
+      {
+        "id": "T13",
+        "name": "Advanced AI Engineering",
+        "subjects": [
+          "Model Architectures",
+          "Tokenization",
+          "Attention",
+          "Training Pipelines",
+          "Fine Tuning Concepts",
+          "Quantization",
+          "Inference",
+          "Evaluation",
+          "Agent Architectures",
+          "Tool Use",
+          "Local AI Systems"
+        ]
+      }
+    ]
+  }
+}

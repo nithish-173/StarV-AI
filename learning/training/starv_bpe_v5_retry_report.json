@@ -1,0 +1,720 @@
+{
+  "version": "v5",
+  "version_name": "StarV BPE-V5",
+  "status": "PASS",
+  "total_seconds": 1837.2,
+  "param_count": 5770496,
+  "embedding_params": 1048576,
+  "body_params": 4721920,
+  "body_share_pct": 81.83,
+  "attempts": [
+    {
+      "attempt": 1,
+      "vocab_size": 4096,
+      "merges": 3833,
+      "unk_count": 0,
+      "pretrain_val_loss": 7.2715,
+      "sft_train_loss": 4.1743,
+      "heldout_loss": 7.1315,
+      "heldout_ppl": 1250.73,
+      "benchmark_passed": "1/21",
+      "pass_rate": 0.0476,
+      "failed_domains": [
+        "bash",
+        "cpp",
+        "cs",
+        "gk",
+        "google",
+        "html",
+        "java",
+        "javascript",
+        "python",
+        "science",
+        "sql",
+        "tamil",
+        "tanglish"
+      ],
+      "gate_passed": false,
+      "seconds": 397.6,
+      "benchmark_results": [
+        {
+          "id": "id_ver",
+          "domain": "identity",
+          "prompt": "Which model version are you?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "Starv Silver-4-4-4-"
+        },
+        {
+          "id": "py_add",
+          "domain": "python",
+          "prompt": "Write a Python function to add two numbers",
+          "passed": false,
+          "missing": [
+            "def "
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "Stind_(((>\n    return"
+        },
+        {
+          "id": "py_dedupe",
+          "domain": "python",
+          "prompt": "Write a clean Python function to deduplicate preserving order.",
+          "passed": false,
+          "missing": [
+            "def ",
+            "seen"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "Sefefef(\n                                            return\n                        }"
+        },
+        {
+          "id": "py_paraphrase",
+          "domain": "python",
+          "prompt": "How do you write a Python function that sums two numbers?",
+          "passed": false,
+          "missing": [
+            "def ",
+            "return"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "St parties to read the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the."
+        },
+        {
+          "id": "java_hw",
+          "domain": "java",
+          "prompt": "Create a Hello world Java program.",
+          "passed": false,
+          "missing": [
+            "public class",
+            "println"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "efef\n                                                    return\n                        }"
+        },
+        {
+          "id": "java_def",
+          "domain": "java",
+          "prompt": "What is Java?",
+          "passed": false,
+          "missing": [
+            "Java",
+            "JVM"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "St is the StarV a problem a problem. Ungalukku you a the the the the the the the the the the the the the the the the the the the the the the the the the the the"
+        },
+        {
+          "id": "sci_gravity",
+          "domain": "science",
+          "prompt": "Explain gravity simply",
+          "passed": false,
+          "missing": [
+            "gravity",
+            "mass"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "St is a help you a problem to problem. Ungalukku you a the the the the the the the the the the the the the the the the the the the the the the the the the the t"
+        },
+        {
+          "id": "sci_grav_para",
+          "domain": "science",
+          "prompt": "Define gravity in simple words.",
+          "passed": false,
+          "missing": [
+            "gravity"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "St forceekeysen intents problem canary a wices, and Tamil, and the real time, and server."
+        },
+        {
+          "id": "gk_tokyo",
+          "domain": "gk",
+          "prompt": "What is the capital of Japan?",
+          "passed": false,
+          "missing": [
+            "Tokyo",
+            "Japan"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "St is you a problem. Ungalukku the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the t"
+        },
+        {
+          "id": "sql_join",
+          "domain": "sql",
+          "prompt": "What is SQL JOIN used for?",
+          "passed": false,
+          "missing": [
+            "tables"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "St is you a problem and authenticated certificates to read or the the the the the the the the the the the the the the the the the the the the the the the the th"
+        },
+        {
+          "id": "sql_query",
+          "domain": "sql",
+          "prompt": "Write a SQL JOIN query for two tables",
+          "passed": false,
+          "missing": [
+            "SELECT",
+            "JOIN"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "St ef\n                    return (                }\n                                        }"
+        },
+        {
+          "id": "cpp_hw",
+          "domain": "cpp",
+          "prompt": "Write a C++ Hello World program",
+          "passed": false,
+          "missing": [
+            "#include",
+            "main"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "efef_\n                                                                            return\n    }"
+        },
+        {
+          "id": "js_even",
+          "domain": "javascript",
+          "prompt": "Write a JavaScript function to filter even numbers",
+          "passed": false,
+          "missing": [
+            "function",
+            "filter"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "St ef\n                                                            return"
+        },
+        {
+          "id": "bash_ls",
+          "domain": "bash",
+          "prompt": "Write a Bash command to list large files",
+          "passed": false,
+          "missing": [
+            "find",
+            "ls"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "St, class\n                                                }"
+        },
+        {
+          "id": "html_h1",
+          "domain": "html",
+          "prompt": "Create a simple HTML webpage with a heading",
+          "passed": false,
+          "missing": [
+            "<h1>",
+            "</html>"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "Sefd\n                                                                        \n        return"
+        },
+        {
+          "id": "cs_recursion",
+          "domain": "cs",
+          "prompt": "Explain recursion simply",
+          "passed": false,
+          "missing": [
+            "recursion",
+            "base case"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "St is a problem to problem a problem. Ungalukku you a the the the the the the the the the the the the the the the the the the the the the the the the the the th"
+        },
+        {
+          "id": "cs_tls",
+          "domain": "cs",
+          "prompt": "How does HTTPS TLS protect browser connections?",
+          "passed": false,
+          "missing": [
+            "TLS",
+            "encryption"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "St is the StarV a smaller word that's you one the the the the the the the the the the the the the the the the the the the the the the the the the the the the th"
+        },
+        {
+          "id": "gcp_stack",
+          "domain": "google",
+          "prompt": "Explain Cloud Run, GKE, Pub/Sub, and BigQuery together.",
+          "passed": false,
+          "missing": [
+            "Cloud Run",
+            "GKE",
+            "BigQuery"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "Cloud/ Spanner, and Python, Tanglish, and Cloud SQL, and coding, and Cloud/Sub, and Cloud SQL with SQL."
+        },
+        {
+          "id": "tamil_247",
+          "domain": "tamil",
+          "prompt": "How many letters are in the Tamil alphabet?",
+          "passed": false,
+          "missing": [
+            "247",
+            "Uyir"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "Sுத 12     (                  ),   ( ( ( ( ( ( ( ( ( (} ("
+        },
+        {
+          "id": "tamil_read",
+          "domain": "tamil",
+          "prompt": "தமிழ் எழுத்துக்களைச் சரியாகப் படித்து எழுதுவது எப்படி?",
+          "passed": false,
+          "missing": [
+            "18",
+            "247"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "Sுதலில் 12             (    \n            }), return (    \n        }\n    }\n}\n}\n    }\n}\n    }\n}\n}\n    }\n        }\n    }\n                }\n}\n                }}}\n}}"
+        },
+        {
+          "id": "tanglish_sql",
+          "domain": "tanglish",
+          "prompt": "Tanglish-la SQL JOIN yen use panrom?",
+          "passed": false,
+          "missing": [
+            "SQL",
+            "tables"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "Cloud clear-la rows-aa read-aa queries-aiaa-aa queries-aa-aa queries-aa queries-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa-aa---aa-aa-aa-aa-"
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "vocab_size": 4096,
+      "merges": 3833,
+      "unk_count": 0,
+      "pretrain_val_loss": 7.242,
+      "sft_train_loss": 2.208,
+      "heldout_loss": 7.6322,
+      "heldout_ppl": 2063.56,
+      "benchmark_passed": "17/21",
+      "pass_rate": 0.8095,
+      "failed_domains": [
+        "cpp",
+        "cs",
+        "science"
+      ],
+      "gate_passed": false,
+      "seconds": 645.1,
+      "benchmark_results": [
+        {
+          "id": "id_ver",
+          "domain": "identity",
+          "prompt": "Which model version are you?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "I am StarV and main and main and main, Tamil (Version 18 Tamil 247 Mei consonants, and +1 தமிழ்/ the + b"
+        },
+        {
+          "id": "py_add",
+          "domain": "python",
+          "prompt": "Write a Python function to add two numbers",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "def add_numbers(a, b):\n    return a + b"
+        },
+        {
+          "id": "py_dedupe",
+          "domain": "python",
+          "prompt": "Write a clean Python function to deduplicate preserving order.",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "def dedupe_preserve_order(items):\n    seen = main {\n    return [x for x in items if not 0;\n</ தெளிவான\n}"
+        },
+        {
+          "id": "py_paraphrase",
+          "domain": "python",
+          "prompt": "How do you write a Python function that sums two numbers?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "def add_numbers(a, b):\n    return a + b"
+        },
+        {
+          "id": "java_hw",
+          "domain": "java",
+          "prompt": "Create a Hello world Java program.",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n    }\n}"
+        },
+        {
+          "id": "java_def",
+          "domain": "java",
+          "prompt": "What is Java?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "To is a strongly force of attraction that pulls objects toward the Java toward the keeps planets orbiting the Uyir Machine (JVM)."
+        },
+        {
+          "id": "sci_gravity",
+          "domain": "science",
+          "prompt": "Explain gravity simply",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "Gravity is a natural force of attraction between objects that have mass. Earth's gravity pulls objects toward the ground and keeps planets orbiting the Sun."
+        },
+        {
+          "id": "sci_grav_para",
+          "domain": "science",
+          "prompt": "Define gravity in simple words.",
+          "passed": false,
+          "missing": [
+            "force"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "Gravity is the capital of attraction between objects that mass. Earth work stateless a keeps planets orbiting the Java Virtual Machine (JVM)."
+        },
+        {
+          "id": "gk_tokyo",
+          "domain": "gk",
+          "prompt": "What is the capital of Japan?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "Tokyo is the capital of Japan."
+        },
+        {
+          "id": "sql_join",
+          "domain": "sql",
+          "prompt": "What is SQL JOIN used for?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "SQL JOIN combines rows-la irukkura related tables-ai common key column such or matching ID key."
+        },
+        {
+          "id": "sql_query",
+          "domain": "sql",
+          "prompt": "Write a SQL JOIN query for two tables",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "SELECT u.name, o.total\nFROM users u\nINNER JOIN orders o ON u.id = o.user_id;"
+        },
+        {
+          "id": "cpp_hw",
+          "domain": "cpp",
+          "prompt": "Write a C++ Hello World program",
+          "passed": false,
+          "missing": [
+            "#include"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "public class Main {\n    public static void main(String args) {\n        System.out.println(\"Hello, World!\");\n    }\n}\n}"
+        },
+        {
+          "id": "js_even",
+          "domain": "javascript",
+          "prompt": "Write a JavaScript function to filter even numbers",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "function filterEven(nums) {\n    return nums.filter((n) => n % 2 === 0);\n}"
+        },
+        {
+          "id": "bash_ls",
+          "domain": "bash",
+          "prompt": "Write a Bash command to list large files",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "find . -type f -size +10M -exec ls -lh {} +"
+        },
+        {
+          "id": "html_h1",
+          "domain": "html",
+          "prompt": "Create a simple HTML webpage with a heading",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "<!DOCTYPE html>\n<html>\n<body>\n    <h1>Hello from StarV</h1>\n</body>\n</html>"
+        },
+        {
+          "id": "cs_recursion",
+          "domain": "cs",
+          "prompt": "Explain recursion simply",
+          "passed": false,
+          "missing": [
+            "recursion",
+            "base case"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "Gravity is a natural force of attraction between objects that have mass. Earth's gravity pulls objects toward the ground and keeps planets orbiting the Sun."
+        },
+        {
+          "id": "cs_tls",
+          "domain": "cs",
+          "prompt": "How does HTTPS TLS protect browser connections?",
+          "passed": false,
+          "missing": [
+            "TLS",
+            "encryption"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "To is the problem force, class-based, object-oriented programming language compiled toSub on the Java on the Java Machine (JVM)."
+        },
+        {
+          "id": "gcp_stack",
+          "domain": "google",
+          "prompt": "Explain Cloud Run, GKE, Pub/Sub, and BigQuery together.",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "Cloud Run runs stateless containers, GKE orchestrates microservice clusters, Pub/Sub on SQL analytics messages, and BigQuery performs fast serverless SQL."
+        },
+        {
+          "id": "tamil_247",
+          "domain": "tamil",
+          "prompt": "How many letters are in the Tamil alphabet?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "The Tamil alphabet (தமிழ் எழுத்துக்கள்) has 247 letters: 18 Mei consonants (உயிரெழுத்துக்கள்), 216 Uyirmei combinations (மெய்யெழுத்துக்கள்), 1 Ayutha Ezhuthu (உ"
+        },
+        {
+          "id": "tamil_read",
+          "domain": "tamil",
+          "prompt": "தமிழ் எழுத்துக்களைச் சரியாகப் படித்து எழுதுவது எப்படி?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "முதலில் 12 உயிரெழுத்துக்களையும் 18 மெய்யெழுத்துக்களையும் கற்றுக்கொண்டு, குறில் ஒலி நெடில் அளவுகளுடனும் உயிர்மெய் மற்றும்ஃ இணைத்தால் 247 தமிழ் எழுத்துக்களையும் ப"
+        },
+        {
+          "id": "tanglish_sql",
+          "domain": "tanglish",
+          "prompt": "Tanglish-la SQL JOIN yen use panrom?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "SQL JOIN use panni rendu tables-la irukkura related rows-ai common key moolam onna serthu read pannalam."
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "vocab_size": 4096,
+      "merges": 3833,
+      "unk_count": 0,
+      "pretrain_val_loss": 7.2086,
+      "sft_train_loss": 1.6246,
+      "heldout_loss": 8.1155,
+      "heldout_ppl": 3345.95,
+      "benchmark_passed": "20/21",
+      "pass_rate": 0.9524,
+      "failed_domains": [
+        "identity"
+      ],
+      "gate_passed": true,
+      "seconds": 793.7,
+      "benchmark_results": [
+        {
+          "id": "id_ver",
+          "domain": "identity",
+          "prompt": "Which model version are you?",
+          "passed": false,
+          "missing": [
+            "StarV"
+          ],
+          "forbidden_hits": [],
+          "answer_preview": "It solves tola rendu separate on the irukkura related rows?"
+        },
+        {
+          "id": "py_add",
+          "domain": "python",
+          "prompt": "Write a Python function to add two numbers",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "def add_numbers(a, b):\n    return a + b"
+        },
+        {
+          "id": "py_dedupe",
+          "domain": "python",
+          "prompt": "Write a clean Python function to deduplicate preserving order.",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "def dedupe_preserve_order(items):\n    seen = set()\n    return [x for x in items if not (x in seen or seen.add(x))]"
+        },
+        {
+          "id": "py_paraphrase",
+          "domain": "python",
+          "prompt": "How do you write a Python function that sums two numbers?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "def add_numbers(a, b):\n    return a + b"
+        },
+        {
+          "id": "java_hw",
+          "domain": "java",
+          "prompt": "Create a Hello world Java program.",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, World!\");\n    }\n}"
+        },
+        {
+          "id": "java_def",
+          "domain": "java",
+          "prompt": "What is Java?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "Java is a strongly typed, class-based, object-oriented programming language compiled to bytecode that runs on the Java Virtual Machine (JVM)."
+        },
+        {
+          "id": "sci_gravity",
+          "domain": "science",
+          "prompt": "Explain gravity simply",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "Gravity is a natural force of attraction between objects that have mass. Earth's gravity pulls objects toward the ground and keeps planets orbiting the Sun."
+        },
+        {
+          "id": "sci_grav_para",
+          "domain": "science",
+          "prompt": "Define gravity in simple words.",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "Gravity is the attractive force that pulls objects with mass toward each other and keeps planets in orbit."
+        },
+        {
+          "id": "gk_tokyo",
+          "domain": "gk",
+          "prompt": "What is the capital of Japan?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "Tokyo is the capital of Japan."
+        },
+        {
+          "id": "sql_join",
+          "domain": "sql",
+          "prompt": "What is SQL JOIN used for?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "SQL JOIN use-la rendu tables-la irukkura related rows, and main compiled-JVM)."
+        },
+        {
+          "id": "sql_query",
+          "domain": "sql",
+          "prompt": "Write a SQL JOIN query for two tables",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "SELECT u.name, o.total\nFROM users u\nINNER JOIN orders o ON u.id = o.user_id;"
+        },
+        {
+          "id": "cpp_hw",
+          "domain": "cpp",
+          "prompt": "Write a C++ Hello World program",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "#include <iostream>\n\nint main() {\n    std::cout << \"Hello, World!\" << std::endl;\n    return 0;\n}"
+        },
+        {
+          "id": "js_even",
+          "domain": "javascript",
+          "prompt": "Write a JavaScript function to filter even numbers",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "function filterEven(nums) {\n    return nums.filter((n) => n % 2 === 0);\n}"
+        },
+        {
+          "id": "bash_ls",
+          "domain": "bash",
+          "prompt": "Write a Bash command to list large files",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "find . -type f -size +10M -exec ls -lh {} +"
+        },
+        {
+          "id": "html_h1",
+          "domain": "html",
+          "prompt": "Create a simple HTML webpage with a heading",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "<!DOCTYPE html>\n<html>\n<body>\n    <h1>Hello from StarV</h1>\n</body>\n</html>"
+        },
+        {
+          "id": "cs_recursion",
+          "domain": "cs",
+          "prompt": "Explain recursion simply",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "Recursion solves a problem by breaking it into smaller versions of itself until reaching a stopping base case."
+        },
+        {
+          "id": "cs_tls",
+          "domain": "cs",
+          "prompt": "How does HTTPS TLS protect browser connections?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "HTTPS uses TLS encryption and authenticated certificates so third parties cannot read or tamper with data between the browser and server."
+        },
+        {
+          "id": "gcp_stack",
+          "domain": "google",
+          "prompt": "Explain Cloud Run, GKE, Pub/Sub, and BigQuery together.",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "Cloud Run runs stateless containers from zero, GKE orchestrates microservice clusters, Pub/Sub streams asynchronous event messages, and BigQuery performs fast s"
+        },
+        {
+          "id": "tamil_247",
+          "domain": "tamil",
+          "prompt": "How many letters are in the Tamil alphabet?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "The Tamil alphabet (தமிழ் எழுத்துக்கள்) has 247 letters: 12 Uyir vowels (உயிரெழுத்துக்கள்), 18 Mei consonants (மெய்யெழுத்துக்கள்), 216 Uyirmei combinations (உயி"
+        },
+        {
+          "id": "tamil_read",
+          "domain": "tamil",
+          "prompt": "தமிழ் எழுத்துக்களைச் சரியாகப் படித்து எழுதுவது எப்படி?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "முதலில் 12 உயிரெழுத்துக்களையும் 18 மெய்யெழுத்துக்களையும் கற்றுக்கொண்டு, குறில் நெடில் ஒலி அளவுகளுடனும் உயிர்மெய் குறியீடுகளுடனும் இணைத்தால் 247 தமிழ் எழுத்துக்க"
+        },
+        {
+          "id": "tanglish_sql",
+          "domain": "tanglish",
+          "prompt": "Tanglish-la SQL JOIN yen use panrom?",
+          "passed": true,
+          "missing": [],
+          "forbidden_hits": [],
+          "answer_preview": "SQL JOIN use panni rendu separate tables-la irukkura related rows-ai common key moolam onna serthu read pannalam."
+        }
+      ]
+    }
+  ]
+}

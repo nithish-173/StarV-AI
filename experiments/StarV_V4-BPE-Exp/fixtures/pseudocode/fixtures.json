@@ -1,0 +1,46 @@
+{
+  "fixture_group": "pseudocode",
+  "spec_version": "P1_V1.3",
+  "fixtures": [
+    {
+      "fixture_id": "pseudo_01_assignment_and_math_ops",
+      "test_groups": ["multi_char_operator_normalization", "whitespace_comment_exclusion", "source_offsets", "full_reconstruction"],
+      "language": "pseudocode",
+      "dialect": null,
+      "source": "// alg\nIF x ≤ 10 THEN x <- x + 1",
+      "expected_status": "PASS",
+      "expected_lexer_version": "pseudo_v1.0",
+      "expected_grammar_version": "pseudo_v1.0",
+      "expected_normalization_version": "1.3.0",
+      "expected_classification": ["COMMENT", "CODE"],
+      "expected_code_lexical_token_count": 10,
+      "expected_prose_word_count": 0,
+      "expected_tokens": [
+        {"category": "KEYWORD", "text": "IF", "start": 7, "end": 9},
+        {"category": "IDENTIFIER", "text": "x", "start": 10, "end": 11},
+        {"category": "OPERATOR", "text": "≤", "start": 12, "end": 13},
+        {"category": "NUMERIC_LITERAL", "text": "10", "start": 14, "end": 16},
+        {"category": "KEYWORD", "text": "THEN", "start": 17, "end": 21},
+        {"category": "IDENTIFIER", "text": "x", "start": 22, "end": 23},
+        {"category": "OPERATOR", "text": "<-", "start": 24, "end": 26},
+        {"category": "IDENTIFIER", "text": "x", "start": 27, "end": 28},
+        {"category": "OPERATOR", "text": "+", "start": 29, "end": 30},
+        {"category": "NUMERIC_LITERAL", "text": "1", "start": 31, "end": 32}
+      ]
+    },
+    {
+      "fixture_id": "pseudo_02_unknown_symbol_fail_closed",
+      "test_groups": ["invalid_incomplete_syntax"],
+      "language": "pseudocode",
+      "dialect": null,
+      "source": "x := @bad",
+      "expected_status": "INVALID_INPUT",
+      "expected_lexer_version": "pseudo_v1.0",
+      "expected_grammar_version": "pseudo_v1.0",
+      "expected_normalization_version": "1.3.0",
+      "expected_classification": [],
+      "expected_code_lexical_token_count": null,
+      "expected_prose_word_count": 0
+    }
+  ]
+}

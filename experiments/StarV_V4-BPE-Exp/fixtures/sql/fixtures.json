@@ -1,0 +1,55 @@
+{
+  "fixture_group": "sql",
+  "spec_version": "P1_V1.3",
+  "fixtures": [
+    {
+      "fixture_id": "sql_01_sqlite_select_and_ops",
+      "test_groups": ["multi_char_operator_normalization", "whitespace_comment_exclusion", "source_offsets"],
+      "language": "sql",
+      "dialect": "sqlite",
+      "source": "-- sql\nSELECT a, COUNT(*) FROM t WHERE c <> 1 AND d >= 'x';",
+      "expected_status": "PASS",
+      "expected_lexer_version": "2.21.0",
+      "expected_grammar_version": null,
+      "expected_normalization_version": "1.3.0",
+      "expected_classification": ["COMMENT", "CODE"],
+      "expected_code_lexical_token_count": 18,
+      "expected_prose_word_count": 0,
+      "expected_tokens": [
+        {"category": "KEYWORD", "text": "SELECT", "start": 7, "end": 13},
+        {"category": "IDENTIFIER", "text": "a", "start": 14, "end": 15},
+        {"category": "DELIMITER", "text": ",", "start": 15, "end": 16},
+        {"category": "KEYWORD", "text": "COUNT", "start": 17, "end": 22},
+        {"category": "DELIMITER", "text": "(", "start": 22, "end": 23},
+        {"category": "OPERATOR", "text": "*", "start": 23, "end": 24},
+        {"category": "DELIMITER", "text": ")", "start": 24, "end": 25},
+        {"category": "KEYWORD", "text": "FROM", "start": 26, "end": 30},
+        {"category": "IDENTIFIER", "text": "t", "start": 31, "end": 32},
+        {"category": "KEYWORD", "text": "WHERE", "start": 33, "end": 38},
+        {"category": "KEYWORD", "text": "c", "start": 39, "end": 40},
+        {"category": "OPERATOR", "text": "<>", "start": 41, "end": 43},
+        {"category": "NUMERIC_LITERAL", "text": "1", "start": 44, "end": 45},
+        {"category": "KEYWORD", "text": "AND", "start": 46, "end": 49},
+        {"category": "IDENTIFIER", "text": "d", "start": 50, "end": 51},
+        {"category": "OPERATOR", "text": ">=", "start": 52, "end": 54},
+        {"category": "STRING_LITERAL", "text": "'x'", "start": 55, "end": 58},
+        {"category": "DELIMITER", "text": ";", "start": 58, "end": 59}
+      ]
+    },
+    {
+      "fixture_id": "sql_02_unsupported_dialect_fail_closed",
+      "test_groups": ["invalid_incomplete_syntax"],
+      "language": "sql",
+      "dialect": "oracle",
+      "source": "SELECT 1 FROM DUAL;",
+      "expected_status": "UNSUPPORTED",
+      "expected_lexer_version": "2.21.0",
+      "expected_grammar_version": null,
+      "expected_normalization_version": "1.3.0",
+      "expected_classification": [],
+      "expected_code_lexical_token_count": null,
+      "expected_prose_word_count": 0,
+      "expected_tokens": []
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+    "lesson": {
+        "id": "T0_04",
+        "track": "technology",
+        "level": "T0",
+        "subject": "Input and Output Devices",
+        "title": "Understanding Input and Output Devices",
+        "prerequisites": [
+            "T0_01"
+        ],
+        "learning_objectives": [
+            "Understand what input devices are",
+            "Understand what output devices are",
+            "Identify common input devices",
+            "Identify common output devices",
+            "Understand the difference between input and output"
+        ],
+        "concepts": [
+            {
+                "name": "Input Device",
+                "description": "An input device allows a user to provide data or instructions to a computer."
+            },
+            {
+                "name": "Output Device",
+                "description": "An output device presents information produced by a computer to the user."
+            },
+            {
+                "name": "Keyboard",
+                "description": "A keyboard is an input device used to enter text, numbers, and commands."
+            },
+            {
+                "name": "Mouse",
+                "description": "A mouse is an input device used to point, select, and interact with items on a computer."
+            },
+            {
+                "name": "Monitor",
+                "description": "A monitor is an output device that displays visual information."
+            },
+            {
+                "name": "Speaker",
+                "description": "A speaker is an output device that produces sound."
+            }
+        ],
+        "examples": [
+            {
+                "type": "Input",
+                "examples": [
+                    "Keyboard",
+                    "Mouse",
+                    "Microphone",
+                    "Scanner"
+                ]
+            },
+            {
+                "type": "Output",
+                "examples": [
+                    "Monitor",
+                    "Speaker",
+                    "Printer",
+                    "Projector"
+                ]
+            }
+        ],
+        "practice_questions": [
+            {
+                "question": "What is an input device?",
+                "answer": "A device used to provide data or instructions to a computer."
+            },
+            {
+                "question": "Give two examples of input devices.",
+                "answer": "Keyboard and Mouse"
+            },
+            {
+                "question": "What is an output device?",
+                "answer": "A device that presents information produced by a computer."
+            },
+            {
+                "question": "Give two examples of output devices.",
+                "answer": "Monitor and Speaker"
+            }
+        ],
+        "test": {
+            "passing_score": 80,
+            "questions": [
+                {
+                    "question": "Which device is used to enter text?",
+                    "answer": "Keyboard"
+                },
+                {
+                    "question": "Which device is used to point and select items?",
+                    "answer": "Mouse"
+                },
+                {
+                    "question": "Which device displays visual information?",
+                    "answer": "Monitor"
+                },
+                {
+                    "question": "Which device produces sound?",
+                    "answer": "Speaker"
+                },
+                {
+                    "question": "Which of these is an input device?",
+                    "answer": "Keyboard"
+                }
+            ]
+        },
+        "difficulty": "beginner"
+    }
+}

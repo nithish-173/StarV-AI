@@ -1,0 +1,100 @@
+{
+  "review_version": "v1",
+  "source_proposal": "learning\\dataset\\semantic_augmentation_proposal_v1_revised.jsonl",
+  "review_method": "Language and computer-science context review; no external ground-truth evaluation.",
+  "training_approved": false,
+  "independent_ground_truth_verified": false,
+  "records": [
+    {
+      "source_pair_id": "manual_cpu_synonym_001",
+      "sentence_a": "The processor executes instructions.",
+      "sentence_b": "The CPU executes instructions.",
+      "proposed_label": "SAME",
+      "recommended_label": "SAME",
+      "confidence": "HIGH",
+      "rationale": "CPU and processor refer to the same kind of component in this sentence; both statements describe instruction execution.",
+      "caveat": "Language-based review, not an external ground-truth test.",
+      "label_matches_recommendation": true,
+      "augmentation_type": "synonym_equivalence",
+      "derived_from": null
+    },
+    {
+      "source_pair_id": "manual_ram_synonym_001",
+      "sentence_a": "Main memory temporarily stores data.",
+      "sentence_b": "RAM temporarily stores data.",
+      "proposed_label": "SAME",
+      "recommended_label": "SAME",
+      "confidence": "HIGH",
+      "rationale": "Both statements describe RAM/main memory temporarily storing data.",
+      "caveat": "Main memory and RAM are treated as equivalent in this context.",
+      "label_matches_recommendation": true,
+      "augmentation_type": "synonym_equivalence",
+      "derived_from": null
+    },
+    {
+      "source_pair_id": "manual_os_narrowed_001",
+      "sentence_a": "The operating system manages hardware resources.",
+      "sentence_b": "The operating system controls hardware resources.",
+      "proposed_label": "SAME",
+      "recommended_label": "SAME",
+      "confidence": "MEDIUM",
+      "rationale": "The sentences have the same subject and describe closely related hardware-resource functions.",
+      "caveat": "Managing and controlling are related but not always interchangeable verbs.",
+      "label_matches_recommendation": true,
+      "augmentation_type": "narrowed_paraphrase",
+      "derived_from": null
+    },
+    {
+      "source_pair_id": "manual_hard_negative_001",
+      "sentence_a": "The display presents visual information.",
+      "sentence_b": "The keyboard accepts user input.",
+      "proposed_label": "DIFFERENT",
+      "recommended_label": "DIFFERENT",
+      "confidence": "HIGH",
+      "rationale": "The display's visual-output function differs from the keyboard's user-input function.",
+      "caveat": "The statements concern different primary functions; this does not mean the devices can never be used together.",
+      "label_matches_recommendation": true,
+      "augmentation_type": "hard_negative",
+      "derived_from": null
+    },
+    {
+      "source_pair_id": "manual_cpu_synonym_001_reversed",
+      "sentence_a": "The CPU executes instructions.",
+      "sentence_b": "The processor executes instructions.",
+      "proposed_label": "SAME",
+      "recommended_label": "SAME",
+      "confidence": "HIGH",
+      "rationale": "This reverses the CPU/processor candidate; reversing order does not change the intended relation.",
+      "caveat": "Derived from the original candidate; not an independent semantic example.",
+      "label_matches_recommendation": true,
+      "augmentation_type": "reversed_pair",
+      "derived_from": "manual_cpu_synonym_001"
+    },
+    {
+      "source_pair_id": "manual_ram_synonym_001_reversed",
+      "sentence_a": "RAM temporarily stores data.",
+      "sentence_b": "Main memory temporarily stores data.",
+      "proposed_label": "SAME",
+      "recommended_label": "SAME",
+      "confidence": "HIGH",
+      "rationale": "This reverses the RAM/main-memory candidate; reversing order does not change the intended relation.",
+      "caveat": "Derived from the original candidate; not an independent semantic example.",
+      "label_matches_recommendation": true,
+      "augmentation_type": "reversed_pair",
+      "derived_from": "manual_ram_synonym_001"
+    },
+    {
+      "source_pair_id": "manual_os_narrowed_001_reversed",
+      "sentence_a": "The operating system controls hardware resources.",
+      "sentence_b": "The operating system manages hardware resources.",
+      "proposed_label": "SAME",
+      "recommended_label": "SAME",
+      "confidence": "MEDIUM",
+      "rationale": "This reverses the narrowed operating-system paraphrase candidate.",
+      "caveat": "Derived from the original candidate and inherits the manage/control wording limitation.",
+      "label_matches_recommendation": true,
+      "augmentation_type": "reversed_pair",
+      "derived_from": "manual_os_narrowed_001"
+    }
+  ]
+}

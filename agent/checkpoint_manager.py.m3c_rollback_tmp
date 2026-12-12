@@ -1,0 +1,438 @@
+﻿import hashlib
+import json
+import os
+import re
+import tempfile
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+
+class CheckpointManager:
+    TASK_ID_PATTERN = re.compile(r"^[A-Za-z0-9_-]{1,128}$")
+    SCHEMA_VERSION = 3
+
+    def __init__(self, checkpoint_dir=None):
+        if checkpoint_dir is None:
+            checkpoint_dir = (
+                Path(__file__).resolve().parent.parent
+                / "logs" / "checkpoints"
+            )
+
+        self.checkpoint_dir = Path(checkpoint_dir)
+        self.checkpoint_dir.mkdir(parents=True, exist_ok=True)
+
+    @staticmethod
+    def _valid_owner_id(owner_id):
+        return (
+            isinstance(owner_id, int)
+            and not isinstance(owner_id, bool)
+            and owner_id > 0
+        )
+
+    @staticmethod
+    def _valid_agent_id(agent_id):
+        return (
+            isinstance(agent_id, str)
+            and bool(agent_id.strip())
+            and len(agent_id.strip()) <= 128
+        )
+
+    @classmethod
+    def _require_identity(cls, owner_id, agent_id):
+        if not cls._valid_owner_id(owner_id):
+            raise ValueError("A valid owner_id is required.")
+
+        if not cls._valid_agent_id(agent_id):
+            raise ValueError("A valid agent_id is required.")
+
+        return agent_id.strip()
+
+    def _path(self, task_id, owner_id, agent_id):
+        normalized_agent_id = self._require_identity(
+            owner_id, agent_id
+        )
+
+        if (
+            not isinstance(task_id, str)
+            or not self.TASK_ID_PATTERN.fullmatch(task_id)
+        ):
+            raise ValueError("Invalid checkpoint task_id.")
+
+        agent_hash = hashlib.sha256(
+            normalized_agent_id.encode("utf-8")
+        ).hexdigest()
+
+        return (
+            self.checkpoint_dir
+            / f"owner_{owner_id}"
+            / f"agent_{agent_hash}"
+            / f"{task_id}.json"
+        )
+
+    @staticmethod
+    def _fingerprint(value):
+        canonical = json.dumps(
+            value,
+            sort_keys=True,
+            ensure_ascii=False,
+            separators=(",", ":"),
+        )
+        return hashlib.sha256(
+            canonical.encode("utf-8")
+        ).hexdigest()
+
+    @staticmethod
+    def _is_json_serializable(value):
+        try:
+            json.dumps(value, ensure_ascii=False)
+            return True
+        except (TypeError, ValueError, OverflowError):
+            return False
+
+    @classmethod
+    def validate_checkpoint(
+        cls,
+        checkpoint,
+        expected_task_id=None,
+        owner_id=None,
+        agent_id=None,
+    ):
+        if not isinstance(checkpoint, dict):
+            return False, "Checkpoint root must be an object."
+
+        if checkpoint.get("schema_version") != cls.SCHEMA_VERSION:
+            return False, "Unsupported or legacy checkpoint schema."
+
+        if not cls._valid_owner_id(owner_id):
+            return False, "A valid owner_id is required."
+
+        if not cls._valid_agent_id(agent_id):
+            return False, "A valid agent_id is required."
+
+        normalized_agent_id = agent_id.strip()
+
+        task_id = checkpoint.get("task_id")
+
+        if (
+            not isinstance(task_id, str)
+            or not cls.TASK_ID_PATTERN.fullmatch(task_id)
+        ):
+            return False, "Invalid checkpoint task_id."
+
+        if expected_task_id is not None and task_id != expected_task_id:
+            return False, "Checkpoint task_id does not match."
+
+        if checkpoint.get("owner_id") != owner_id:
+            return False, "Checkpoint owner does not match."
+
+        if checkpoint.get("agent_id") != normalized_agent_id:
+            return False, "Checkpoint agent does not match."
+
+        if not isinstance(checkpoint.get("request"), str):
+            return False, "Checkpoint request must be a string."
+
+        if not isinstance(checkpoint.get("stage"), str):
+            return False, "Checkpoint stage must be a string."
+
+        if not isinstance(checkpoint.get("completed_steps"), list):
+            return False, "completed_steps must be a list."
+
+        if not isinstance(checkpoint.get("pending_steps"), list):
+            return False, "pending_steps must be a list."
+
+        if not cls._is_json_serializable(checkpoint):
+            return False, "Checkpoint contains non-JSON data."
+
+        expected_request_hash = cls._fingerprint(
+            checkpoint["request"]
+        )
+
+        if checkpoint.get("request_fingerprint") != expected_request_hash:
+            return False, "Request fingerprint mismatch."
+
+        plan = checkpoint.get("plan")
+
+        if plan is not None:
+            if not isinstance(plan, list):
+                return False, "Resumable plan must be a list."
+
+            if not all(isinstance(step, dict) for step in plan):
+                return False, "Every plan step must be an object."
+
+            if checkpoint.get("plan_fingerprint") != cls._fingerprint(plan):
+                return False, "Plan fingerprint mismatch."
+
+        return True, "Checkpoint schema valid."
+
+    def save(
+        self,
+        task_id,
+        request,
+        stage,
+        completed_steps=None,
+        pending_steps=None,
+        plan=None,
+        execution_state=None,
+        create_only=False,
+        *,
+        owner_id,
+        agent_id,
+    ):
+        normalized_agent_id = self._require_identity(
+            owner_id, agent_id
+        )
+
+        path = self._path(
+            task_id, owner_id, normalized_agent_id
+        )
+
+        if not isinstance(request, str):
+            raise ValueError("Checkpoint request must be a string.")
+
+        if not isinstance(stage, str):
+            raise ValueError("Checkpoint stage must be a string.")
+
+        if not isinstance(create_only, bool):
+            raise ValueError("create_only must be a boolean.")
+
+        completed_steps = (
+            [] if completed_steps is None else completed_steps
+        )
+        pending_steps = (
+            [] if pending_steps is None else pending_steps
+        )
+
+        if not isinstance(completed_steps, list):
+            raise ValueError("completed_steps must be a list.")
+
+        if not isinstance(pending_steps, list):
+            raise ValueError("pending_steps must be a list.")
+
+        checkpoint = {
+            "schema_version": self.SCHEMA_VERSION,
+            "task_id": task_id,
+            "owner_id": owner_id,
+            "agent_id": normalized_agent_id,
+            "request": request,
+            "request_fingerprint": self._fingerprint(request),
+            "stage": stage,
+            "completed_steps": completed_steps,
+            "pending_steps": pending_steps,
+            "plan": plan,
+            "plan_fingerprint": (
+                self._fingerprint(plan) if plan is not None else None
+            ),
+            "execution_state": execution_state,
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+        }
+
+        valid, reason = self.validate_checkpoint(
+            checkpoint,
+            expected_task_id=task_id,
+            owner_id=owner_id,
+            agent_id=normalized_agent_id,
+        )
+
+        if not valid:
+            raise ValueError(reason)
+
+        if not self._is_json_serializable(checkpoint):
+            raise ValueError(
+                "Checkpoint contains non-JSON-serializable data."
+            )
+
+        path.parent.mkdir(parents=True, exist_ok=True)
+        temp_path = None
+
+        try:
+            for attempt in range(5):
+                try:
+                    file_descriptor, temp_name = tempfile.mkstemp(
+                        prefix=f".{task_id}_",
+                        suffix=".tmp",
+                        dir=str(path.parent),
+                    )
+
+                    temp_path = Path(temp_name)
+
+                    with os.fdopen(
+                        file_descriptor, "w", encoding="utf-8"
+                    ) as file:
+                        json.dump(
+                            checkpoint,
+                            file,
+                            indent=4,
+                            ensure_ascii=False,
+                        )
+                        file.flush()
+                        os.fsync(file.fileno())
+
+                    if create_only:
+                        os.link(temp_path, path)
+                        temp_path.unlink()
+                    else:
+                        temp_path.replace(path)
+
+                    temp_path = None
+                    return checkpoint
+
+                except PermissionError:
+                    if temp_path is not None and temp_path.exists():
+                        try:
+                            temp_path.unlink()
+                        except OSError:
+                            pass
+
+                    temp_path = None
+
+                    if attempt == 4:
+                        raise
+
+                    time.sleep(0.2 * (attempt + 1))
+
+        finally:
+            if temp_path is not None and temp_path.exists():
+                try:
+                    temp_path.unlink()
+                except OSError:
+                    pass
+
+    def load(self, task_id, *, owner_id, agent_id):
+        path = self._path(task_id, owner_id, agent_id)
+
+        if not path.exists():
+            return None
+
+        try:
+            with open(path, "r", encoding="utf-8") as file:
+                checkpoint = json.load(file)
+
+            valid, _reason = self.validate_checkpoint(
+                checkpoint,
+                expected_task_id=task_id,
+                owner_id=owner_id,
+                agent_id=agent_id,
+            )
+
+            return checkpoint if valid else None
+
+        except (json.JSONDecodeError, OSError):
+            return None
+
+    def load_validated(self, task_id, *, owner_id, agent_id):
+        return self.load(
+            task_id,
+            owner_id=owner_id,
+            agent_id=agent_id,
+        )
+
+    def load_for_resume(
+        self,
+        task_id,
+        request,
+        plan,
+        *,
+        owner_id,
+        agent_id,
+    ):
+        checkpoint = self.load_validated(
+            task_id,
+            owner_id=owner_id,
+            agent_id=agent_id,
+        )
+
+        if checkpoint is None:
+            return None
+
+        if not isinstance(request, str):
+            return None
+
+        if checkpoint["request"] != request:
+            return None
+
+        if not isinstance(plan, list):
+            return None
+
+        if checkpoint.get("plan_fingerprint") != self._fingerprint(plan):
+            return None
+
+        saved_plan = checkpoint.get("plan")
+
+        if not isinstance(saved_plan, list):
+            return None
+
+        if saved_plan != plan:
+            return None
+
+        execution_state = checkpoint.get("execution_state")
+
+        if not isinstance(execution_state, dict):
+            return None
+
+        if execution_state.get("plan") != saved_plan:
+            return None
+
+        results = execution_state.get("results")
+
+        if not isinstance(results, list):
+            return None
+
+        plan_ids = []
+
+        for index, step in enumerate(saved_plan, start=1):
+            step_id = str(step.get("step", index))
+
+            if not step_id or step_id in plan_ids:
+                return None
+
+            plan_ids.append(step_id)
+
+        for result in results:
+            if not isinstance(result, dict):
+                return None
+
+            step_id = result.get("step_id")
+
+            if step_id not in plan_ids:
+                return None
+
+        return checkpoint
+
+    def exists(self, task_id, *, owner_id, agent_id):
+        return self._path(
+            task_id, owner_id, agent_id
+        ).is_file()
+
+    def delete(self, task_id, *, owner_id, agent_id):
+        path = self._path(task_id, owner_id, agent_id)
+
+        if path.is_file():
+            path.unlink()
+            return True
+
+        return False
+
+    def list_checkpoints(self, *, owner_id, agent_id):
+        normalized_agent_id = self._require_identity(
+            owner_id, agent_id
+        )
+
+        agent_hash = hashlib.sha256(
+            normalized_agent_id.encode("utf-8")
+        ).hexdigest()
+
+        directory = (
+            self.checkpoint_dir
+            / f"owner_{owner_id}"
+            / f"agent_{agent_hash}"
+        )
+
+        if not directory.is_dir():
+            return []
+
+        return sorted(
+            path.stem
+            for path in directory.glob("*.json")
+            if self.TASK_ID_PATTERN.fullmatch(path.stem)
+        )

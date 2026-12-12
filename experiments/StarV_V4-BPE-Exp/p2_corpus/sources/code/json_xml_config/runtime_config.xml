@@ -1,0 +1,24 @@
+<configuration>
+  <runtime>
+    <pythonVersion>3.12.9</pythonVersion>
+    <pygmentsVersion>2.21.0</pygmentsVersion>
+    <strictOfflineMode>true</strictOfflineMode>
+  </runtime>
+  <pipelines>
+    <pipeline name="prose-counter" enabled="true" normalization="none">
+      <rule>whitespace-delimited lexical words</rule>
+      <rule>exclude punctuation-only fragments</rule>
+      <rule>preserve original Tamil spelling</rule>
+    </pipeline>
+    <pipeline name="code-counter" enabled="true" normalization="canonical-v1.3">
+      <rule>exclude whitespace and comments</rule>
+      <rule>maximal-munch operators</rule>
+      <rule>split coalesced delimiters</rule>
+    </pipeline>
+  </pipelines>
+  <storage>
+    <atomicWrite>true</atomicWrite>
+    <checksumAlgorithm>SHA-256</checksumAlgorithm>
+    <backupRetentionCount>5</backupRetentionCount>
+  </storage>
+</configuration>

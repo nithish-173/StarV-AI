@@ -1,0 +1,43 @@
+{
+  "experiment": "StarV_V4-BPE-Exp",
+  "phase": "P1_Implementation_Stage_1_to_8",
+  "spec_version": "P1_V1.3",
+  "plan_version": "P1_Implementation_Plan_V1.0",
+  "generated_at": "2026-12-08T21:28:00+05:30",
+  "gates_completed": ["G0", "G1", "G2", "G3", "G4", "G5", "G6"],
+  "pending_gate": "G7_P1_final_freeze",
+  "runtime": {
+    "python_version": "3.12.9",
+    "pygments_version": "2.21.0",
+    "pygments_record_sha256": "5c031d1018e205c4414d287d1ff373aa3b4db84b08788f2120876418751bd4b7"
+  },
+  "category_coverage": {
+    "Python": "cpython_3.12.9_tokenize + pygments_PythonLexer_fallback (normalized parity)",
+    "C/C++/Java": "pygments CLexer / CppLexer / JavaLexer + maximal-munch + string coalescing",
+    "JavaScript/HTML/CSS": "pygments JavascriptLexer / HtmlLexer / CssLexer + <script>/<style> isolation + HTML prose separation",
+    "SQL/Database": "pygments SqlLexer (ansi, sqlite, tsql, plpgsql; fails closed on unsupported dialects; SqliteConsoleLexer prohibited)",
+    "JSON/XML/Configuration": "pygments JsonLexer / XmlLexer / IniLexer / TOMLLexer / YamlLexer + negative-number & delimiter normalization",
+    "Shell": "pygments BashLexer / PowerShellLexer / BatchLexer + transcript prompt/output preprocessor + non-whitespace Token.Text preservation",
+    "Algorithms/Pseudocode": "custom deterministic grammar pseudo_v1.0",
+    "Paths/Operators/Identifiers": "custom deterministic grammar paths_v1.0"
+  },
+  "validation_summary": {
+    "test_runner": "python -B -m pytest -p no:cacheprovider -v",
+    "total_tests": 39,
+    "passed": 39,
+    "failed": 0,
+    "skipped": 0,
+    "golden_fixtures_count": 25
+  },
+  "protected_integrity": {
+    "corpus_files_count": 11,
+    "corpus_modified": 0,
+    "v7_5_pt_sha256": "3c74efc5c68ec7eea311716463b90f044a21051efe5df6afa9bda4ec59de924e",
+    "v7_5_vocab_sha256": "e111afac75b38bb810ca4ec9a1d9eff6c88cb78ced368c1361c3f2f18cb6d49b",
+    "personal_ai_model_pt_sha256": "0e34fcd35715802be218bb1d195a8d40a9456ca405f0e0223bef2f46404d2d1f",
+    "pycache_or_pytest_cache_created": 0,
+    "training_or_collection_executed": false,
+    "production_changes": false
+  },
+  "created_files_count": 27
+}

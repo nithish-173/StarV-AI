@@ -1,0 +1,83 @@
+{"text_a":"The processor executes instructions for a running program.","text_b":"The CPU executes instructions for a running program.","label":1}
+{"text_a":"The CPU performs calculations during program execution.","text_b":"The processor performs calculations during program execution.","label":1}
+{"text_a":"A processor carries out instructions.","text_b":"The CPU carries out instructions.","label":1}
+{"text_a":"The computer's processor handles arithmetic operations.","text_b":"The computer's CPU handles arithmetic operations.","label":1}
+{"text_a":"The CPU manages instruction execution.","text_b":"The processor manages instruction execution.","label":1}
+{"text_a":"The processor is responsible for executing program instructions.","text_b":"The CPU is responsible for executing program instructions.","label":1}
+
+{"text_a":"The CPU executes instructions.","text_b":"The SSD stores files.","label":0}
+{"text_a":"The processor performs calculations.","text_b":"The keyboard accepts typed input.","label":0}
+{"text_a":"The CPU handles program execution.","text_b":"RAM temporarily holds active data.","label":0}
+{"text_a":"The processor executes software instructions.","text_b":"The monitor displays visual output.","label":0}
+{"text_a":"The CPU processes instructions.","text_b":"The operating system manages system resources.","label":0}
+{"text_a":"The processor performs computations.","text_b":"The SSD provides persistent storage.","label":0}
+
+{"text_a":"The monitor shows images produced by the computer.","text_b":"The display shows images produced by the computer.","label":1}
+{"text_a":"A display presents visual information to the user.","text_b":"A monitor presents visual information to the user.","label":1}
+{"text_a":"The computer sends video output to the monitor.","text_b":"The computer sends video output to the display.","label":1}
+{"text_a":"The display is used to view graphical output.","text_b":"The monitor is used to view graphical output.","label":1}
+{"text_a":"A monitor presents the computer's visual output.","text_b":"A display presents the computer's visual output.","label":1}
+{"text_a":"Users can see graphical information on the display.","text_b":"Users can see graphical information on the monitor.","label":1}
+
+{"text_a":"The monitor presents visual output.","text_b":"The keyboard receives typed characters.","label":0}
+{"text_a":"The display shows graphical information.","text_b":"The SSD stores data persistently.","label":0}
+{"text_a":"The monitor displays images.","text_b":"The CPU executes instructions.","label":0}
+{"text_a":"The display presents video output.","text_b":"RAM stores data temporarily for active programs.","label":0}
+{"text_a":"The monitor shows information visually.","text_b":"The operating system manages hardware resources.","label":0}
+{"text_a":"The display produces visual output for the user.","text_b":"The processor performs computations.","label":0}
+
+{"text_a":"A keyboard is used to enter text into a computer.","text_b":"A keyboard is used to provide user input to a computer.","label":1}
+{"text_a":"The keyboard accepts characters typed by the user.","text_b":"The keyboard receives text input from the user.","label":1}
+{"text_a":"Users enter information through the keyboard.","text_b":"Users provide information to the computer using the keyboard.","label":1}
+{"text_a":"The keyboard sends typed commands to the computer.","text_b":"The keyboard provides typed input to the computer.","label":1}
+{"text_a":"A keyboard allows users to enter information.","text_b":"A keyboard allows users to provide input.","label":1}
+{"text_a":"Text can be entered using the keyboard.","text_b":"Text can be provided as user input through the keyboard.","label":1}
+
+{"text_a":"The keyboard receives user input.","text_b":"The monitor presents visual output.","label":0}
+{"text_a":"The keyboard enters characters.","text_b":"The SSD stores files persistently.","label":0}
+{"text_a":"The keyboard provides input.","text_b":"The CPU executes instructions.","label":0}
+{"text_a":"The keyboard accepts typed data.","text_b":"RAM temporarily stores active program data.","label":0}
+{"text_a":"The keyboard is used for text entry.","text_b":"The operating system manages system resources.","label":0}
+{"text_a":"The keyboard sends input to the computer.","text_b":"The display shows graphical output.","label":0}
+
+{"text_a":"An SSD stores data even when the computer is powered off.","text_b":"An SSD provides persistent data storage.","label":1}
+{"text_a":"Files remain stored on an SSD after shutdown.","text_b":"An SSD keeps files in persistent storage after shutdown.","label":1}
+{"text_a":"The SSD retains stored information without power.","text_b":"The SSD provides non-volatile storage for information.","label":1}
+{"text_a":"An SSD is used for long-term file storage.","text_b":"An SSD is used for persistent storage of files.","label":1}
+{"text_a":"Data remains on the SSD after the system is turned off.","text_b":"Data is retained by the SSD without continuous power.","label":1}
+{"text_a":"The SSD keeps files available between computer sessions.","text_b":"The SSD provides persistent storage between computer sessions.","label":1}
+
+{"text_a":"The SSD stores files persistently.","text_b":"RAM holds data temporarily while programs run.","label":0}
+{"text_a":"An SSD retains data without power.","text_b":"The CPU executes program instructions.","label":0}
+{"text_a":"The SSD provides long-term storage.","text_b":"The keyboard accepts user input.","label":0}
+{"text_a":"Files remain on the SSD after shutdown.","text_b":"The monitor displays visual output.","label":0}
+{"text_a":"The SSD stores information permanently.","text_b":"The operating system manages computer resources.","label":0}
+{"text_a":"Persistent storage is provided by the SSD.","text_b":"The processor performs arithmetic operations.","label":0}
+
+{"text_a":"The operating system manages hardware and software resources.","text_b":"System software manages hardware and software resources.","label":1}
+{"text_a":"An operating system controls system resources.","text_b":"System software controls system resources.","label":1}
+{"text_a":"The OS provides services for computer programs.","text_b":"System software provides services for computer programs.","label":1}
+{"text_a":"The operating system coordinates computer hardware and software.","text_b":"System software coordinates computer hardware and software.","label":1}
+{"text_a":"The OS manages the resources used by applications.","text_b":"System software manages resources used by applications.","label":1}
+{"text_a":"An operating system is responsible for managing system resources.","text_b":"System software is responsible for managing system resources.","label":1}
+
+{"text_a":"The operating system manages system resources.","text_b":"The CPU executes program instructions.","label":0}
+{"text_a":"System software manages hardware resources.","text_b":"The SSD stores data persistently.","label":0}
+{"text_a":"The OS provides services to applications.","text_b":"The keyboard receives user input.","label":0}
+{"text_a":"The operating system controls computer resources.","text_b":"The monitor displays visual output.","label":0}
+{"text_a":"System software coordinates hardware.","text_b":"RAM temporarily stores active data.","label":0}
+{"text_a":"The OS manages application resources.","text_b":"The processor performs calculations.","label":0}
+
+{"text_a":"RAM temporarily stores data used by active programs.","text_b":"Memory temporarily stores data used by active programs.","label":1}
+{"text_a":"The computer uses RAM to hold active program data.","text_b":"The computer uses memory to hold active program data.","label":1}
+{"text_a":"RAM provides temporary storage while applications are running.","text_b":"Memory provides temporary storage while applications are running.","label":1}
+{"text_a":"Running programs use RAM for temporary data storage.","text_b":"Running programs use memory for temporary data storage.","label":1}
+{"text_a":"RAM holds information needed by currently running software.","text_b":"Memory holds information needed by currently running software.","label":1}
+{"text_a":"The system temporarily keeps active data in RAM.","text_b":"The system temporarily keeps active data in memory.","label":1}
+
+{"text_a":"RAM temporarily stores active data.","text_b":"The SSD permanently stores files.","label":0}
+{"text_a":"Memory holds data for running programs.","text_b":"The CPU executes instructions.","label":0}
+{"text_a":"RAM provides temporary storage.","text_b":"The keyboard accepts typed input.","label":0}
+{"text_a":"Memory temporarily holds application data.","text_b":"The monitor displays visual output.","label":0}
+{"text_a":"RAM stores active program information.","text_b":"The operating system manages system resources.","label":0}
+{"text_a":"The computer uses memory for temporary data.","text_b":"The processor performs calculations.","label":0}

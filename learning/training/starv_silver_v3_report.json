@@ -1,0 +1,222 @@
+{
+  "version": "v3",
+  "version_name": "Starv Silver",
+  "stage": "posttrain_natural_conversation_qa",
+  "model_path": "ai_core\\starv_silver_v3.pt",
+  "pretrained_path": "ai_core\\starv_silver_v3_pretrained.pt",
+  "tokenizer_path": "ai_core\\starv_silver_v3_tokenizer.json",
+  "config": {
+    "vocab_size": 100000,
+    "context_length": 192,
+    "embedding_size": 128,
+    "num_layers": 4,
+    "num_heads": 4,
+    "num_kv_heads": 2,
+    "ffn_hidden_size": 384,
+    "rms_norm_eps": 1e-06,
+    "rope_theta": 10000.0,
+    "dropout": 0.06,
+    "version": "v3",
+    "version_name": "Starv Silver"
+  },
+  "train_samples": 559,
+  "heldout_samples": 12,
+  "prompt_overlap": 0,
+  "conv_unk_tokens": "0/17758",
+  "pretrained_heldout_loss": 8.5259,
+  "pretrained_heldout_ppl": 5043.51,
+  "best_heldout_loss": 6.748,
+  "total_seconds": 953.1,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 7.5299,
+      "train_ppl": 1863.0,
+      "heldout_loss": 6.9127,
+      "heldout_ppl": 1004.96,
+      "seconds": 25.7
+    },
+    {
+      "epoch": 2,
+      "train_loss": 6.2896,
+      "train_ppl": 538.91,
+      "heldout_loss": 6.748,
+      "heldout_ppl": 852.35,
+      "seconds": 24.1
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.7215,
+      "train_ppl": 305.37,
+      "heldout_loss": 6.8813,
+      "heldout_ppl": 973.91,
+      "seconds": 21.1
+    },
+    {
+      "epoch": 4,
+      "train_loss": 5.3366,
+      "train_ppl": 207.81,
+      "heldout_loss": 6.8306,
+      "heldout_ppl": 925.77,
+      "seconds": 23.3
+    },
+    {
+      "epoch": 5,
+      "train_loss": 4.9632,
+      "train_ppl": 143.04,
+      "heldout_loss": 6.9815,
+      "heldout_ppl": 1076.56,
+      "seconds": 21.2
+    },
+    {
+      "epoch": 6,
+      "train_loss": 4.6484,
+      "train_ppl": 104.42,
+      "heldout_loss": 7.0103,
+      "heldout_ppl": 1108.01,
+      "seconds": 20.3
+    },
+    {
+      "epoch": 7,
+      "train_loss": 4.3162,
+      "train_ppl": 74.9,
+      "heldout_loss": 7.1158,
+      "heldout_ppl": 1231.23,
+      "seconds": 438.1
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.9988,
+      "train_ppl": 54.53,
+      "heldout_loss": 7.2199,
+      "heldout_ppl": 1366.41,
+      "seconds": 22.9
+    },
+    {
+      "epoch": 9,
+      "train_loss": 3.6383,
+      "train_ppl": 38.03,
+      "heldout_loss": 7.1567,
+      "heldout_ppl": 1282.72,
+      "seconds": 22.9
+    },
+    {
+      "epoch": 10,
+      "train_loss": 3.3047,
+      "train_ppl": 27.24,
+      "heldout_loss": 7.4068,
+      "heldout_ppl": 1647.12,
+      "seconds": 40.5
+    },
+    {
+      "epoch": 11,
+      "train_loss": 2.9464,
+      "train_ppl": 19.04,
+      "heldout_loss": 7.4676,
+      "heldout_ppl": 1750.34,
+      "seconds": 36.8
+    },
+    {
+      "epoch": 12,
+      "train_loss": 2.7011,
+      "train_ppl": 14.9,
+      "heldout_loss": 7.5295,
+      "heldout_ppl": 1862.08,
+      "seconds": 41.8
+    },
+    {
+      "epoch": 13,
+      "train_loss": 2.4028,
+      "train_ppl": 11.05,
+      "heldout_loss": 7.7427,
+      "heldout_ppl": 2304.61,
+      "seconds": 34.3
+    },
+    {
+      "epoch": 14,
+      "train_loss": 2.1673,
+      "train_ppl": 8.73,
+      "heldout_loss": 7.7991,
+      "heldout_ppl": 2438.44,
+      "seconds": 23.6
+    },
+    {
+      "epoch": 15,
+      "train_loss": 1.9754,
+      "train_ppl": 7.21,
+      "heldout_loss": 7.854,
+      "heldout_ppl": 2576.0,
+      "seconds": 23.4
+    },
+    {
+      "epoch": 16,
+      "train_loss": 1.8277,
+      "train_ppl": 6.22,
+      "heldout_loss": 7.9571,
+      "heldout_ppl": 2855.86,
+      "seconds": 25.1
+    },
+    {
+      "epoch": 17,
+      "train_loss": 1.7329,
+      "train_ppl": 5.66,
+      "heldout_loss": 8.0223,
+      "heldout_ppl": 3048.28,
+      "seconds": 25.4
+    },
+    {
+      "epoch": 18,
+      "train_loss": 1.6204,
+      "train_ppl": 5.06,
+      "heldout_loss": 8.1403,
+      "heldout_ppl": 3429.94,
+      "seconds": 26.2
+    },
+    {
+      "epoch": 19,
+      "train_loss": 1.5275,
+      "train_ppl": 4.61,
+      "heldout_loss": 8.1056,
+      "heldout_ppl": 3312.87,
+      "seconds": 26.4
+    },
+    {
+      "epoch": 20,
+      "train_loss": 1.437,
+      "train_ppl": 4.21,
+      "heldout_loss": 8.2721,
+      "heldout_ppl": 3913.03,
+      "seconds": 25.5
+    }
+  ],
+  "sample_outputs": [
+    {
+      "prompt": "Hello!",
+      "response": "Hello! Great to talk with you. How can I help you today?"
+    },
+    {
+      "prompt": "Which model version are you?",
+      "response": "I am Starv Silver, Version 3 of StarV, trained with 100, 000 word IDs for natural conversation and clear cross - domain answers."
+    },
+    {
+      "prompt": "Connect algorithm, reliability, and documentation into one clear sentence.",
+      "response": "Clear documentation explains how an algorithm works so teams can maintain software with steady reliability."
+    },
+    {
+      "prompt": "Explain HTTP Cache-Control simply.",
+      "response": "Cache - Control tells browsers and proxies how long they can safely reuse a downloaded response instead of asking the server again."
+    },
+    {
+      "prompt": "Hi, can you help me out today?",
+      "response": "I'm doing well, you for asking! How can I assist you today?"
+    },
+    {
+      "prompt": "What makes Starv Silver different as Version 3?",
+      "response": "tags of you like saved copy into the browser to private sites so the real not jump or unexpectedly."
+    },
+    {
+      "prompt": "Connect encryption, backups, and reliability into one clear sentence.",
+      "response": "Clear documentation explains how an algorithm works so teams can maintain software with steady reliability."
+    }
+  ]
+}

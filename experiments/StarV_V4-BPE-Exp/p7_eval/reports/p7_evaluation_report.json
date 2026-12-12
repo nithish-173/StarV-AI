@@ -1,0 +1,92 @@
+{
+  "experiment": "StarV_V4-BPE-Exp",
+  "phase": "P7_Independent_LM_Evaluation",
+  "generated_at": "2026-12-11T20:59:00+05:30",
+  "p7_decision": "PASS_P7_INDEPENDENT_EVAL_COMPLETE",
+  "checkpoint_status": "PRODUCTION_P6_TRAINED",
+  "checkpoint_path": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\experiments\\StarV_V4-BPE-Exp\\p6_lm\\artifacts\\starv_v4_bpe_lm.pt",
+  "checkpoint_sha256": "97c93675daada873273eb1b78a4f1ee2a9cf80dbb284e64d930d2a9ac1d90512",
+  "tokenizer_path": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\experiments\\StarV_V4-BPE-Exp\\p4_bpe\\artifacts\\starv_v4_bpe_tokenizer.json",
+  "test_split_path": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\experiments\\StarV_V4-BPE-Exp\\p3_corpus\\splits\\test.jsonl",
+  "untrained_cross_entropy_baseline": 9.7217,
+  "loss_improved_over_baseline": true,
+  "subsets": {
+    "overall": {
+      "record_count": 102,
+      "utf8_bytes": 123502,
+      "stream_tokens": 18982,
+      "packed_sequences": 149,
+      "evaluated_tokens": 18981,
+      "cross_entropy_loss": 6.6729,
+      "perplexity": 790.7004,
+      "bits_per_byte": 1.4796,
+      "status": "EVALUATED"
+    },
+    "tamil": {
+      "record_count": 24,
+      "utf8_bytes": 52698,
+      "stream_tokens": 2378,
+      "packed_sequences": 19,
+      "evaluated_tokens": 2377,
+      "cross_entropy_loss": 7.3846,
+      "perplexity": 1611.0317,
+      "bits_per_byte": 0.4805,
+      "status": "EVALUATED"
+    },
+    "tanglish": {
+      "record_count": 20,
+      "utf8_bytes": 15789,
+      "stream_tokens": 2893,
+      "packed_sequences": 23,
+      "evaluated_tokens": 2892,
+      "cross_entropy_loss": 6.3661,
+      "perplexity": 581.7903,
+      "bits_per_byte": 1.6823,
+      "status": "EVALUATED"
+    },
+    "code": {
+      "record_count": 12,
+      "utf8_bytes": 15563,
+      "stream_tokens": 5764,
+      "packed_sequences": 46,
+      "evaluated_tokens": 5763,
+      "cross_entropy_loss": 6.3254,
+      "perplexity": 558.602,
+      "bits_per_byte": 3.3793,
+      "status": "EVALUATED"
+    }
+  },
+  "generation_smoke_samples": [
+    {
+      "prompt": "HTTP cookies store session data",
+      "generated_tokens": 16,
+      "continuation": "-lalaaaaaaaaaaa pothu-lalalalalala",
+      "non_empty": true
+    },
+    {
+      "prompt": "தமிழ் இலக்கணம்",
+      "generated_tokens": 16,
+      "continuation": ", whereas, whereas, whereas, whereas, whereas, whereas, whereas whereas,",
+      "non_empty": true
+    },
+    {
+      "prompt": "Python virtual environment setup",
+      "generated_tokens": 16,
+      "continuation": "-lalalalalalalalalalalalalala pothu",
+      "non_empty": true
+    },
+    {
+      "prompt": "def is_prime(n):",
+      "generated_tokens": 16,
+      "continuation": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "non_empty": false
+    }
+  ],
+  "protected_integrity": {
+    "v7_5_pt_sha256": "3c74efc5c68ec7eea311716463b90f044a21051efe5df6afa9bda4ec59de924e",
+    "v7_5_vocab_sha256": "e111afac75b38bb810ca4ec9a1d9eff6c88cb78ced368c1361c3f2f18cb6d49b",
+    "personal_ai_model_pt_sha256": "0e34fcd35715802be218bb1d195a8d40a9456ca405f0e0223bef2f46404d2d1f",
+    "baseline_960_count": 960,
+    "production_models_modified": false
+  }
+}

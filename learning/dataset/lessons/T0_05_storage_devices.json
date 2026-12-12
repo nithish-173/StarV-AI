@@ -1,0 +1,103 @@
+{
+    "lesson": {
+        "id": "T0_05",
+        "track": "technology",
+        "level": "T0",
+        "subject": "Storage Devices",
+        "title": "Understanding Storage Devices",
+        "prerequisites": [
+            "T0_01",
+            "T0_03"
+        ],
+        "learning_objectives": [
+            "Understand what computer storage is",
+            "Understand the purpose of storage devices",
+            "Understand the difference between HDD and SSD",
+            "Identify common storage devices",
+            "Understand the difference between temporary memory and long-term storage"
+        ],
+        "concepts": [
+            {
+                "name": "Computer Storage",
+                "description": "Computer storage keeps data and programs for long-term use."
+            },
+            {
+                "name": "HDD",
+                "description": "A Hard Disk Drive stores data using magnetic disks and mechanical components."
+            },
+            {
+                "name": "SSD",
+                "description": "A Solid State Drive stores data using flash memory and has no moving mechanical parts."
+            },
+            {
+                "name": "External Storage",
+                "description": "External storage devices can be connected to a computer to store or transfer data."
+            },
+            {
+                "name": "Long-Term Storage",
+                "description": "Long-term storage keeps data even when the computer is powered off."
+            }
+        ],
+        "examples": [
+            {
+                "type": "Internal Storage",
+                "examples": [
+                    "HDD",
+                    "SSD"
+                ]
+            },
+            {
+                "type": "External Storage",
+                "examples": [
+                    "USB Flash Drive",
+                    "External HDD",
+                    "External SSD"
+                ]
+            }
+        ],
+        "practice_questions": [
+            {
+                "question": "What is the main purpose of computer storage?",
+                "answer": "To store data and programs for long-term use."
+            },
+            {
+                "question": "What does HDD stand for?",
+                "answer": "Hard Disk Drive"
+            },
+            {
+                "question": "What does SSD stand for?",
+                "answer": "Solid State Drive"
+            },
+            {
+                "question": "Give two examples of storage devices.",
+                "answer": "HDD and SSD"
+            }
+        ],
+        "test": {
+            "passing_score": 80,
+            "questions": [
+                {
+                    "question": "Which device is used for long-term data storage?",
+                    "answer": "SSD"
+                },
+                {
+                    "question": "What does HDD stand for?",
+                    "answer": "Hard Disk Drive"
+                },
+                {
+                    "question": "What does SSD stand for?",
+                    "answer": "Solid State Drive"
+                },
+                {
+                    "question": "Which storage device uses flash memory?",
+                    "answer": "SSD"
+                },
+                {
+                    "question": "Which is an example of external storage?",
+                    "answer": "USB Flash Drive"
+                }
+            ]
+        },
+        "difficulty": "beginner"
+    }
+}

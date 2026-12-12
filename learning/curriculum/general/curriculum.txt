@@ -1,0 +1,70 @@
+{
+  "curriculum": {
+    "name": "General Education",
+    "description": "Progressive general learning curriculum for the Personal AI.",
+    "levels": [
+      {
+        "id": "G0",
+        "name": "Pre-Foundation",
+        "subjects": [
+          "Basic Concepts",
+          "Numbers",
+          "Patterns",
+          "Simple Language",
+          "Simple Instructions"
+        ]
+      },
+      {
+        "id": "G1",
+        "name": "Primary Foundation",
+        "subjects": [
+          "Basic Mathematics",
+          "Language",
+          "Reading",
+          "Everyday Concepts",
+          "Basic Science",
+          "Simple Reasoning"
+        ]
+      },
+      {
+        "id": "G2",
+        "name": "School Foundation",
+        "subjects": [
+          "Mathematics",
+          "Science",
+          "General Knowledge",
+          "Language Understanding",
+          "Logical Reasoning",
+          "Problem Solving"
+        ]
+      },
+      {
+        "id": "G3",
+        "name": "Intermediate",
+        "subjects": [
+          "Algebra",
+          "Geometry",
+          "Probability",
+          "Physics",
+          "Chemistry",
+          "Biology",
+          "History",
+          "Geography",
+          "Structured Reasoning"
+        ]
+      },
+      {
+        "id": "G4",
+        "name": "Advanced Foundation",
+        "subjects": [
+          "Statistics",
+          "Advanced Mathematics",
+          "Scientific Reasoning",
+          "Critical Analysis",
+          "Complex Problem Solving",
+          "Advanced Language Understanding"
+        ]
+      }
+    ]
+  }
+}

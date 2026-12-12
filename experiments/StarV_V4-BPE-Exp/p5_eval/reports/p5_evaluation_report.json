@@ -1,0 +1,391 @@
+{
+  "experiment": "StarV_V4-BPE-Exp",
+  "phase": "P5_Tokenizer_Evaluation",
+  "generated_at": "2026-12-11T18:24:42+05:30",
+  "p5_decision": "PASS_APPROVED_FOR_LM_EXPERIMENT",
+  "p4_source_status": "PRODUCTION_P4_FROZEN",
+  "candidate_tokenizer_path": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\experiments\\StarV_V4-BPE-Exp\\p4_bpe\\artifacts\\starv_v4_bpe_tokenizer.json",
+  "candidate_vocab_size": 16676,
+  "validation_split_eval": {
+    "tokenizer_id": "p4_bpe_16676_val",
+    "p3_test_path": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\experiments\\StarV_V4-BPE-Exp\\p3_corpus\\splits\\validation.jsonl",
+    "status": "EVALUATED",
+    "record_count": 102,
+    "subsets": {
+      "tamil": {
+        "subset": "p3_test_tamil",
+        "record_count": 24,
+        "status": "MEASURED",
+        "utf8_bytes": 51343,
+        "ordinary_tokens": 2429,
+        "prose_words": 1998,
+        "fertility": 1.2157,
+        "bytes_per_token": 21.1375,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "tanglish": {
+        "subset": "p3_test_tanglish",
+        "record_count": 20,
+        "status": "MEASURED",
+        "utf8_bytes": 15690,
+        "ordinary_tokens": 2795,
+        "prose_words": 2054,
+        "fertility": 1.3608,
+        "bytes_per_token": 5.6136,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "code": {
+        "subset": "p3_test_code",
+        "record_count": 12,
+        "status": "MEASURED",
+        "utf8_bytes": 16420,
+        "ordinary_tokens": 5503,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 2.9838,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "overall": {
+        "subset": "p3_test_overall",
+        "record_count": 102,
+        "status": "MEASURED",
+        "utf8_bytes": 124863,
+        "ordinary_tokens": 18963,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 6.5846,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      }
+    },
+    "threshold_evaluation": {
+      "overall_status": "PASS",
+      "gates": {
+        "tamil_fertility": {
+          "measured": 1.2157,
+          "operator": "<=",
+          "threshold": 3.2,
+          "status": "PASS"
+        },
+        "tanglish_fertility": {
+          "measured": 1.3608,
+          "operator": "<=",
+          "threshold": 2.3,
+          "status": "PASS"
+        },
+        "code_bytes_per_token": {
+          "measured": 2.9838,
+          "operator": ">=",
+          "threshold": 2.2,
+          "status": "PASS"
+        },
+        "overall_bytes_per_token": {
+          "measured": 6.5846,
+          "operator": ">=",
+          "threshold": 2.6,
+          "status": "PASS"
+        },
+        "overall_unk_rate": {
+          "measured": 0.0,
+          "operator": "==",
+          "threshold": 0.0,
+          "status": "PASS"
+        }
+      }
+    }
+  },
+  "test_split_eval": {
+    "tokenizer_id": "p4_bpe_16676",
+    "p3_test_path": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\experiments\\StarV_V4-BPE-Exp\\p3_corpus\\splits\\test.jsonl",
+    "status": "EVALUATED",
+    "record_count": 102,
+    "subsets": {
+      "tamil": {
+        "subset": "p3_test_tamil",
+        "record_count": 24,
+        "status": "MEASURED",
+        "utf8_bytes": 52698,
+        "ordinary_tokens": 2330,
+        "prose_words": 2019,
+        "fertility": 1.154,
+        "bytes_per_token": 22.6172,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "tanglish": {
+        "subset": "p3_test_tanglish",
+        "record_count": 20,
+        "status": "MEASURED",
+        "utf8_bytes": 15789,
+        "ordinary_tokens": 2853,
+        "prose_words": 2065,
+        "fertility": 1.3816,
+        "bytes_per_token": 5.5342,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "code": {
+        "subset": "p3_test_code",
+        "record_count": 12,
+        "status": "MEASURED",
+        "utf8_bytes": 15563,
+        "ordinary_tokens": 5740,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 2.7113,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "overall": {
+        "subset": "p3_test_overall",
+        "record_count": 102,
+        "status": "MEASURED",
+        "utf8_bytes": 123502,
+        "ordinary_tokens": 18778,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 6.577,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      }
+    },
+    "threshold_evaluation": {
+      "overall_status": "PASS",
+      "gates": {
+        "tamil_fertility": {
+          "measured": 1.154,
+          "operator": "<=",
+          "threshold": 3.2,
+          "status": "PASS"
+        },
+        "tanglish_fertility": {
+          "measured": 1.3816,
+          "operator": "<=",
+          "threshold": 2.3,
+          "status": "PASS"
+        },
+        "code_bytes_per_token": {
+          "measured": 2.7113,
+          "operator": ">=",
+          "threshold": 2.2,
+          "status": "PASS"
+        },
+        "overall_bytes_per_token": {
+          "measured": 6.577,
+          "operator": ">=",
+          "threshold": 2.6,
+          "status": "PASS"
+        },
+        "overall_unk_rate": {
+          "measured": 0.0,
+          "operator": "==",
+          "threshold": 0.0,
+          "status": "PASS"
+        }
+      }
+    }
+  },
+  "legacy_baselines_on_p3_test": [
+    {
+      "tokenizer_id": "legacy_v2_bpe_4096",
+      "p3_test_path": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\experiments\\StarV_V4-BPE-Exp\\p3_corpus\\splits\\test.jsonl",
+      "status": "EVALUATED",
+      "record_count": 102,
+      "subsets": {
+        "tamil": {
+          "subset": "p3_test_tamil",
+          "record_count": 24,
+          "status": "MEASURED",
+          "utf8_bytes": 52698,
+          "ordinary_tokens": 52698,
+          "prose_words": 2019,
+          "fertility": 26.101,
+          "bytes_per_token": 1.0,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "roundtrip_exact_rate": 1.0
+        },
+        "tanglish": {
+          "subset": "p3_test_tanglish",
+          "record_count": 20,
+          "status": "MEASURED",
+          "utf8_bytes": 15789,
+          "ordinary_tokens": 7060,
+          "prose_words": 2065,
+          "fertility": 3.4189,
+          "bytes_per_token": 2.2364,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "roundtrip_exact_rate": 1.0
+        },
+        "code": {
+          "subset": "p3_test_code",
+          "record_count": 12,
+          "status": "MEASURED",
+          "utf8_bytes": 15563,
+          "ordinary_tokens": 9800,
+          "prose_words": null,
+          "fertility": null,
+          "bytes_per_token": 1.5881,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "roundtrip_exact_rate": 1.0
+        },
+        "overall": {
+          "subset": "p3_test_overall",
+          "record_count": 102,
+          "status": "MEASURED",
+          "utf8_bytes": 123502,
+          "ordinary_tokens": 81333,
+          "prose_words": null,
+          "fertility": null,
+          "bytes_per_token": 1.5185,
+          "unk_tokens": 0,
+          "unk_rate": 0.0,
+          "roundtrip_exact_rate": 1.0
+        }
+      },
+      "threshold_evaluation": {
+        "overall_status": "FAIL_OR_INCOMPLETE",
+        "gates": {
+          "tamil_fertility": {
+            "measured": 26.101,
+            "operator": "<=",
+            "threshold": 3.2,
+            "status": "FAIL"
+          },
+          "tanglish_fertility": {
+            "measured": 3.4189,
+            "operator": "<=",
+            "threshold": 2.3,
+            "status": "FAIL"
+          },
+          "code_bytes_per_token": {
+            "measured": 1.5881,
+            "operator": ">=",
+            "threshold": 2.2,
+            "status": "FAIL"
+          },
+          "overall_bytes_per_token": {
+            "measured": 1.5185,
+            "operator": ">=",
+            "threshold": 2.6,
+            "status": "FAIL"
+          },
+          "overall_unk_rate": {
+            "measured": 0.0,
+            "operator": "==",
+            "threshold": 0.0,
+            "status": "PASS"
+          }
+        }
+      }
+    },
+    {
+      "tokenizer_id": "silver_v4_1_wordid_250000",
+      "p3_test_path": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\experiments\\StarV_V4-BPE-Exp\\p3_corpus\\splits\\test.jsonl",
+      "status": "EVALUATED",
+      "record_count": 102,
+      "subsets": {
+        "tamil": {
+          "subset": "p3_test_tamil",
+          "record_count": 24,
+          "status": "MEASURED",
+          "utf8_bytes": 52698,
+          "ordinary_tokens": 2236,
+          "prose_words": 2019,
+          "fertility": 1.1075,
+          "bytes_per_token": 23.568,
+          "unk_tokens": 1694,
+          "unk_rate": 0.7576,
+          "roundtrip_exact_rate": 0.0
+        },
+        "tanglish": {
+          "subset": "p3_test_tanglish",
+          "record_count": 20,
+          "status": "MEASURED",
+          "utf8_bytes": 15789,
+          "ordinary_tokens": 2762,
+          "prose_words": 2065,
+          "fertility": 1.3375,
+          "bytes_per_token": 5.7165,
+          "unk_tokens": 600,
+          "unk_rate": 0.2172,
+          "roundtrip_exact_rate": 0.0
+        },
+        "code": {
+          "subset": "p3_test_code",
+          "record_count": 12,
+          "status": "MEASURED",
+          "utf8_bytes": 15563,
+          "ordinary_tokens": 4283,
+          "prose_words": null,
+          "fertility": null,
+          "bytes_per_token": 3.6337,
+          "unk_tokens": 272,
+          "unk_rate": 0.0635,
+          "roundtrip_exact_rate": 0.0
+        },
+        "overall": {
+          "subset": "p3_test_overall",
+          "record_count": 102,
+          "status": "MEASURED",
+          "utf8_bytes": 123502,
+          "ordinary_tokens": 16334,
+          "prose_words": null,
+          "fertility": null,
+          "bytes_per_token": 7.561,
+          "unk_tokens": 2916,
+          "unk_rate": 0.1785,
+          "roundtrip_exact_rate": 0.0098
+        }
+      },
+      "threshold_evaluation": {
+        "overall_status": "FAIL_OR_INCOMPLETE",
+        "gates": {
+          "tamil_fertility": {
+            "measured": 1.1075,
+            "operator": "<=",
+            "threshold": 3.2,
+            "status": "PASS"
+          },
+          "tanglish_fertility": {
+            "measured": 1.3375,
+            "operator": "<=",
+            "threshold": 2.3,
+            "status": "PASS"
+          },
+          "code_bytes_per_token": {
+            "measured": 3.6337,
+            "operator": ">=",
+            "threshold": 2.2,
+            "status": "PASS"
+          },
+          "overall_bytes_per_token": {
+            "measured": 7.561,
+            "operator": ">=",
+            "threshold": 2.6,
+            "status": "PASS"
+          },
+          "overall_unk_rate": {
+            "measured": 0.1785,
+            "operator": "==",
+            "threshold": 0.0,
+            "status": "FAIL"
+          }
+        }
+      }
+    }
+  ]
+}

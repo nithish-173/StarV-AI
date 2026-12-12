@@ -1,0 +1,159 @@
+{
+  "experiment": "StarV_V4-BPE-Exp",
+  "phase": "P3_Validation_And_Corpus_Freeze",
+  "generated_at": "2026-12-11T18:23:43+05:30",
+  "p2_input_path": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\experiments\\StarV_V4-BPE-Exp\\p2_corpus\\validated\\p2_validated_records.jsonl",
+  "freeze_status": "FROZEN_FOR_P4",
+  "gates": {
+    "structural_and_utf8": "PASS",
+    "protected_isolation_and_960_baseline": "PASS",
+    "cross_split_leakage": "PASS",
+    "unicode_and_tamil_audit": "PASS",
+    "p1_corpus_quotas": "PASS"
+  },
+  "metrics_summary": {
+    "validated_records": 1011,
+    "validation_errors": 0,
+    "prose_word_count": 100351,
+    "prose_word_target": 100000,
+    "code_lexical_token_count": 22341,
+    "code_lexical_token_target": 20000,
+    "split_record_counts": {
+      "train": 807,
+      "validation": 102,
+      "test": 102
+    }
+  },
+  "prose_quota_gates": {
+    "english_general_knowledge_communication": {
+      "collected": 20068,
+      "target": 20000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "english_science_technology": {
+      "collected": 15040,
+      "target": 15000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "tamil": {
+      "collected": 20024,
+      "target": 20000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "tanglish": {
+      "collected": 20051,
+      "target": 20000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "cs_technical_explanations": {
+      "collected": 15038,
+      "target": 15000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "reasoning_instructions": {
+      "collected": 10130,
+      "target": 10000,
+      "shortfall": 0,
+      "status": "PASS"
+    }
+  },
+  "code_quota_gates": {
+    "python": {
+      "collected": 4554,
+      "target": 4000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "c_cpp_java": {
+      "collected": 4060,
+      "target": 4000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "javascript_html_css": {
+      "collected": 4690,
+      "target": 3000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "sql_database": {
+      "collected": 2022,
+      "target": 2000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "json_xml_config": {
+      "collected": 2010,
+      "target": 2000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "shell": {
+      "collected": 2001,
+      "target": 2000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "algorithms_pseudocode": {
+      "collected": 2003,
+      "target": 2000,
+      "shortfall": 0,
+      "status": "PASS"
+    },
+    "paths_operators_identifiers": {
+      "collected": 1001,
+      "target": 1000,
+      "shortfall": 0,
+      "status": "PASS"
+    }
+  },
+  "unicode_audit": {
+    "total_records": 1011,
+    "nfc_compliant_records": 1011,
+    "nfkc_compliant_records": 1007,
+    "tamil_script_records": 236,
+    "tamil_nfc_compliant_records": 236,
+    "tamil_combining_mark_count": 67940,
+    "tamil_records_with_decomposable_forms": 236,
+    "status": "PASS"
+  },
+  "cross_split_leakage_audit": {
+    "status": "PASS",
+    "document_id_overlaps": {
+      "train_vs_validation": [],
+      "train_vs_test": [],
+      "validation_vs_test": []
+    },
+    "record_id_overlaps": {
+      "train_vs_validation": [],
+      "train_vs_test": [],
+      "validation_vs_test": []
+    },
+    "sha256_overlaps": {
+      "train_vs_validation": [],
+      "train_vs_test": [],
+      "validation_vs_test": []
+    },
+    "normalized_text_overlap_counts": {
+      "train_vs_validation": 0,
+      "train_vs_test": 0,
+      "validation_vs_test": 0
+    }
+  },
+  "baseline_segregation": {
+    "baseline_records_count": 960,
+    "baseline_artifacts_count": 11,
+    "zero_overlap_verified": true
+  },
+  "protected_checkpoints": {
+    "v7_5_pt_sha256": "3c74efc5c68ec7eea311716463b90f044a21051efe5df6afa9bda4ec59de924e",
+    "v7_5_vocab_sha256": "e111afac75b38bb810ca4ec9a1d9eff6c88cb78ced368c1361c3f2f18cb6d49b",
+    "personal_ai_model_pt_sha256": "0e34fcd35715802be218bb1d195a8d40a9456ca405f0e0223bef2f46404d2d1f"
+  },
+  "errors": []
+}

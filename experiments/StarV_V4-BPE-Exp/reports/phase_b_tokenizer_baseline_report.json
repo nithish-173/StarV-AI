@@ -1,0 +1,661 @@
+{
+  "report_type": "phase_b_existing_tokenizer_baseline_audit",
+  "mode": "READ_ONLY",
+  "baseline_corpus_path": "experiments\\StarV_V4-BPE-Exp\\corpus\\validated\\validated_records.jsonl",
+  "baseline_counts": {
+    "english": 400,
+    "code": 560,
+    "total": 960
+  },
+  "note": "English and Code metrics use the immutable 960 baseline. Tamil and Tanglish metrics are clearly isolated DIAGNOSTIC probes because P2 prose corpora currently hold 0 records. This audit does not authorize P4 tokenizer training.",
+  "tokenizers": [
+    {
+      "tokenizer_id": "v1_byte_bpe_1024",
+      "family": "Byte-BPE",
+      "path": "ai_core\\starv_llm_v1_tokenizer.json",
+      "vocab_size": 1024,
+      "embedding_params_at_d96": 98304,
+      "embedding_params_at_d512": 524288,
+      "baseline_english_400": {
+        "subset": "baseline_english_400",
+        "record_count": 400,
+        "status": "MEASURED",
+        "utf8_bytes": 83332,
+        "ordinary_tokens": 40113,
+        "prose_words": 13415,
+        "fertility": 2.9902,
+        "bytes_per_token": 2.0774,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "baseline_code_560": {
+        "subset": "baseline_code_560",
+        "record_count": 560,
+        "status": "MEASURED",
+        "utf8_bytes": 149476,
+        "ordinary_tokens": 110209,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 1.3563,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "baseline_overall_960": {
+        "subset": "baseline_overall_960",
+        "record_count": 960,
+        "status": "MEASURED",
+        "utf8_bytes": 232808,
+        "ordinary_tokens": 150322,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 1.5487,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "diagnostic_tamil_probe": {
+        "subset": "diagnostic_tamil_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 957,
+        "ordinary_tokens": 957,
+        "prose_words": 39,
+        "fertility": 24.5385,
+        "bytes_per_token": 1.0,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "diagnostic_tanglish_probe": {
+        "subset": "diagnostic_tanglish_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 270,
+        "ordinary_tokens": 148,
+        "prose_words": 34,
+        "fertility": 4.3529,
+        "bytes_per_token": 1.8243,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "diagnostic_p1_gate_check": {
+        "overall_status": "FAIL_OR_INCOMPLETE",
+        "gates": {
+          "tamil_fertility": {
+            "measured": 24.5385,
+            "operator": "<=",
+            "threshold": 3.2,
+            "status": "FAIL"
+          },
+          "tanglish_fertility": {
+            "measured": 4.3529,
+            "operator": "<=",
+            "threshold": 2.3,
+            "status": "FAIL"
+          },
+          "code_bytes_per_token": {
+            "measured": 1.3563,
+            "operator": ">=",
+            "threshold": 2.2,
+            "status": "FAIL"
+          },
+          "overall_bytes_per_token": {
+            "measured": 1.5487,
+            "operator": ">=",
+            "threshold": 2.6,
+            "status": "FAIL"
+          },
+          "overall_unk_rate": {
+            "measured": 0.0,
+            "operator": "==",
+            "threshold": 0.0,
+            "status": "PASS"
+          }
+        }
+      }
+    },
+    {
+      "tokenizer_id": "v2_byte_bpe_4096",
+      "family": "Byte-BPE",
+      "path": "ai_core\\starv_llm_v2_tokenizer.json",
+      "vocab_size": 4096,
+      "embedding_params_at_d96": 393216,
+      "embedding_params_at_d512": 2097152,
+      "baseline_english_400": {
+        "subset": "baseline_english_400",
+        "record_count": 400,
+        "status": "MEASURED",
+        "utf8_bytes": 83332,
+        "ordinary_tokens": 26175,
+        "prose_words": 13415,
+        "fertility": 1.9512,
+        "bytes_per_token": 3.1836,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "baseline_code_560": {
+        "subset": "baseline_code_560",
+        "record_count": 560,
+        "status": "MEASURED",
+        "utf8_bytes": 149476,
+        "ordinary_tokens": 90478,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 1.6521,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "baseline_overall_960": {
+        "subset": "baseline_overall_960",
+        "record_count": 960,
+        "status": "MEASURED",
+        "utf8_bytes": 232808,
+        "ordinary_tokens": 116653,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 1.9957,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "diagnostic_tamil_probe": {
+        "subset": "diagnostic_tamil_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 957,
+        "ordinary_tokens": 951,
+        "prose_words": 39,
+        "fertility": 24.3846,
+        "bytes_per_token": 1.0063,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "diagnostic_tanglish_probe": {
+        "subset": "diagnostic_tanglish_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 270,
+        "ordinary_tokens": 104,
+        "prose_words": 34,
+        "fertility": 3.0588,
+        "bytes_per_token": 2.5962,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "diagnostic_p1_gate_check": {
+        "overall_status": "FAIL_OR_INCOMPLETE",
+        "gates": {
+          "tamil_fertility": {
+            "measured": 24.3846,
+            "operator": "<=",
+            "threshold": 3.2,
+            "status": "FAIL"
+          },
+          "tanglish_fertility": {
+            "measured": 3.0588,
+            "operator": "<=",
+            "threshold": 2.3,
+            "status": "FAIL"
+          },
+          "code_bytes_per_token": {
+            "measured": 1.6521,
+            "operator": ">=",
+            "threshold": 2.2,
+            "status": "FAIL"
+          },
+          "overall_bytes_per_token": {
+            "measured": 1.9957,
+            "operator": ">=",
+            "threshold": 2.6,
+            "status": "FAIL"
+          },
+          "overall_unk_rate": {
+            "measured": 0.0,
+            "operator": "==",
+            "threshold": 0.0,
+            "status": "PASS"
+          }
+        }
+      }
+    },
+    {
+      "tokenizer_id": "brain_wordid_52k",
+      "family": "Word-ID",
+      "path": "ai_core\\starv_brain_52k_tokenizer.json",
+      "vocab_size": 52000,
+      "embedding_params_at_d96": 4992000,
+      "embedding_params_at_d512": 26624000,
+      "baseline_english_400": {
+        "subset": "baseline_english_400",
+        "record_count": 400,
+        "status": "MEASURED",
+        "utf8_bytes": 83332,
+        "ordinary_tokens": 17502,
+        "prose_words": 13415,
+        "fertility": 1.3047,
+        "bytes_per_token": 4.7613,
+        "unk_tokens": 398,
+        "unk_rate": 0.0227,
+        "roundtrip_exact_rate": 0.185
+      },
+      "baseline_code_560": {
+        "subset": "baseline_code_560",
+        "record_count": 560,
+        "status": "MEASURED",
+        "utf8_bytes": 149476,
+        "ordinary_tokens": 45978,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 3.251,
+        "unk_tokens": 4652,
+        "unk_rate": 0.1012,
+        "roundtrip_exact_rate": 0.0
+      },
+      "baseline_overall_960": {
+        "subset": "baseline_overall_960",
+        "record_count": 960,
+        "status": "MEASURED",
+        "utf8_bytes": 232808,
+        "ordinary_tokens": 63480,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 3.6674,
+        "unk_tokens": 5050,
+        "unk_rate": 0.0796,
+        "roundtrip_exact_rate": 0.0771
+      },
+      "diagnostic_tamil_probe": {
+        "subset": "diagnostic_tamil_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 957,
+        "ordinary_tokens": 46,
+        "prose_words": 39,
+        "fertility": 1.1795,
+        "bytes_per_token": 20.8043,
+        "unk_tokens": 34,
+        "unk_rate": 0.7391,
+        "roundtrip_exact_rate": 0.0
+      },
+      "diagnostic_tanglish_probe": {
+        "subset": "diagnostic_tanglish_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 270,
+        "ordinary_tokens": 50,
+        "prose_words": 34,
+        "fertility": 1.4706,
+        "bytes_per_token": 5.4,
+        "unk_tokens": 13,
+        "unk_rate": 0.26,
+        "roundtrip_exact_rate": 0.0
+      },
+      "diagnostic_p1_gate_check": {
+        "overall_status": "FAIL_OR_INCOMPLETE",
+        "gates": {
+          "tamil_fertility": {
+            "measured": 1.1795,
+            "operator": "<=",
+            "threshold": 3.2,
+            "status": "PASS"
+          },
+          "tanglish_fertility": {
+            "measured": 1.4706,
+            "operator": "<=",
+            "threshold": 2.3,
+            "status": "PASS"
+          },
+          "code_bytes_per_token": {
+            "measured": 3.251,
+            "operator": ">=",
+            "threshold": 2.2,
+            "status": "PASS"
+          },
+          "overall_bytes_per_token": {
+            "measured": 3.6674,
+            "operator": ">=",
+            "threshold": 2.6,
+            "status": "PASS"
+          },
+          "overall_unk_rate": {
+            "measured": 0.0796,
+            "operator": "==",
+            "threshold": 0.0,
+            "status": "FAIL"
+          }
+        }
+      }
+    },
+    {
+      "tokenizer_id": "silver_v3_wordid_100k",
+      "family": "Word-ID",
+      "path": "ai_core\\starv_silver_v3_tokenizer.json",
+      "vocab_size": 100000,
+      "embedding_params_at_d96": 9600000,
+      "embedding_params_at_d512": 51200000,
+      "baseline_english_400": {
+        "subset": "baseline_english_400",
+        "record_count": 400,
+        "status": "MEASURED",
+        "utf8_bytes": 83332,
+        "ordinary_tokens": 17502,
+        "prose_words": 13415,
+        "fertility": 1.3047,
+        "bytes_per_token": 4.7613,
+        "unk_tokens": 397,
+        "unk_rate": 0.0227,
+        "roundtrip_exact_rate": 0.2025
+      },
+      "baseline_code_560": {
+        "subset": "baseline_code_560",
+        "record_count": 560,
+        "status": "MEASURED",
+        "utf8_bytes": 149476,
+        "ordinary_tokens": 45978,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 3.251,
+        "unk_tokens": 4478,
+        "unk_rate": 0.0974,
+        "roundtrip_exact_rate": 0.0
+      },
+      "baseline_overall_960": {
+        "subset": "baseline_overall_960",
+        "record_count": 960,
+        "status": "MEASURED",
+        "utf8_bytes": 232808,
+        "ordinary_tokens": 63480,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 3.6674,
+        "unk_tokens": 4875,
+        "unk_rate": 0.0768,
+        "roundtrip_exact_rate": 0.0844
+      },
+      "diagnostic_tamil_probe": {
+        "subset": "diagnostic_tamil_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 957,
+        "ordinary_tokens": 46,
+        "prose_words": 39,
+        "fertility": 1.1795,
+        "bytes_per_token": 20.8043,
+        "unk_tokens": 34,
+        "unk_rate": 0.7391,
+        "roundtrip_exact_rate": 0.0
+      },
+      "diagnostic_tanglish_probe": {
+        "subset": "diagnostic_tanglish_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 270,
+        "ordinary_tokens": 50,
+        "prose_words": 34,
+        "fertility": 1.4706,
+        "bytes_per_token": 5.4,
+        "unk_tokens": 13,
+        "unk_rate": 0.26,
+        "roundtrip_exact_rate": 0.0
+      },
+      "diagnostic_p1_gate_check": {
+        "overall_status": "FAIL_OR_INCOMPLETE",
+        "gates": {
+          "tamil_fertility": {
+            "measured": 1.1795,
+            "operator": "<=",
+            "threshold": 3.2,
+            "status": "PASS"
+          },
+          "tanglish_fertility": {
+            "measured": 1.4706,
+            "operator": "<=",
+            "threshold": 2.3,
+            "status": "PASS"
+          },
+          "code_bytes_per_token": {
+            "measured": 3.251,
+            "operator": ">=",
+            "threshold": 2.2,
+            "status": "PASS"
+          },
+          "overall_bytes_per_token": {
+            "measured": 3.6674,
+            "operator": ">=",
+            "threshold": 2.6,
+            "status": "PASS"
+          },
+          "overall_unk_rate": {
+            "measured": 0.0768,
+            "operator": "==",
+            "threshold": 0.0,
+            "status": "FAIL"
+          }
+        }
+      }
+    },
+    {
+      "tokenizer_id": "silver_v4_wordid_150k",
+      "family": "Word-ID",
+      "path": "ai_core\\starv_silver_v4_tokenizer.json",
+      "vocab_size": 150000,
+      "embedding_params_at_d96": 14400000,
+      "embedding_params_at_d512": 76800000,
+      "baseline_english_400": {
+        "subset": "baseline_english_400",
+        "record_count": 400,
+        "status": "MEASURED",
+        "utf8_bytes": 83332,
+        "ordinary_tokens": 17502,
+        "prose_words": 13415,
+        "fertility": 1.3047,
+        "bytes_per_token": 4.7613,
+        "unk_tokens": 384,
+        "unk_rate": 0.0219,
+        "roundtrip_exact_rate": 0.205
+      },
+      "baseline_code_560": {
+        "subset": "baseline_code_560",
+        "record_count": 560,
+        "status": "MEASURED",
+        "utf8_bytes": 149476,
+        "ordinary_tokens": 45978,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 3.251,
+        "unk_tokens": 4260,
+        "unk_rate": 0.0927,
+        "roundtrip_exact_rate": 0.0
+      },
+      "baseline_overall_960": {
+        "subset": "baseline_overall_960",
+        "record_count": 960,
+        "status": "MEASURED",
+        "utf8_bytes": 232808,
+        "ordinary_tokens": 63480,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 3.6674,
+        "unk_tokens": 4644,
+        "unk_rate": 0.0732,
+        "roundtrip_exact_rate": 0.0854
+      },
+      "diagnostic_tamil_probe": {
+        "subset": "diagnostic_tamil_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 957,
+        "ordinary_tokens": 46,
+        "prose_words": 39,
+        "fertility": 1.1795,
+        "bytes_per_token": 20.8043,
+        "unk_tokens": 34,
+        "unk_rate": 0.7391,
+        "roundtrip_exact_rate": 0.0
+      },
+      "diagnostic_tanglish_probe": {
+        "subset": "diagnostic_tanglish_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 270,
+        "ordinary_tokens": 50,
+        "prose_words": 34,
+        "fertility": 1.4706,
+        "bytes_per_token": 5.4,
+        "unk_tokens": 13,
+        "unk_rate": 0.26,
+        "roundtrip_exact_rate": 0.0
+      },
+      "diagnostic_p1_gate_check": {
+        "overall_status": "FAIL_OR_INCOMPLETE",
+        "gates": {
+          "tamil_fertility": {
+            "measured": 1.1795,
+            "operator": "<=",
+            "threshold": 3.2,
+            "status": "PASS"
+          },
+          "tanglish_fertility": {
+            "measured": 1.4706,
+            "operator": "<=",
+            "threshold": 2.3,
+            "status": "PASS"
+          },
+          "code_bytes_per_token": {
+            "measured": 3.251,
+            "operator": ">=",
+            "threshold": 2.2,
+            "status": "PASS"
+          },
+          "overall_bytes_per_token": {
+            "measured": 3.6674,
+            "operator": ">=",
+            "threshold": 2.6,
+            "status": "PASS"
+          },
+          "overall_unk_rate": {
+            "measured": 0.0732,
+            "operator": "==",
+            "threshold": 0.0,
+            "status": "FAIL"
+          }
+        }
+      }
+    },
+    {
+      "tokenizer_id": "silver_v4_1_wordid_250k",
+      "family": "Word-ID",
+      "path": "ai_core\\starv_silver_v4_1_tokenizer.json",
+      "vocab_size": 250000,
+      "embedding_params_at_d96": 24000000,
+      "embedding_params_at_d512": 128000000,
+      "baseline_english_400": {
+        "subset": "baseline_english_400",
+        "record_count": 400,
+        "status": "MEASURED",
+        "utf8_bytes": 83332,
+        "ordinary_tokens": 17502,
+        "prose_words": 13415,
+        "fertility": 1.3047,
+        "bytes_per_token": 4.7613,
+        "unk_tokens": 351,
+        "unk_rate": 0.0201,
+        "roundtrip_exact_rate": 0.265
+      },
+      "baseline_code_560": {
+        "subset": "baseline_code_560",
+        "record_count": 560,
+        "status": "MEASURED",
+        "utf8_bytes": 149476,
+        "ordinary_tokens": 45978,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 3.251,
+        "unk_tokens": 3858,
+        "unk_rate": 0.0839,
+        "roundtrip_exact_rate": 0.0
+      },
+      "baseline_overall_960": {
+        "subset": "baseline_overall_960",
+        "record_count": 960,
+        "status": "MEASURED",
+        "utf8_bytes": 232808,
+        "ordinary_tokens": 63480,
+        "prose_words": null,
+        "fertility": null,
+        "bytes_per_token": 3.6674,
+        "unk_tokens": 4209,
+        "unk_rate": 0.0663,
+        "roundtrip_exact_rate": 0.1104
+      },
+      "diagnostic_tamil_probe": {
+        "subset": "diagnostic_tamil_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 957,
+        "ordinary_tokens": 46,
+        "prose_words": 39,
+        "fertility": 1.1795,
+        "bytes_per_token": 20.8043,
+        "unk_tokens": 0,
+        "unk_rate": 0.0,
+        "roundtrip_exact_rate": 1.0
+      },
+      "diagnostic_tanglish_probe": {
+        "subset": "diagnostic_tanglish_probe",
+        "record_count": 3,
+        "status": "MEASURED",
+        "utf8_bytes": 270,
+        "ordinary_tokens": 50,
+        "prose_words": 34,
+        "fertility": 1.4706,
+        "bytes_per_token": 5.4,
+        "unk_tokens": 3,
+        "unk_rate": 0.06,
+        "roundtrip_exact_rate": 0.0
+      },
+      "diagnostic_p1_gate_check": {
+        "overall_status": "FAIL_OR_INCOMPLETE",
+        "gates": {
+          "tamil_fertility": {
+            "measured": 1.1795,
+            "operator": "<=",
+            "threshold": 3.2,
+            "status": "PASS"
+          },
+          "tanglish_fertility": {
+            "measured": 1.4706,
+            "operator": "<=",
+            "threshold": 2.3,
+            "status": "PASS"
+          },
+          "code_bytes_per_token": {
+            "measured": 3.251,
+            "operator": ">=",
+            "threshold": 2.2,
+            "status": "PASS"
+          },
+          "overall_bytes_per_token": {
+            "measured": 3.6674,
+            "operator": ">=",
+            "threshold": 2.6,
+            "status": "PASS"
+          },
+          "overall_unk_rate": {
+            "measured": 0.0663,
+            "operator": "==",
+            "threshold": 0.0,
+            "status": "FAIL"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{"text_a":"The processor executes instructions and performs calculations.","text_b":"The CPU runs program instructions and carries out computations.","label":1}
+{"text_a":"RAM stores data temporarily for running programs.","text_b":"Memory temporarily holds data used by active applications.","label":1}
+{"text_a":"A keyboard is an input device.","text_b":"A monitor displays output from a computer.","label":0}
+{"text_a":"An operating system manages computer hardware.","text_b":"The OS controls and manages hardware resources.","label":1}
+{"text_a":"A hard disk stores data permanently.","text_b":"A keyboard is used to enter information.","label":0}
+{"text_a":"The CPU executes program instructions.","text_b":"The processor carries out instructions for programs.","label":1}
+{"text_a": "The processor performs computations.", "text_b": "The CPU carries out calculations.", "label": 1}
+{"text_a": "The CPU executes instructions.", "text_b": "A keyboard enters information into a computer.", "label": 0}
+{"text_a": "RAM temporarily holds data for active programs.", "text_b": "Computer memory keeps information available while applications run.", "label": 1}
+{"text_a": "Memory stores data temporarily while software is running.", "text_b": "RAM provides temporary storage for running applications.", "label": 1}
+{"text_a": "RAM temporarily stores data.", "text_b": "A monitor displays visual information.", "label": 0}
+{"text_a": "An operating system manages computer hardware.", "text_b": "System software controls hardware resources.", "label": 1}
+{"text_a": "The OS manages system resources.", "text_b": "An operating system coordinates computer resources.", "label": 1}
+{"text_a": "The operating system manages hardware.", "text_b": "A printer produces physical documents.", "label": 0}
+{"text_a": "A keyboard is used to enter information.", "text_b": "A keyboard allows users to input information.", "label": 1}
+{"text_a": "A monitor displays visual output.", "text_b": "A display shows information to the user.", "label": 1}
+{"text_a": "A keyboard is an input device.", "text_b": "A monitor is an output device.", "label": 0}
+{"text_a": "An SSD stores data persistently.", "text_b": "A solid state drive provides permanent data storage.", "label": 1}
+{"text_a": "A hard disk stores files for long-term use.", "text_b": "An HDD provides persistent storage for data.", "label": 1}
+{"text_a": "A storage drive keeps data permanently.", "text_b": "A CPU executes program instructions.", "label": 0}

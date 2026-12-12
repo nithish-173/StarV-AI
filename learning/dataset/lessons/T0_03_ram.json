@@ -1,0 +1,115 @@
+{
+    "lesson": {
+        "id": "T0_03",
+        "track": "technology",
+        "level": "T0",
+        "subject": "RAM",
+        "title": "Understanding Random Access Memory",
+        "prerequisites": [
+            "T0_01",
+            "T0_02"
+        ],
+        "learning_objectives": [
+            "Understand what RAM is",
+            "Understand why computers use RAM",
+            "Understand the difference between RAM and storage",
+            "Understand RAM capacity",
+            "Understand the basic relationship between RAM and running programs"
+        ],
+        "concepts": [
+            {
+                "name": "RAM",
+                "description": "Random Access Memory is temporary working memory used by a computer to store data and program instructions that are currently being used."
+            },
+            {
+                "name": "Volatile Memory",
+                "description": "Volatile memory loses its stored data when electrical power is removed. RAM is a type of volatile memory."
+            },
+            {
+                "name": "RAM Capacity",
+                "description": "RAM capacity describes how much data can be held in RAM at one time and is commonly measured in gigabytes (GB)."
+            },
+            {
+                "name": "RAM and Running Programs",
+                "description": "When a program runs, the operating system loads relevant program data and instructions into RAM so the CPU can access them quickly."
+            },
+            {
+                "name": "RAM and Storage",
+                "description": "RAM is temporary working memory, while SSDs and HDDs provide persistent storage for data and programs."
+            }
+        ],
+        "examples": [
+            {
+                "concept": "RAM Capacity",
+                "examples": [
+                    "4 GB RAM",
+                    "8 GB RAM",
+                    "16 GB RAM",
+                    "32 GB RAM"
+                ]
+            },
+            {
+                "concept": "Volatile Memory",
+                "examples": [
+                    "RAM loses its active contents when the computer is powered off."
+                ]
+            },
+            {
+                "concept": "RAM and Running Programs",
+                "examples": [
+                    "Opening a web browser uses RAM.",
+                    "Running a code editor uses RAM.",
+                    "Playing a game uses RAM."
+                ]
+            }
+        ],
+        "practice_questions": [
+            {
+                "question": "What does RAM stand for?",
+                "answer": "Random Access Memory"
+            },
+            {
+                "question": "Is RAM temporary or permanent memory?",
+                "answer": "RAM is temporary memory."
+            },
+            {
+                "question": "What happens to data stored in RAM when power is removed?",
+                "answer": "The data in RAM is lost because RAM is volatile memory."
+            },
+            {
+                "question": "What unit is commonly used to describe RAM capacity?",
+                "answer": "Gigabytes (GB)"
+            },
+            {
+                "question": "What is the main difference between RAM and storage?",
+                "answer": "RAM is temporary working memory, while storage keeps data persistently."
+            }
+        ],
+        "test": {
+            "passing_score": 80,
+            "questions": [
+                {
+                    "question": "What does RAM stand for?",
+                    "answer": "Random Access Memory"
+                },
+                {
+                    "question": "Why is RAM called volatile memory?",
+                    "answer": "Because its stored data is lost when electrical power is removed."
+                },
+                {
+                    "question": "Which is temporary working memory: RAM or SSD?",
+                    "answer": "RAM"
+                },
+                {
+                    "question": "What is 16 GB an example of?",
+                    "answer": "RAM capacity"
+                },
+                {
+                    "question": "Why does a running program use RAM?",
+                    "answer": "The operating system loads relevant program data and instructions into RAM so the CPU can access them quickly."
+                }
+            ]
+        },
+        "difficulty": "beginner"
+    }
+}

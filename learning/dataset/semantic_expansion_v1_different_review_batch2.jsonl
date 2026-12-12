@@ -1,0 +1,20 @@
+{"review_id": 21, "text_a": "The processor carries out program instructions.", "text_b": "The CPU coordinates instruction execution.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 22, "text_a": "The processor carries out program instructions.", "text_b": "The processor controls the execution of instructions.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 23, "text_a": "The processor carries out program instructions.", "text_b": "Instruction execution is coordinated by the CPU.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 24, "text_a": "The processor carries out program instructions.", "text_b": "The central processing unit manages instruction processing.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 25, "text_a": "Program instructions are executed by the processor.", "text_b": "The CPU coordinates instruction execution.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 26, "text_a": "Program instructions are executed by the processor.", "text_b": "The processor controls the execution of instructions.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 27, "text_a": "Program instructions are executed by the processor.", "text_b": "Instruction execution is coordinated by the CPU.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 28, "text_a": "Program instructions are executed by the processor.", "text_b": "The central processing unit manages instruction processing.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 29, "text_a": "The central processing unit runs program instructions.", "text_b": "The CPU coordinates instruction execution.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 30, "text_a": "The central processing unit runs program instructions.", "text_b": "The processor controls the execution of instructions.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 31, "text_a": "The central processing unit runs program instructions.", "text_b": "Instruction execution is coordinated by the CPU.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 32, "text_a": "The central processing unit runs program instructions.", "text_b": "The central processing unit manages instruction processing.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 33, "text_a": "The CPU performs arithmetic calculations.", "text_b": "The CPU coordinates instruction execution.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 34, "text_a": "The CPU performs arithmetic calculations.", "text_b": "The processor controls the execution of instructions.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 35, "text_a": "The CPU performs arithmetic calculations.", "text_b": "Instruction execution is coordinated by the CPU.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 36, "text_a": "The CPU performs arithmetic calculations.", "text_b": "The central processing unit manages instruction processing.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 37, "text_a": "The processor carries out mathematical computations.", "text_b": "The CPU coordinates instruction execution.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 38, "text_a": "The processor carries out mathematical computations.", "text_b": "The processor controls the execution of instructions.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 39, "text_a": "The processor carries out mathematical computations.", "text_b": "Instruction execution is coordinated by the CPU.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 40, "text_a": "The processor carries out mathematical computations.", "text_b": "The central processing unit manages instruction processing.", "category": "CPU", "label": 0, "review_status": "PENDING"}

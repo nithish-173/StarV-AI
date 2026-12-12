@@ -1,0 +1,7 @@
+{"source": "README.md", "reason": "Empty file (0 bytes) and no repository open-source license header.", "status": "excluded"}
+{"source": "learning/dataset/*.jsonl", "reason": "Protected existing StarV dataset; excluded per anti-leakage and no-copying rules.", "status": "excluded"}
+{"source": "knowledge/knowledge.json", "reason": "Protected existing StarV knowledge base; excluded per no-copying rule.", "status": "excluded"}
+{"source": "data/personal_ai_users.db & android_devices.json", "reason": "Runtime/private database artifacts; excluded per privacy and permission rules.", "status": "excluded"}
+{"source": "ai_core/*.py, web/*.py, ui/*.py, agent/*.py", "reason": "Protected StarV application code without explicit public reuse LICENSE file.", "status": "excluded"}
+{"source": "Python312/Doc/html/_static/doctools.js, basic.css, classic.css", "reason": "Third-party Sphinx theme assets without standalone LICENSE text inside _static/; excluded due to unclear per-file attribution.", "status": "excluded"}
+{"source": "Tamil & Tanglish local workspace files", "reason": "0 files with Tamil script (U+0B80-U+0BFF) or approved Tanglish corpora exist anywhere in StarV or Python312 local sources.", "status": "shortfall"}

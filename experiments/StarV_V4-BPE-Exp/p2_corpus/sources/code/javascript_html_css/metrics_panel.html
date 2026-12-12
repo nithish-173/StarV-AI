@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Offline Workspace Overview</title>
+  <style>
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(180px, 1fr));
+      gap: 14px;
+      padding: 16px;
+    }
+    .metric-tile {
+      border: 1px solid #d4dbe3;
+      border-radius: 10px;
+      padding: 12px 16px;
+      background-color: #f8fafc;
+    }
+    .metric-label {
+      font-size: 0.85rem;
+      color: #475569;
+    }
+    .metric-value {
+      font-weight: 700;
+      font-size: 1.4rem;
+      color: #0f172a;
+    }
+  </style>
+</head>
+<body>
+  <main class="summary-grid" aria-label="Metrics summary">
+    <section class="metric-tile">
+      <h2 class="metric-label">Validated Records</h2>
+      <p class="metric-value" data-count="960">960</p>
+    </section>
+    <section class="metric-tile">
+      <h2 class="metric-label">Coverage Status</h2>
+      <p class="metric-value">Verified</p>
+    </section>
+    <section class="metric-tile">
+      <h2 class="metric-label">Active Gate</h2>
+      <p class="metric-value">Offline Only</p>
+    </section>
+  </main>
+  <script>
+    const cards = document.querySelectorAll(".metric-tile");
+    cards.forEach((card, index) => {
+      card.setAttribute("data-slot", String(index + 1));
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+[server]
+host = "127.0.0.1"
+port = 8000
+workers = 2
+log_level = "info"
+strict_cors = true
+allowed_origins = ["http://127.0.0.1:5173", "http://localhost:5173"]
+
+[storage]
+db_path = "data/app_state.db"
+wal_mode = true
+backup_dir = "backups/auto"
+
+[security]
+session_max_age_seconds = 28800
+csrf_header = "X-Requested-With"
+allow_external_apis = false
+require_approval_for_exec = true
+
+[telemetry]
+sample_interval_ms = 5000
+enable_water_estimate = true
+history_limit = 500

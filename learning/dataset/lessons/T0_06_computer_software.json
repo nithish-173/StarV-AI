@@ -1,0 +1,111 @@
+{
+    "lesson": {
+        "id": "T0_06",
+        "track": "technology",
+        "level": "T0",
+        "subject": "Computer Software",
+        "title": "Understanding Computer Software",
+        "prerequisites": [
+            "T0_01"
+        ],
+        "learning_objectives": [
+            "Understand what computer software is",
+            "Understand the difference between system software and application software",
+            "Identify common examples of system software",
+            "Identify common examples of application software",
+            "Understand the role of an operating system"
+        ],
+        "concepts": [
+            {
+                "name": "Computer Software",
+                "description": "Software is a collection of programs and instructions that tell a computer what to do."
+            },
+            {
+                "name": "System Software",
+                "description": "System software manages computer hardware and provides a platform for other software to run."
+            },
+            {
+                "name": "Operating System",
+                "description": "An operating system manages computer hardware and software resources and provides services for applications."
+            },
+            {
+                "name": "Application Software",
+                "description": "Application software is designed to help users perform specific tasks."
+            },
+            {
+                "name": "Utility Software",
+                "description": "Utility software helps maintain, manage, monitor, or protect a computer system."
+            }
+        ],
+        "examples": [
+            {
+                "type": "System Software",
+                "examples": [
+                    "Windows",
+                    "Linux",
+                    "macOS"
+                ]
+            },
+            {
+                "type": "Application Software",
+                "examples": [
+                    "Web Browser",
+                    "Text Editor",
+                    "Media Player"
+                ]
+            },
+            {
+                "type": "Utility Software",
+                "examples": [
+                    "Backup Tool",
+                    "Disk Cleanup Tool",
+                    "Antivirus Software"
+                ]
+            }
+        ],
+        "practice_questions": [
+            {
+                "question": "What is computer software?",
+                "answer": "A collection of programs and instructions that tell a computer what to do."
+            },
+            {
+                "question": "What is system software?",
+                "answer": "Software that manages computer hardware and provides a platform for other software."
+            },
+            {
+                "question": "Give two examples of operating systems.",
+                "answer": "Windows and Linux"
+            },
+            {
+                "question": "What is application software?",
+                "answer": "Software designed to help users perform specific tasks."
+            }
+        ],
+        "test": {
+            "passing_score": 80,
+            "questions": [
+                {
+                    "question": "What tells a computer what to do?",
+                    "answer": "Software"
+                },
+                {
+                    "question": "Which type of software manages computer hardware?",
+                    "answer": "System Software"
+                },
+                {
+                    "question": "Which software manages computer resources?",
+                    "answer": "Operating System"
+                },
+                {
+                    "question": "Which type of software helps users perform specific tasks?",
+                    "answer": "Application Software"
+                },
+                {
+                    "question": "Which is an example of system software?",
+                    "answer": "Linux"
+                }
+            ]
+        },
+        "difficulty": "beginner"
+    }
+}

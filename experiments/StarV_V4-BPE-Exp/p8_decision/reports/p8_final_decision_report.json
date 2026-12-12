@@ -1,0 +1,35 @@
+{
+  "experiment": "StarV_V4-BPE-Exp",
+  "phase": "P8_Final_Experiment_Decision",
+  "generated_at": "2026-12-12T08:40:53+05:30",
+  "p8_decision": "EXPERIMENT_PIPELINE_COMPLETE_KEEP_V7_5_CHAMPION_AND_SCALE_P6",
+  "promotion_authorized": false,
+  "champion_checkpoint": "ai_core/semantic_pair_transformer_v7_5.pt",
+  "phase_gates": {
+    "P3_corpus_freeze": "FROZEN_FOR_P4",
+    "P4_bpe_training": "PRODUCTION_P4_FROZEN",
+    "P5_tokenizer_eval": "PASS_APPROVED_FOR_LM_EXPERIMENT",
+    "P6_lm_training": "PRODUCTION_P6_TRAINED",
+    "P7_independent_eval": "PASS_P7_INDEPENDENT_EVAL_COMPLETE"
+  },
+  "key_metrics": {
+    "p3_prose_words": 100351,
+    "p3_code_tokens": 22341,
+    "p4_vocab_size": 16676,
+    "p5_test_tamil_fertility": 1.154,
+    "p5_test_tanglish_fertility": 1.3816,
+    "p5_test_code_bpt": 2.7113,
+    "p5_test_overall_bpt": 6.577,
+    "p6_final_val_loss": 6.7602,
+    "p7_test_loss": 6.6729,
+    "p7_test_perplexity": 790.7004,
+    "p7_test_bits_per_byte": 1.4796
+  },
+  "protected_integrity": {
+    "v7_5_pt_sha256": "3c74efc5c68ec7eea311716463b90f044a21051efe5df6afa9bda4ec59de924e",
+    "v7_5_vocab_sha256": "e111afac75b38bb810ca4ec9a1d9eff6c88cb78ced368c1361c3f2f18cb6d49b",
+    "personal_ai_model_pt_sha256": "0e34fcd35715802be218bb1d195a8d40a9456ca405f0e0223bef2f46404d2d1f",
+    "baseline_960_count": 960,
+    "production_models_modified": false
+  }
+}

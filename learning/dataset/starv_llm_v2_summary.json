@@ -1,0 +1,34 @@
+{
+  "total_pairs": 1624,
+  "train_pairs": 1510,
+  "heldout_pairs": 114,
+  "total_words": 52003,
+  "train_words": 48296,
+  "heldout_words": 3707,
+  "unique_whitespace_tokens": 5004,
+  "domain_counts": {
+    "ai_ml_data": 161,
+    "computing_os_net": 195,
+    "conversation_daily": 236,
+    "everyday_skills_productivity": 125,
+    "math_physics_chem": 134,
+    "programming_engineering": 173,
+    "science_earth_life": 107,
+    "security_privacy": 94,
+    "starv_architecture": 84,
+    "starv_core_legacy_corpus": 315
+  },
+  "domain_words": {
+    "ai_ml_data": 5608,
+    "computing_os_net": 6986,
+    "conversation_daily": 7513,
+    "everyday_skills_productivity": 4066,
+    "math_physics_chem": 4828,
+    "programming_engineering": 6107,
+    "science_earth_life": 3640,
+    "security_privacy": 3260,
+    "starv_architecture": 3571,
+    "starv_core_legacy_corpus": 6424
+  },
+  "train_heldout_prompt_overlap": 0
+}

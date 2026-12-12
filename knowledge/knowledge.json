@@ -1,0 +1,343 @@
+{
+    "CPU": {
+        "description": "The Central Processing Unit is the main processing component of a computer. It executes instructions and performs calculations.",
+        "examples": []
+    },
+    "RAM": {
+        "description": "Random Access Memory is temporary working memory used by a computer to store data and program instructions that are currently being used.",
+        "examples": []
+    },
+    "Storage": {
+        "description": "Storage keeps data and programs for long-term use.",
+        "examples": []
+    },
+    "Input": {
+        "description": "Input devices allow users to provide information to a computer.",
+        "examples": []
+    },
+    "Output": {
+        "description": "Output devices present information produced by a computer.",
+        "examples": []
+    },
+    "CPU Core": {
+        "description": "A CPU core is an individual processing unit inside a CPU. Multiple cores allow a CPU to work on multiple tasks concurrently.",
+        "examples": []
+    },
+    "Control Unit": {
+        "description": "The Control Unit coordinates the execution of instructions and controls the flow of data inside the processor.",
+        "examples": []
+    },
+    "Arithmetic Logic Unit": {
+        "description": "The Arithmetic Logic Unit performs arithmetic operations and logical comparisons.",
+        "examples": []
+    },
+    "CPU Registers": {
+        "description": "Registers are very small and fast storage locations inside the CPU used to temporarily hold data, instructions, and intermediate results.",
+        "examples": []
+    },
+    "Clock Speed": {
+        "description": "Clock speed represents the frequency at which a CPU clock operates and is commonly expressed in gigahertz (GHz).",
+        "examples": []
+    },
+    "Instruction Cycle": {
+        "description": "The instruction cycle is the basic sequence in which a CPU fetches an instruction, decodes it, and executes it.",
+        "examples": []
+    },
+    "Volatile Memory": {
+        "description": "Volatile memory loses its stored data when electrical power is removed. RAM is a type of volatile memory.",
+        "examples": []
+    },
+    "RAM Capacity": {
+        "description": "RAM capacity describes how much data can be held in RAM at one time and is commonly measured in gigabytes (GB).",
+        "examples": []
+    },
+    "RAM and Running Programs": {
+        "description": "When a program runs, the operating system loads relevant program data and instructions into RAM so the CPU can access them quickly.",
+        "examples": []
+    },
+    "RAM and Storage": {
+        "description": "RAM is temporary working memory, while SSDs and HDDs provide persistent storage for data and programs.",
+        "examples": []
+    },
+    "Input Device": {
+        "description": "An input device allows a user to provide data or instructions to a computer.",
+        "examples": []
+    },
+    "Output Device": {
+        "description": "An output device presents information produced by a computer to the user.",
+        "examples": []
+    },
+    "Keyboard": {
+        "description": "A keyboard is an input device used to enter text, numbers, and commands.",
+        "examples": []
+    },
+    "Mouse": {
+        "description": "A mouse is an input device used to point, select, and interact with items on a computer.",
+        "examples": []
+    },
+    "Monitor": {
+        "description": "A monitor is an output device that displays visual information.",
+        "examples": []
+    },
+    "Speaker": {
+        "description": "A speaker is an output device that produces sound.",
+        "examples": []
+    },
+    "Computer Storage": {
+        "description": "Computer storage keeps data and programs for long-term use.",
+        "examples": []
+    },
+    "HDD": {
+        "description": "A Hard Disk Drive stores data using magnetic disks and mechanical components.",
+        "examples": []
+    },
+    "SSD": {
+        "description": "A Solid State Drive stores data using flash memory and has no moving mechanical parts.",
+        "examples": []
+    },
+    "External Storage": {
+        "description": "External storage devices can be connected to a computer to store or transfer data.",
+        "examples": []
+    },
+    "Long-Term Storage": {
+        "description": "Long-term storage keeps data even when the computer is powered off.",
+        "examples": []
+    },
+    "Computer Software": {
+        "description": "Software is a collection of programs and instructions that tell a computer what to do.",
+        "examples": []
+    },
+    "System Software": {
+        "description": "System software manages computer hardware and provides a platform for other software to run.",
+        "examples": []
+    },
+    "Operating System": {
+        "description": "An operating system manages computer hardware and software resources and provides services for applications.",
+        "examples": []
+    },
+    "Application Software": {
+        "description": "Application software is designed to help users perform specific tasks.",
+        "examples": []
+    },
+    "Utility Software": {
+        "description": "Utility software helps maintain, manage, monitor, or protect a computer system.",
+        "examples": []
+    },
+    "Tamil Alphabet": {
+        "description": "The standard Tamil script (தமிழ் எழுத்துக்கள்) has 247 letters: 12 Uyir Ezhuthukkal (vowels: அ, ஆ, இ, ஈ, உ, ஊ, எ, ஏ, ஐ, ஒ, ஓ, ஔ), 18 Mei Ezhuthukkal (consonants with pulli dot: க் through ன்), 216 Uyirmei Ezhuthukkal (consonant-vowel combinations such as க, கா, கி, கீ, கு, கூ), and 1 Ayutha Ezhuthu (ஃ).",
+        "examples": [
+            "Uyir (12 vowels): அ ஆ இ ஈ உ ஊ எ ஏ ஐ ஒ ஓ ஔ",
+            "Mei (18 consonants): க் ங் ச் ஞ் ட் ண் த் ந் ப் ம் ய் ர் ல் வ் ழ் ள் ற் ன்",
+            "Ayutha Ezhuthu (1): ஃ"
+        ]
+    },
+    "Tamil Reading": {
+        "description": "Tamil reading combines vowel length and consonant sound families cleanly: 5 short vowels (Kuril: அ, இ, உ, எ, ஒ) take one beat, 7 long vowels (Nedil: ஆ, ஈ, ஊ, ஏ, ஐ, ஓ, ஔ) take two beats, and the 18 Mei consonants divide into hard Vallinam (க், ச், ட், த், ப், ற்), nasal Mellinam (ங், ஞ், ண், ந், ம், ன்), and medial Idaiyinam (ய், ர், ல், வ், ழ், ள்). Read syllables left to right by pairing the base consonant with its vowel sign (uyirmei), noting special glyphs like ழ் (zh), ற (hard r), and ண/ந/ன.",
+        "examples": [
+            "வணக்கம் (va-ṇak-kam) = வ + ண + க் + க + ம் (Hello / Respectful greeting)",
+            "தமிழ் (ta-miḻ) = த + மி + ழ் (Tamil)"
+        ]
+    },
+    "Tamil Writing": {
+        "description": "Tamil writing attaches vowel diacritics (உயிர்மெய் குறியீடுகள்) around an 18-consonant base letter (அ-series uses the plain base like க). Adding the pulli dot (்) strips the inherent 'a' sound to form a pure consonant (க்), while markers such as ா (ā), ி (i), ீ (ī), ு (u), ூ (ū), ெ (e), ே (ē), ை (ai), ொ (o), ோ (ō), and ௌ (au) turn க் into கா, கி, கீ, கு, கூ, கெ, கே, கை, கொ, கோ, கௌ.",
+        "examples": [
+            "க் + அ = க | க் + ஆ = கா | க் + இ = கி | க் + ஈ = கீ",
+            "நன்றி (nan-ri) = ந + ன் + றி"
+        ]
+    },
+    "Tamil Speaking": {
+        "description": "Teach and practice everyday normal spoken Tamil conversation (பேச்சுத் தமிழ்) using polite expressions and subject-object-verb (SOV) word order. Common phrases: வணக்கம் (Vanakkam - Hello), எப்படி இருக்கீங்க? (Eppadi irukkeenga? - How are you?), நான் நல்லா இருக்கேன் (Naan nallaa irukken - I am doing well), நன்றி (Nandri - Thank you), உங்கள் பெயர் என்ன? (Ungal peyar enna? - What is your name?), புரியல, மறுபடியும் சொல்லுங்க (Puriyala, marupadiyum sollunga - I didn't understand, please say again).",
+        "examples": [
+            "எனக்கு தமிழ் கத்துக்க ஆசை (Enakku Tamil katthukka aasai - I want to learn Tamil)",
+            "சாப்பிட்டீங்களா? (Saappitteengala? - Have you eaten?)"
+        ]
+    },
+    "Java": {
+        "description": "Java is a strongly typed, class-based, object-oriented programming language designed around 'Write Once, Run Anywhere' by compiling source code into bytecode executed on the Java Virtual Machine (JVM). A minimal Hello World program is: public class Main { public static void main(String[] args) { System.out.println(\"Hello, World!\"); } }",
+        "examples": [
+            "public class Main { public static void main(String[] args) { System.out.println(\"Hello, World!\"); } }"
+        ]
+    },
+    "Knowledge": {
+        "description": "Knowledge is justified, structured, and actionable understanding formed by organizing verified facts, concepts, relationships, and experience so questions can be reasoned through and answered accurately.",
+        "examples": [
+            "Declarative knowledge explains facts (what something is); procedural knowledge explains how to perform a task."
+        ]
+    },
+    "StarV AI": {
+        "description": "StarV AI is a local-first personal AI assistant architecture powered by Starv Silver-3 (v4.1, 250,000 word-ID vocabulary) supporting multiple human languages, software development, and verified internet research for unknown questions.",
+        "examples": [
+            "Ask StarV AI about assistant status, Tamil literacy, general knowledge, or enable Web Research for unknown questions."
+        ]
+    },
+    "Sheela Rajkumar": {
+        "description": "Adhuve Dharmam Viji Movie Buff Tamil 2022 Seethai Seethai Jolly Wood 2022 Vanakam Tamizha Herself Sun TV Guest 2022 Something Something Herself Adithya TV January 2025. Retrieved 9 April 2025. Darshan, Navein (15 July 2019). &quot;Vanakam sumo&quot;. The New Indian Express. Archived from the original on 10 April 2025 Tamil, Tamilan TV, and Sun TV. She has also worked on the morning show Vanakam Tamizha on Sun TV. Sampath made cameo appearances in Sarkar (2018) and",
+        "examples": [
+            "Vanakam",
+            "https://en.wikipedia.org/wiki/Sheela_Rajkumar",
+            "https://en.wikipedia.org/wiki/Sumo_%28film%29"
+        ]
+    },
+    "Hello, world": {
+        "description": "A \"Hello, world\" program is usually a simple computer program that outputs a message similar to \"Hello, world\". The text may be printed out or displayed introduced the \"Hello, World!\" program, which prints only the text \"hello, world\" as an illustration of a minimal working C program. Since then, many to the C standard is also a valid C++ hello world program. The following is adapted from Bjarne Stroustrup's version of the Hello world program that uses",
+        "examples": [
+            "create a hello world program",
+            "https://en.wikipedia.org/wiki/Hello%2C_world",
+            "https://en.wikipedia.org/wiki/Reflective_programming",
+            "Write a C++ Hello World program",
+            "https://en.wikipedia.org/wiki/The_C_Programming_Language"
+        ]
+    },
+    "Google": {
+        "description": "Google LLC (also known simply as Google and pronounced /ˈɡuː.ɡəl/ or GOO-gəl) is an American multinational technology corporation focused on information Google Chrome is a cross-platform web browser developed by Google. It was launched in September 2008 for Microsoft Windows, built with free and open-source Google+ (sometimes written as Google Plus, stylized as G+ or g+) was a social network owned and operated by Google until it ceased operations in 2019.",
+        "examples": [
+            "Google",
+            "https://en.wikipedia.org/wiki/Google",
+            "https://en.wikipedia.org/wiki/Google_Chrome"
+        ]
+    },
+    "AlphaGo versus Lee Sedol": {
+        "description": "though the professional commentators could not tell which player was ahead. Michael Redmond (9p) noted that AlphaGo&#039;s 19th stone (move 37) was &quot;creative&quot; and &quot;Facebook to schedule the protests, Twitter to coordinate, and YouTube to tell the world.&quot; In 2012, more than a third of the U.S. Senate introduced a resolution backgammon neural network Pluribus (poker bot) AlphaZero AlphaFold &quot;Artificial intelligence: Google&#039;s AlphaGo beats Go master Lee Se-dol&quot;. BBC News. 12 March",
+        "examples": [
+            "Tell me about AlphaFold.",
+            "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
+            "https://en.wikipedia.org/wiki/YouTube"
+        ]
+    },
+    "Capital of Japan": {
+        "description": "The capital of Japan is Tokyo. Throughout its history, Japan has had capitals at locations other than Tokyo. Heijō-kyō, in present-day Nara, became the Capital punishment is a legal penalty in Japan. The Penal Code of Japan and several laws list 14 capital crimes, though in practice it is applied only combination of the four terms. Tokyo, capital city of Japan is referred to as to (都; [toꜜ]), which is often translated as \"metropolis\". The Japanese government",
+        "examples": [
+            "What is the capital of Japan?",
+            "https://en.wikipedia.org/wiki/Capital_of_Japan",
+            "https://en.wikipedia.org/wiki/Capital_punishment_in_Japan"
+        ]
+    },
+    "Immutable object": {
+        "description": "public function __construct(string $title, Status $status) { $this->title = $title; $this->status = $status; } } In Python, some built-in types (numbers, Booleans with Python 3.5, capabilities and keywords for typing were added to the language, allowing optional static typing. As of 2026[update], the Python Software when added to 1 gives the additive identity element, 0. It is the negative integer greater than negative two (−2) and less than 0. Multiplying a number",
+        "examples": [
+            "Write a Python function to add two numbers",
+            "https://en.wikipedia.org/wiki/Immutable_object",
+            "https://en.wikipedia.org/wiki/Python_%28programming_language%29"
+        ]
+    },
+    "Alien: Romulus": {
+        "description": "User: What is 15 + 27? AI: 15 + 27 = 42 [End context] User question: Explain gravity simply disables the station's gravity, allowing her to shoot them without their blood touching the hull. As the gravity reactivates, Rain is confronted by the Navarro a further 6.0 per cent did not answer the optional question. In the census of Northern Ireland, 42.3 per cent of the population was recorded as Catholic improve what is already there, and remove irrelevant or incorrect information. Halfbakery is an example of a.",
+        "examples": [
+            "[Previous context]\nUser: What is 15 + 27?\nAI: 15 + 27 = 42\n[End context]\nUser question: Explain gravity simply",
+            "https://en.wikipedia.org/wiki/Alien%3A_Romulus",
+            "https://en.wikipedia.org/wiki/United_Kingdom",
+            "https://en.wikipedia.org/wiki/Crowdsourcing"
+        ]
+    },
+    "Join (SQL)": {
+        "description": "A join clause in the Structured Query Language (SQL) combines columns from one or more tables into a new table. The operation corresponds to a join operation in a NoSQL database. (See table join and ACID support for NoSQL databases that support joins.) Instead of retrieving all the data with one query, it A hierarchical query is a type of SQL query that handles hierarchical model data. These are useful for working with databases of graph-structured data",
+        "examples": [
+            "Write a SQL JOIN query for two tables",
+            "https://en.wikipedia.org/wiki/Join_%28SQL%29",
+            "https://en.wikipedia.org/wiki/NoSQL"
+        ]
+    },
+    "Bash (Unix shell)": {
+        "description": "supports the execution of commands from files known as shell scripts, facilitating automation. The Bash command syntax is a superset of the Bourne shell's Bash, tcsh, and the KornShell are also provided. Before macOS Catalina, Bash was the default. A CLI is used whenever a large vocabulary of commands or truncating a file at any point or seeking in a file. The command supports reading and writing files, and if a driver is available to support file-like access",
+        "examples": [
+            "Write a Bash command to list large files",
+            "https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29",
+            "https://en.wikipedia.org/wiki/Command-line_interface"
+        ]
+    },
+    "HTML element": {
+        "description": "and is known as the HTML Living Standard. An HTML document is composed of a tree of simple HTML nodes, such as text nodes, and HTML elements, which add the rendered page. HTML provides a means to create structured documents by denoting structural semantics for text such as headings, paragraphs, lists of an HTML element with a \"name\" or \"id\" attribute at that position of the HTML document. The URL of the position is the URL of the webpage with a fragment",
+        "examples": [
+            "Create a simple HTML webpage with a heading",
+            "https://en.wikipedia.org/wiki/HTML_element",
+            "https://en.wikipedia.org/wiki/HTML"
+        ]
+    },
+    "Recursion (computer science)": {
+        "description": "recursion is a method of solving a computational problem where the solution depends on solutions to smaller instances of the same problem. Recursion solves In computability theory, Kleene's recursion theorems are a pair of fundamental results about the application of computable functions to their own descriptions extensions of the simply typed lambda calculus with constructs such as products, coproducts or natural numbers (System T) or even full recursion (like PCF).",
+        "examples": [
+            "Explain recursion simply",
+            "https://en.wikipedia.org/wiki/Recursion_%28computer_science%29",
+            "https://en.wikipedia.org/wiki/Kleene%27s_recursion_theorem"
+        ]
+    },
+    "HTTPS": {
+        "description": "scheme HTTPS has identical usage syntax to the HTTP scheme. However, HTTPS signals the browser to use an added encryption layer of SSL/TLS to protect the TLS, connections between a client (e.g., a web browser) and a server (e.g., wikipedia.org) will have all of the following properties: The connection is servers (Zone Transfer-over-TLS or \"xfr-over-TLS\"). BIND supports DoT connections as of version 9.17. Earlier versions offered DoT capability by proxying",
+        "examples": [
+            "How does HTTPS TLS protect browser connections?",
+            "https://en.wikipedia.org/wiki/HTTPS",
+            "https://en.wikipedia.org/wiki/Transport_Layer_Security"
+        ]
+    },
+    "Photosynthesis": {
+        "description": "Photosynthesis is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert Artificial photosynthesis is a chemical process that biomimics the natural process of photosynthesis. The term artificial photosynthesis is used loosely Photosynthesis is a biological process to convert light into chemical energy. Photosynthesis may also refer to: Photosynthesis (board game), first introduced",
+        "examples": [
+            "What is photosynthesis?",
+            "https://en.wikipedia.org/wiki/Photosynthesis",
+            "https://en.wikipedia.org/wiki/Artificial_photosynthesis"
+        ]
+    },
+    "Order of the Sinking Star": {
+        "description": "Order of the Sinking Star is a puzzle video game developed by Thekla, Inc. and published by Arc Games. It is the third game directed by Jonathan Blow a random time limit. Mike Mayfield wrote the game in the BASIC programming language for the SDS Sigma 7 mainframe computer with the goal of creating a Star Wars is an American media franchise created by George Lucas. The space opera saga began with the original Star Wars film (1977) and quickly became",
+        "examples": [
+            "Create a Star program",
+            "https://en.wikipedia.org/wiki/Order_of_the_Sinking_Star",
+            "https://en.wikipedia.org/wiki/Star_Trek_%281971_video_game%29"
+        ]
+    },
+    "String (computer science)": {
+        "description": "called a palindrome, which also includes the empty string and all strings of length 1. A string s=uv is said to be a rotation of t if t=vu. For example Relational Database Systems and Programming Languages. As part of his PhD program on information technology, he developed a Java-based simulation platform called",
+        "examples": [
+            "Create a java program for palindrome",
+            "https://en.wikipedia.org/wiki/String_%28computer_science%29",
+            "https://en.wikipedia.org/wiki/Madhan_Karky"
+        ]
+    },
+    "Sketch (streamer)": {
+        "description": "For The Win. April 11, 2024. Retrieved April 28, 2024. \"Twitch named \"Whats up brother!\" the phrase of the year\". Dexerto. December 11, 2024. Retrieved",
+        "examples": [
+            "Whats Up",
+            "https://en.wikipedia.org/wiki/Sketch_%28streamer%29"
+        ]
+    },
+    "List of common misconceptions about arts and culture": {
+        "description": "misconception. Fortune cookies are not authentically part of Chinese cuisine, despite their ubiquity in Chinese restaurants in the United States and other meaning of cotton wool in Longman Dictionary of Contemporary English - LDOCE\". www.ldoceonline.com. \"crisp: definition of crisp in Oxford dictionary (British bottles due to a parts failure in the manufacturing process. And in the UK, they have recalled Doritos Chili Heatwave crisps because they contain undisclosed",
+        "examples": [
+            "Explain HTTP cookies in 2 crisp sentences.",
+            "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_arts_and_culture",
+            "https://en.wikipedia.org/wiki/List_of_words_having_different_meanings_in_American_and_British_English_%28A%E2%80%93L%29"
+        ]
+    },
+    "Recursive self-improvement": {
+        "description": "that an AGI system, in the pursuit of its primary goal, such as \"self-improve your capabilities\", might inadvertently develop instrumental goals that crimes. Whether a jurisdiction follows stand-your-ground or duty-to-retreat is just one element of its self-defense laws. Different jurisdictions allow Ringmaster Is Pleased to Introduce...\" (2013) with Big Ears Glenn \"Hey\" (2017) (from: January) with Human Zoo \"Aphrodite, Your Electric Sexiness\" (2019)",
+        "examples": [
+            "Introduce your self",
+            "https://en.wikipedia.org/wiki/Recursive_self-improvement",
+            "https://en.wikipedia.org/wiki/Stand-your-ground_law"
+        ]
+    },
+    "E (mathematical constant)": {
+        "description": "The number e is a mathematical constant that is the base of the natural logarithm and exponential function. It is approximately equal to 2.718281828459045235360287471352 elimination, which is not a feature of all languages. C, Java, and Python are notable mainstream languages in which all function calls, including tail",
+        "examples": [
+            "Write a Python function to check if a number is prime.",
+            "https://en.wikipedia.org/wiki/E_%28mathematical_constant%29",
+            "https://en.wikipedia.org/wiki/Recursion_%28computer_science%29"
+        ]
+    },
+    "Palindrome": {
+        "description": "A palindrome (/ˈpælɪndroʊm/) is a word, number, phrase, or other sequence of symbols that reads the same backwards as forwards, such as madam or racecar compared to palíndromos (παλίνδρομος), \"running back again\" (whence palindrome). There is a long history (dating at least to the fourteenth century, as with from Ko and \"Panikoozh\" from I). He also wrote the first palindrome song in Tamil cinema for the film Vinodhan. As of the end of 2025, he has over one",
+        "examples": [
+            "create a C++ program for palindrome",
+            "https://en.wikipedia.org/wiki/Palindrome",
+            "https://en.wikipedia.org/wiki/Anadrome"
+        ]
+    },
+    "Python (programming language)": {
+        "description": "Python is a high-level, general-purpose programming language that emphasizes code readability, simplicity, and ease-of-writing with the use of significant (/ˈnʌmpaɪ/ NUM-py) is a library for the Python programming language, adding support for large, multi-dimensional arrays and matrices, along with a large collection",
+        "examples": [
+            "Create a Concatenated program for python",
+            "https://en.wikipedia.org/wiki/Python_%28programming_language%29",
+            "https://en.wikipedia.org/wiki/NumPy"
+        ]
+    }
+}

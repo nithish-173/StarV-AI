@@ -1,0 +1,70 @@
+{
+    "lesson": {
+        "id": "T0_07",
+        "subject": "Operating Systems",
+        "title": "Understanding Operating Systems",
+        "level": "T0",
+        "prerequisites": [
+            "T0_01",
+            "T0_06"
+        ],
+        "concepts": [
+            {
+                "name": "Operating System",
+                "description": "An operating system is system software that manages computer hardware and provides services for application programs."
+            },
+            {
+                "name": "Process Management",
+                "description": "The operating system manages running programs and allocates CPU resources to processes."
+            },
+            {
+                "name": "Memory Management",
+                "description": "The operating system manages RAM and allocates memory to running programs."
+            },
+            {
+                "name": "File Management",
+                "description": "The operating system organizes, stores, retrieves, and manages files and folders."
+            },
+            {
+                "name": "Device Management",
+                "description": "The operating system manages hardware devices such as keyboards, displays, printers, storage devices, and network devices."
+            },
+            {
+                "name": "User Interface",
+                "description": "The operating system provides ways for users to interact with the computer through graphical or command-line interfaces."
+            }
+        ],
+        "examples": [
+            "Windows",
+            "Linux",
+            "macOS",
+            "Android",
+            "iOS"
+        ],
+        "test": {
+            "questions": [
+                {
+                    "question": "What is an operating system?",
+                    "answer": "System software that manages computer hardware and provides services for application programs."
+                },
+                {
+                    "question": "What does process management do?",
+                    "answer": "It manages running programs and allocates CPU resources to processes."
+                },
+                {
+                    "question": "What does memory management do?",
+                    "answer": "It manages RAM and allocates memory to running programs."
+                },
+                {
+                    "question": "What is file management?",
+                    "answer": "It organizes, stores, retrieves, and manages files and folders."
+                },
+                {
+                    "question": "Give two examples of operating systems.",
+                    "answer": "Windows and Linux."
+                }
+            ],
+            "passing_score": 80
+        }
+    }
+}

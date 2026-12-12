@@ -1,0 +1,53 @@
+{
+  "version": "v3",
+  "version_name": "Starv Silver",
+  "stage": "pretrain_100k_connections",
+  "model_path": "ai_core\\starv_silver_v3_pretrained.pt",
+  "tokenizer_path": "ai_core\\starv_silver_v3_tokenizer.json",
+  "config": {
+    "vocab_size": 100000,
+    "context_length": 192,
+    "embedding_size": 128,
+    "num_layers": 4,
+    "num_heads": 4,
+    "num_kv_heads": 2,
+    "ffn_hidden_size": 384,
+    "rms_norm_eps": 1e-06,
+    "rope_theta": 10000.0,
+    "dropout": 0.06,
+    "version": "v3",
+    "version_name": "Starv Silver"
+  },
+  "param_count": 13587584,
+  "train_sequences": 7955,
+  "tokens_per_epoch": 335244,
+  "val_sequences": 88,
+  "epochs": 3,
+  "total_seconds": 1869.2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 7.2452,
+      "train_ppl": 1401.36,
+      "val_loss": 6.447,
+      "val_ppl": 630.79,
+      "seconds": 437.7
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.498,
+      "train_ppl": 244.19,
+      "val_loss": 5.9416,
+      "val_ppl": 380.53,
+      "seconds": 572.8
+    },
+    {
+      "epoch": 3,
+      "train_loss": 4.9637,
+      "train_ppl": 143.12,
+      "val_loss": 5.5992,
+      "val_ppl": 270.21,
+      "seconds": 857.9
+    }
+  ]
+}

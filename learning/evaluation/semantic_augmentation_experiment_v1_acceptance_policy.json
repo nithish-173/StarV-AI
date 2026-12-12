@@ -1,0 +1,46 @@
+{
+  "policy_id": "semantic_augmentation_experiment_v1_acceptance_policy",
+  "version": 1,
+  "status": "DRAFT_NOT_APPROVED",
+  "training_approved": false,
+  "promotion_approved": false,
+  "training_performed": false,
+  "protected_baseline_checkpoint": "ai_core/semantic_pair_transformer_v7_5.pt",
+  "protected_benchmark": "learning/evaluation/semantic_controlled_factor_benchmark_v7_5.py",
+  "benchmark_records": 48,
+  "decision_threshold": 0.5,
+  "evaluation_only": true,
+  "benchmark_modification_allowed": false,
+  "acceptance_criteria": [
+    "Evaluate the candidate and V7.5 on the same 48 protected benchmark records.",
+    "Candidate must achieve strictly more correct predictions overall than V7.5.",
+    "For each benchmark factor, candidate must not lose more than 1 correct prediction out of 6 compared with V7.5.",
+    "Review every record whose prediction changes.",
+    "Verify candidate checkpoint, vocabulary, evaluation report, and their hashes/provenance are consistent.",
+    "Evaluation-report output paths are aligned across the plan, specification, and scaffold; the read-only preflight verifies this alignment. Recheck alignment if any of these artifacts changes."
+  ],
+  "known_gaps": [
+    "The evaluation-report output path is declared in the plan, specification, and scaffold.",
+    "The preflight validator checks output-path alignment across the plan, specification, and scaffold.",
+    "Historical classifier-only comparison report contains a potentially incorrect experiment label.",
+    "Historical results are provisional evidence and do not independently establish provenance or approval."
+  ],
+  "promotion_conditions": [
+    "All acceptance criteria pass.",
+    "Independent review of changed predictions is complete.",
+    "Checkpoint and vocabulary provenance is verified.",
+    "Specification, scaffold, report paths, and preflight checks are aligned.",
+    "Required approvals are explicitly granted by the user."
+  ],
+  "rollback_policy": [
+    "Reject the candidate if any acceptance criterion fails.",
+    "Reject the candidate if unexplained regressions or provenance mismatches are found.",
+    "If loading, evaluation, or output publication fails, do not promote the candidate.",
+    "Retain V7.5 as the protected baseline; do not overwrite it."
+  ],
+  "notes": [
+    "This file is a draft policy only and does not authorize training, benchmark execution, or promotion.",
+    "The 48-record benchmark is limited evidence, not proof of general performance.",
+    "No training or benchmark execution is authorized by this policy."
+  ]
+}

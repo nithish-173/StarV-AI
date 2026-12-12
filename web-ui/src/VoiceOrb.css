@@ -1,0 +1,219 @@
+﻿.voice-orb-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  isolation: isolate;
+  width: 100%;
+  min-width: 0;
+}
+
+.voice-orb-container.full {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.voice-orb-container.compact {
+  max-width: 190px;
+  margin: 0 auto;
+}
+
+.voice-orb-image-wrap {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: voice-orb-float 5s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.voice-orb-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+}
+
+.voice-orb-glow {
+  position: absolute;
+  z-index: 0;
+  width: 62%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(75, 125, 255, 0.19) 0%,
+    rgba(139, 75, 255, 0.12) 38%,
+    rgba(0, 0, 0, 0) 72%
+  );
+  filter: blur(24px);
+  animation: voice-orb-glow 5s ease-in-out infinite;
+}
+
+.voice-orb-status {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 4px;
+  color: rgba(230, 235, 255, 0.78);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+}
+
+.voice-orb-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #75e9ff;
+  box-shadow: 0 0 12px rgba(117, 233, 255, 0.8);
+}
+
+.voice-orb-container.state-listening .voice-orb-image-wrap {
+  animation: voice-orb-listening 1.15s ease-in-out infinite;
+}
+
+.voice-orb-container.state-listening .voice-orb-status-dot {
+  animation: voice-orb-dot 0.8s ease-in-out infinite alternate;
+}
+
+.voice-orb-container.state-thinking .voice-orb-image-wrap {
+  animation: voice-orb-thinking 7s linear infinite;
+}
+
+.voice-orb-container.state-thinking .voice-orb-glow {
+  animation: voice-orb-thinking-glow 2.5s ease-in-out infinite alternate;
+}
+
+.voice-orb-container.state-speaking .voice-orb-image-wrap {
+  animation: voice-orb-speaking 0.65s ease-in-out infinite alternate;
+}
+
+.voice-orb-container.state-speaking .voice-orb-glow {
+  animation: voice-orb-speaking-glow 0.65s ease-in-out infinite alternate;
+}
+
+.voice-orb-container.compact .voice-orb-status {
+  font-size: 10px;
+  margin-top: 0;
+}
+
+@keyframes voice-orb-float {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-9px) scale(1.015); }
+}
+
+@keyframes voice-orb-glow {
+  0%, 100% { opacity: 0.65; transform: scale(0.94); }
+  50% { opacity: 1; transform: scale(1.08); }
+}
+
+@keyframes voice-orb-listening {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.045); }
+}
+
+@keyframes voice-orb-dot {
+  from { opacity: 0.45; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1.25); }
+}
+
+@keyframes voice-orb-thinking {
+  from { transform: rotate(0deg) scale(1); }
+  to { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes voice-orb-thinking-glow {
+  from { opacity: 0.45; filter: blur(20px); }
+  to { opacity: 1; filter: blur(34px); }
+}
+
+@keyframes voice-orb-speaking {
+  from { transform: scale(0.985); }
+  to { transform: scale(1.055); }
+}
+
+@keyframes voice-orb-speaking-glow {
+  from { opacity: 0.5; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1.2); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .voice-orb-image-wrap,
+  .voice-orb-glow,
+  .voice-orb-status-dot {
+    animation: none !important;
+  }
+}
+
+/* ==========================================
+   PERSONAL-AI HOLOGRAPHIC ORB - MOTION UPDATE
+   ========================================== */
+
+/* Idle: Gentle natural floating */
+.voice-orb-container.state-idle .voice-orb-image-wrap {
+  animation: voice-orb-float 5s ease-in-out infinite;
+}
+
+/* Listening: Soft breathing pulse */
+.voice-orb-container.state-listening .voice-orb-image-wrap {
+  animation: voice-orb-listening 1.5s ease-in-out infinite;
+}
+
+/* Thinking: Slow holographic movement without rotating artwork */
+.voice-orb-container.state-thinking .voice-orb-image-wrap {
+  animation: voice-orb-thinking 4s ease-in-out infinite;
+}
+
+/* Speaking: Rhythmic voice-response pulse */
+.voice-orb-container.state-speaking .voice-orb-image-wrap {
+  animation: voice-orb-speaking .9s ease-in-out infinite alternate;
+}
+
+/* Listening glow */
+.voice-orb-container.state-listening .voice-orb-glow {
+  animation: voice-orb-glow 1.5s ease-in-out infinite;
+}
+
+/* Thinking glow */
+.voice-orb-container.state-thinking .voice-orb-glow {
+  animation: voice-orb-thinking-glow 3s ease-in-out infinite alternate;
+}
+
+/* Speaking glow */
+.voice-orb-container.state-speaking .voice-orb-glow {
+  animation: voice-orb-speaking-glow .9s ease-in-out infinite alternate;
+}
+
+@keyframes voice-orb-listening {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.035);
+  }
+}
+
+@keyframes voice-orb-thinking {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-5px) scale(1.025);
+  }
+}
+
+@keyframes voice-orb-speaking {
+  from {
+    transform: translateY(0) scale(1);
+  }
+  to {
+    transform: translateY(-4px) scale(1.045);
+  }
+}
+

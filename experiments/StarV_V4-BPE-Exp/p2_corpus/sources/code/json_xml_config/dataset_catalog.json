@@ -1,0 +1,24 @@
+{
+  "dataset_catalog": {
+    "catalog_id": "v4_bpe_phase2_open_catalog",
+    "generated_utc": "2026-12-10T18:45:00Z",
+    "immutable_baseline_excluded": true,
+    "hash_verification": "sha256",
+    "categories": [
+      {"name": "python", "target_tokens": 4000, "lexer": "cpython_3_12_tokenize", "license": "PSF-2.0"},
+      {"name": "c_cpp_java", "target_tokens": 4000, "lexer": "pygments_c_cpp_java", "license": "PSF-2.0+CC0"},
+      {"name": "javascript_html_css", "target_tokens": 3000, "lexer": "pygments_web", "license": "PSF-2.0+CC0"},
+      {"name": "sql_database", "target_tokens": 2000, "lexer": "pygments_sql", "license": "StarV-Original-CC0"},
+      {"name": "json_xml_config", "target_tokens": 2000, "lexer": "pygments_structured", "license": "StarV-Original-CC0"},
+      {"name": "shell", "target_tokens": 2000, "lexer": "pygments_shell", "license": "StarV-Original-CC0"},
+      {"name": "algorithms_pseudocode", "target_tokens": 2000, "lexer": "custom_pseudo_v1.0", "license": "StarV-Original-CC0"},
+      {"name": "paths_operators_identifiers", "target_tokens": 1000, "lexer": "custom_paths_v1.0", "license": "StarV-Original-CC0"}
+    ]
+  },
+  "validation_rules": {
+    "reject_blank_records": true,
+    "reject_duplicate_sha256": true,
+    "reject_invalid_utf8": true,
+    "max_near_duplicate_jaccard": 0.85
+  }
+}

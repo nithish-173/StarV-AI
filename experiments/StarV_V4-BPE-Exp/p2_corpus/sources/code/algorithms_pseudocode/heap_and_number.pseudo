@@ -1,0 +1,43 @@
+ALGORITHM BinaryHeapPushAndPop(heap, value, n)
+BEGIN
+  n <- n + 1
+  heap[n] <- value
+  idx <- n
+  WHILE idx > 1 DO
+    parent <- idx DIV 2
+    IF heap[parent] > heap[idx] THEN
+      SWAP heap[parent], heap[idx]
+      idx <- parent
+    ELSE
+      BREAK
+    ENDIF
+  ENDWHILE
+  RETURN n
+END
+
+FUNCTION SegmentTreeRangeSum(tree, node, left, right, qLeft, qRight)
+BEGIN
+  IF qLeft > right OR qRight < left THEN
+    RETURN 0
+  ENDIF
+  IF qLeft <= left AND right <= qRight THEN
+    RETURN tree[node]
+  ENDIF
+  mid <- (left + right) DIV 2
+  leftSum <- SegmentTreeRangeSum(tree, node * 2, left, mid, qLeft, qRight)
+  rightSum <- SegmentTreeRangeSum(tree, node * 2 + 1, mid + 1, right, qLeft, qRight)
+  RETURN leftSum + rightSum
+END
+
+FUNCTION EuclideanGCDAndLCM(a, b)
+BEGIN
+  origA <- a
+  origB <- b
+  WHILE b != 0 DO
+    rem <- a MOD b
+    a <- b
+    b <- rem
+  ENDWHILE
+  lcmVal <- (origA DIV a) * origB
+  RETURN a, lcmVal
+END

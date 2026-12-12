@@ -1,0 +1,175 @@
+ALGORITHM BinarySearch(arr, target)
+BEGIN
+  low <- 0
+  high <- length(arr) - 1
+  WHILE low <= high DO
+    mid <- (low + high) DIV 2
+    IF arr[mid] == target THEN
+      RETURN mid
+    ELIF arr[mid] < target THEN
+      low <- mid + 1
+    ELSE
+      high <- mid - 1
+    ENDIF
+  ENDWHILE
+  RETURN -1
+END
+
+ALGORITHM MergeSort(items, left, right)
+BEGIN
+  IF left >= right THEN
+    RETURN
+  ENDIF
+  mid <- (left + right) DIV 2
+  CALL MergeSort(items, left, mid)
+  CALL MergeSort(items, mid + 1, right)
+  CALL MergePartitions(items, left, mid, right)
+END
+
+PROCEDURE BreadthFirstTraversal(graph, startNode)
+BEGIN
+  LET visited <- empty_set()
+  LET frontier <- empty_queue()
+  CALL enqueue(frontier, startNode)
+  CALL add_item(visited, startNode)
+  WHILE NOT is_empty(frontier) DO
+    current <- dequeue(frontier)
+    PRINT current
+    FOR EACH neighbor IN neighbors(graph, current) DO
+      IF neighbor NOT IN visited THEN
+        CALL add_item(visited, neighbor)
+        CALL enqueue(frontier, neighbor)
+      ENDIF
+    ENDFOR
+  ENDWHILE
+END
+
+ALGORITHM DijkstraShortestPath(weights, source, nodeCount)
+BEGIN
+  LET dist <- array_fill(nodeCount, INF)
+  dist[source] <- 0
+  LET pq <- priority_queue()
+  CALL push(pq, 0, source)
+  WHILE NOT is_empty(pq) DO
+    d, u <- pop_min(pq)
+    IF d <= dist[u] THEN
+      FOR EACH v, w IN edges(weights, u) DO
+        IF dist[u] + w < dist[v] THEN
+          dist[v] <- dist[u] + w
+          CALL push(pq, dist[v], v)
+        ENDIF
+      ENDFOR
+    ENDIF
+  ENDWHILE
+  RETURN dist
+END
+
+FUNCTION KnapsackDP(weights, values, capacity, n)
+BEGIN
+  LET dp <- matrix(n + 1, capacity + 1, 0)
+  FOR i <- 1 TO n DO
+    FOR w <- 0 TO capacity DO
+      IF weights[i - 1] <= w THEN
+        dp[i][w] <- max(dp[i - 1][w], values[i - 1] + dp[i - 1][w - weights[i - 1]])
+      ELSE
+        dp[i][w] <- dp[i - 1][w]
+      ENDIF
+    ENDFOR
+  ENDFOR
+  RETURN dp[n][capacity]
+END
+
+ALGORITHM TopologicalSortKahn(adj, indegree, n)
+BEGIN
+  LET q <- empty_queue()
+  LET order <- empty_list()
+  FOR i <- 0 TO n - 1 DO
+    IF indegree[i] == 0 THEN
+      CALL enqueue(q, i)
+    ENDIF
+  ENDFOR
+  WHILE NOT is_empty(q) DO
+    node <- dequeue(q)
+    CALL append(order, node)
+    FOR EACH nxt IN adj[node] DO
+      indegree[nxt] <- indegree[nxt] - 1
+      IF indegree[nxt] == 0 THEN
+        CALL enqueue(q, nxt)
+      ENDIF
+    ENDFOR
+  ENDWHILE
+  RETURN order
+END
+
+FUNCTION EditDistanceDP(wordA, wordB)
+BEGIN
+  m <- length(wordA)
+  n <- length(wordB)
+  LET grid <- matrix(m + 1, n + 1, 0)
+  FOR i <- 0 TO m DO
+    grid[i][0] <- i
+  ENDFOR
+  FOR j <- 0 TO n DO
+    grid[0][j] <- j
+  ENDFOR
+  FOR i <- 1 TO m DO
+    FOR j <- 1 TO n DO
+      IF wordA[i - 1] == wordB[j - 1] THEN
+        grid[i][j] <- grid[i - 1][j - 1]
+      ELSE
+        cost <- min(grid[i - 1][j], grid[i][j - 1], grid[i - 1][j - 1])
+        grid[i][j] <- 1 + cost
+      ENDIF
+    ENDFOR
+  ENDFOR
+  RETURN grid[m][n]
+END
+
+FUNCTION QuickSelectKth(nums, left, right, k)
+BEGIN
+  WHILE left <= right DO
+    pivot <- PartitionLomuto(nums, left, right)
+    IF pivot == k THEN
+      RETURN nums[pivot]
+    ELIF pivot < k THEN
+      left <- pivot + 1
+    ELSE
+      right <- pivot - 1
+    ENDIF
+  ENDWHILE
+  RETURN NONE
+END
+
+PROCEDURE DisjointSetUnion(parent, rank, x, y)
+BEGIN
+  rx <- FindRootPathCompressed(parent, x)
+  ry <- FindRootPathCompressed(parent, y)
+  IF rx != ry THEN
+    IF rank[rx] < rank[ry] THEN
+      parent[rx] <- ry
+    ELIF rank[rx] > rank[ry] THEN
+      parent[ry] <- rx
+    ELSE
+      parent[ry] <- rx
+      rank[rx] <- rank[rx] + 1
+    ENDIF
+  ENDIF
+END
+
+ALGORITHM CoinChangeMin(coins, amount)
+BEGIN
+  LET dp <- array_fill(amount + 1, amount + 1)
+  dp[0] <- 0
+  FOR a <- 1 TO amount DO
+    FOR EACH coin IN coins DO
+      IF coin <= a THEN
+        dp[a] <- min(dp[a], 1 + dp[a - coin])
+      ENDIF
+    ENDFOR
+  ENDFOR
+  IF dp[amount] ≤ amount THEN
+    RETURN dp[amount]
+  ELSE
+    RETURN -1
+  ENDIF
+END

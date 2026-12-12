@@ -1,0 +1,173 @@
+{
+  "model_name": "StarVLLM-v2",
+  "corpus_total_words": 52003,
+  "corpus_train_words": 48296,
+  "corpus_heldout_words": 3707,
+  "train_pairs": 1510,
+  "heldout_pairs": 114,
+  "train_heldout_prompt_overlap": 0,
+  "vocab_size": 4096,
+  "merges": 3833,
+  "parameters": 4492032,
+  "epochs_completed": 21,
+  "best_heldout_epoch": 21,
+  "best_heldout_loss": 1.9007,
+  "best_heldout_perplexity": 6.69,
+  "final_train_loss": 0.2749,
+  "final_heldout_loss": 1.9007,
+  "final_heldout_perplexity": 6.69,
+  "heldout_eval_tokens": 4445,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 7.1807,
+      "heldout_loss": 6.6359,
+      "heldout_perplexity": 761.95,
+      "elapsed_seconds": 49.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 6.2796,
+      "heldout_loss": 5.9817,
+      "heldout_perplexity": 396.11,
+      "elapsed_seconds": 85.5
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.4876,
+      "heldout_loss": 5.3474,
+      "heldout_perplexity": 210.06,
+      "elapsed_seconds": 159.2
+    },
+    {
+      "epoch": 4,
+      "train_loss": 4.8004,
+      "heldout_loss": 4.8997,
+      "heldout_perplexity": 134.25,
+      "elapsed_seconds": 231.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 4.2524,
+      "heldout_loss": 4.6008,
+      "heldout_perplexity": 99.56,
+      "elapsed_seconds": 312.5
+    },
+    {
+      "epoch": 6,
+      "train_loss": 3.8531,
+      "heldout_loss": 4.4275,
+      "heldout_perplexity": 83.72,
+      "elapsed_seconds": 381.1
+    },
+    {
+      "epoch": 7,
+      "train_loss": 3.6091,
+      "heldout_loss": 4.3234,
+      "heldout_perplexity": 75.45,
+      "elapsed_seconds": 440.9
+    },
+    {
+      "epoch": 8,
+      "train_loss": 3.6357,
+      "heldout_loss": 4.3502,
+      "heldout_perplexity": 77.49,
+      "elapsed_seconds": 40.8
+    },
+    {
+      "epoch": 9,
+      "train_loss": 3.4999,
+      "heldout_loss": 4.1253,
+      "heldout_perplexity": 61.89,
+      "elapsed_seconds": 79.3
+    },
+    {
+      "epoch": 10,
+      "train_loss": 3.1436,
+      "heldout_loss": 3.8572,
+      "heldout_perplexity": 47.33,
+      "elapsed_seconds": 115.7
+    },
+    {
+      "epoch": 11,
+      "train_loss": 2.6586,
+      "heldout_loss": 3.6172,
+      "heldout_perplexity": 37.23,
+      "elapsed_seconds": 155.2
+    },
+    {
+      "epoch": 12,
+      "train_loss": 2.222,
+      "heldout_loss": 3.2436,
+      "heldout_perplexity": 25.63,
+      "elapsed_seconds": 194.9
+    },
+    {
+      "epoch": 13,
+      "train_loss": 1.7896,
+      "heldout_loss": 2.9234,
+      "heldout_perplexity": 18.6,
+      "elapsed_seconds": 240.4
+    },
+    {
+      "epoch": 14,
+      "train_loss": 1.4116,
+      "heldout_loss": 2.7305,
+      "heldout_perplexity": 15.34,
+      "elapsed_seconds": 282.0
+    },
+    {
+      "epoch": 15,
+      "train_loss": 1.0778,
+      "heldout_loss": 2.4557,
+      "heldout_perplexity": 11.65,
+      "elapsed_seconds": 321.8
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.81,
+      "heldout_loss": 2.258,
+      "heldout_perplexity": 9.56,
+      "elapsed_seconds": 359.1
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.6061,
+      "heldout_loss": 2.1022,
+      "heldout_perplexity": 8.18,
+      "elapsed_seconds": 397.8
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.4483,
+      "heldout_loss": 2.0025,
+      "heldout_perplexity": 7.41,
+      "elapsed_seconds": 463.0
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.3541,
+      "heldout_loss": 1.9465,
+      "heldout_perplexity": 7.0,
+      "elapsed_seconds": 509.7
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.3022,
+      "heldout_loss": 1.9169,
+      "heldout_perplexity": 6.8,
+      "elapsed_seconds": 548.1
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.2749,
+      "heldout_loss": 1.9007,
+      "heldout_perplexity": 6.69,
+      "elapsed_seconds": 589.6
+    }
+  ],
+  "model_file": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\ai_core\\starv_llm_v2.pt",
+  "model_size_bytes": 17988959,
+  "tokenizer_file": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\ai_core\\starv_llm_v2_tokenizer.json",
+  "tokenizer_size_bytes": 505549
+}

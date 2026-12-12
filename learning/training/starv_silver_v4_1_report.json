@@ -1,0 +1,72 @@
+{
+  "version": "v4.1",
+  "version_name": "Starv Silver-3",
+  "stage": "posttrain_multilingual_qa",
+  "model_path": "ai_core\\starv_silver_v4_1.pt",
+  "pretrained_path": "ai_core\\starv_silver_v4_1_pretrained.pt",
+  "tokenizer_path": "ai_core\\starv_silver_v4_1_tokenizer.json",
+  "config": {
+    "vocab_size": 250000,
+    "context_length": 128,
+    "embedding_size": 96,
+    "num_layers": 4,
+    "num_heads": 4,
+    "num_kv_heads": 2,
+    "ffn_hidden_size": 288,
+    "rms_norm_eps": 1e-06,
+    "rope_theta": 10000.0,
+    "dropout": 0.06,
+    "version": "v4.1",
+    "version_name": "Starv Silver-3"
+  },
+  "train_samples": 1098,
+  "heldout_samples": 10,
+  "prompt_overlap": 0,
+  "conv_unk_tokens": "12/43152",
+  "pretrained_heldout_loss": 9.6423,
+  "pretrained_heldout_ppl": 15403.33,
+  "best_heldout_loss": 9.4169,
+  "total_seconds": 883.6,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.6386,
+      "train_ppl": 38.04,
+      "heldout_loss": 9.4169,
+      "heldout_ppl": 12294.55,
+      "seconds": 215.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.4519,
+      "train_ppl": 11.61,
+      "heldout_loss": 9.6064,
+      "heldout_ppl": 14859.02,
+      "seconds": 188.6
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.66,
+      "train_ppl": 5.26,
+      "heldout_loss": 9.4703,
+      "heldout_ppl": 12968.25,
+      "seconds": 167.8
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.1584,
+      "train_ppl": 3.18,
+      "heldout_loss": 9.4981,
+      "heldout_ppl": 13334.52,
+      "seconds": 158.3
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.9076,
+      "train_ppl": 2.48,
+      "heldout_loss": 9.7703,
+      "heldout_ppl": 17505.68,
+      "seconds": 152.4
+    }
+  ]
+}

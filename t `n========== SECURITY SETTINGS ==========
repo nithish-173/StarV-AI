@@ -1,0 +1,359 @@
+warning: in the working copy of 'permissions/permission_manager.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'security/security_manager.py', LF will be replaced by CRLF the next time Git touches it
+[1mdiff --git a/permissions/permission_manager.py b/permissions/permission_manager.py[m
+[1mindex 84e7895..71df906 100644[m
+[1m--- a/permissions/permission_manager.py[m
+[1m+++ b/permissions/permission_manager.py[m
+[36m@@ -1,4 +1,6 @@[m
+[31m-import json[m
+[32m+[m[32m﻿import json[m
+[32m+[m[32mimport os[m
+[32m+[m[32mimport tempfile[m
+ from pathlib import Path[m
+ [m
+ [m
+[36m@@ -8,104 +10,111 @@[m [mclass PermissionManager:[m
+         self.permission_file = ([m
+             Path(__file__).parent / "permissions.json"[m
+         )[m
+[31m-[m
+         self.permissions = self._load_permissions()[m
+ [m
+[31m-    # -------------------------[m
+[31m-    # LOAD PERMISSIONS[m
+[31m-    # -------------------------[m
+[32m+[m[32m    @staticmethod[m
+[32m+[m[32m    def _validate_permissions(permissions):[m
+[32m+[m[32m        if not isinstance(permissions, dict):[m
+[32m+[m[32m            raise ValueError("Permissions configuration must be a dictionary.")[m
+ [m
+[31m-    def _load_permissions(self):[m
+[32m+[m[32m        validated = {}[m
+ [m
+[31m-        if not self.permission_file.exists():[m
+[31m-            return {}[m
+[32m+[m[32m        for resource, allowed in permissions.items():[m
+[32m+[m[32m            if not isinstance(resource, str) or not resource.strip():[m
+[32m+[m[32m                raise ValueError("Permission names must be non-empty strings.")[m
+ [m
+[31m-        with open([m
+[31m-            self.permission_file,[m
+[31m-            "r",[m
+[31m-            encoding="utf-8"[m
+[31m-        ) as file:[m
+[32m+[m[32m            if type(allowed) is not bool:[m
+[32m+[m[32m                raise ValueError([m
+[32m+[m[32m                    f"Permission '{resource}' must have a Boolean value."[m
+[32m+[m[32m                )[m
+ [m
+[31m-            return json.load(file)[m
+[32m+[m[32m            validated[resource] = allowed[m
+ [m
+[31m-    # -------------------------[m
+[31m-    # SAVE PERMISSIONS[m
+[31m-    # -------------------------[m
+[32m+[m[32m        return validated[m
+ [m
+[31m-    def _save_permissions(self):[m
+[32m+[m[32m    def _load_permissions(self):[m
+[32m+[m[32m        if not self.permission_file.exists():[m
+[32m+[m[32m            return {}[m
+ [m
+[31m-        with open([m
+[31m-            self.permission_file,[m
+[31m-            "w",[m
+[31m-            encoding="utf-8"[m
+[31m-        ) as file:[m
+[32m+[m[32m        try:[m
+[32m+[m[32m            with open(self.permission_file, "r", encoding="utf-8") as file:[m
+[32m+[m[32m                permissions = json.load(file)[m
+ [m
+[31m-            json.dump([m
+[31m-                self.permissions,[m
+[31m-                file,[m
+[31m-                indent=4[m
+[31m-            )[m
+[32m+[m[32m            return self._validate_permissions(permissions)[m
+ [m
+[31m-    # -------------------------[m
+[31m-    # ALLOW[m
+[31m-    # -------------------------[m
+[32m+[m[32m        except (json.JSONDecodeError, UnicodeDecodeError) as exc:[m
+[32m+[m[32m            raise ValueError([m
+[32m+[m[32m                "Permissions configuration is corrupted or invalid."[m
+[32m+[m[32m            ) from exc[m
+ [m
+[31m-    def allow(self, resource):[m
+[32m+[m[32m    def _save_permissions(self, permissions=None):[m
+[32m+[m[32m        if permissions is None:[m
+[32m+[m[32m            permissions = self.permissions[m
+ [m
+[31m-        self.permissions[resource] = True[m
+[32m+[m[32m        validated = self._validate_permissions(permissions)[m
+[32m+[m[32m        self.permission_file.parent.mkdir(parents=True, exist_ok=True)[m
+ [m
+[31m-        self._save_permissions()[m
+[32m+[m[32m        temporary_path = None[m
+ [m
+[31m-    # -------------------------[m
+[31m-    # DENY[m
+[31m-    # -------------------------[m
+[32m+[m[32m        try:[m
+[32m+[m[32m            with tempfile.NamedTemporaryFile([m
+[32m+[m[32m                mode="w",[m
+[32m+[m[32m                encoding="utf-8",[m
+[32m+[m[32m                dir=self.permission_file.parent,[m
+[32m+[m[32m                prefix=".permissions_",[m
+[32m+[m[32m                suffix=".tmp",[m
+[32m+[m[32m                delete=False,[m
+[32m+[m[32m            ) as temporary_file:[m
+ [m
+[31m-    def deny(self, resource):[m
+[32m+[m[32m                temporary_path = Path(temporary_file.name)[m
+ [m
+[31m-        self.permissions[resource] = False[m
+[32m+[m[32m                json.dump(validated, temporary_file, indent=4)[m
+[32m+[m[32m                temporary_file.flush()[m
+[32m+[m[32m                os.fsync(temporary_file.fileno())[m
+ [m
+[31m-        self._save_permissions()[m
+[32m+[m[32m            os.replace(temporary_path, self.permission_file)[m
+[32m+[m[32m            temporary_path = None[m
+ [m
+[31m-    # -------------------------[m
+[31m-    # CHECK PERMISSION[m
+[31m-    # -------------------------[m
+[32m+[m[32m        finally:[m
+[32m+[m[32m            if temporary_path is not None and temporary_path.exists():[m
+[32m+[m[32m                temporary_path.unlink()[m
+ [m
+[31m-    def is_allowed(self, resource):[m
+[32m+[m[32m    @staticmethod[m
+[32m+[m[32m    def _validate_resource(resource):[m
+[32m+[m[32m        if not isinstance(resource, str) or not resource.strip():[m
+[32m+[m[32m            raise ValueError("Permission name must be a non-empty string.")[m
+ [m
+[31m-        resource = resource.lower().strip()[m
+[32m+[m[32m        return resource[m
+ [m
+[31m-        for permission, allowed in self.permissions.items():[m
+[31m-[m
+[31m-            if permission.lower().strip() == resource:[m
+[31m-                return allowed[m
+[31m-[m
+[31m-        return False[m
+[32m+[m[32m    def allow(self, resource):[m
+[32m+[m[32m        resource = self._validate_resource(resource)[m
+ [m
+[31m-    # -------------------------[m
+[31m-    # GET ALL PERMISSIONS[m
+[31m-    # -------------------------[m
+[32m+[m[32m        candidate = dict(self.permissions)[m
+[32m+[m[32m        candidate[resource] = True[m
+ [m
+[31m-    def get_permissions(self):[m
+[32m+[m[32m        self._save_permissions(candidate)[m
+[32m+[m[32m        self.permissions = candidate[m
+ [m
+[31m-        return self.permissions[m
+[32m+[m[32m    def deny(self, resource):[m
+[32m+[m[32m        resource = self._validate_resource(resource)[m
+ [m
+[32m+[m[32m        candidate = dict(self.permissions)[m
+[32m+[m[32m        candidate[resource] = False[m
+ [m
+[31m-# =================================[m
+[31m-# TEST[m
+[31m-# =================================[m
+[32m+[m[32m        self._save_permissions(candidate)[m
+[32m+[m[32m        self.permissions = candidate[m
+ [m
+[31m-if __name__ == "__main__":[m
+[32m+[m[32m    def is_allowed(self, resource):[m
+[32m+[m[32m        if not isinstance(resource, str) or not resource.strip():[m
+[32m+[m[32m            return False[m
+ [m
+[31m-    permission = PermissionManager()[m
+[32m+[m[32m        normalized_resource = resource.lower().strip()[m
+ [m
+[31m-    permission.allow("VS Code")[m
+[32m+[m[32m        for permission, allowed in self.permissions.items():[m
+[32m+[m[32m            if permission.lower().strip() == normalized_resource:[m
+[32m+[m[32m                return type(allowed) is bool and allowed is True[m
+ [m
+[31m-    print([m
+[31m-        "VS Code allowed:",[m
+[31m-        permission.is_allowed("VS Code")[m
+[31m-    )[m
+[32m+[m[32m        return False[m
+ [m
+[31m-    print([m
+[31m-        "Chrome allowed:",[m
+[31m-        permission.is_allowed("Chrome")[m
+[31m-    )[m
+\ No newline at end of file[m
+[32m+[m[32m    def get_permissions(self):[m
+[32m+[m[32m        return dict(self.permissions)[m
+[1mdiff --git a/security/security_manager.py b/security/security_manager.py[m
+[1mindex 0592c3f..38f1b05 100644[m
+[1m--- a/security/security_manager.py[m
+[1m+++ b/security/security_manager.py[m
+[36m@@ -1,45 +1,139 @@[m
+[31m-import json[m
+[32m+[m[32m﻿import json[m
+[32m+[m[32mimport os[m
+[32m+[m[32mimport tempfile[m
+ from pathlib import Path[m
+ [m
+ [m
+ class SecurityManager:[m
+ [m
+[32m+[m[32m    DEFAULT_SETTINGS = {[m
+[32m+[m[32m        "computer_control": False,[m
+[32m+[m[32m        "file_access": False,[m
+[32m+[m[32m        "code_execution": False,[m
+[32m+[m[32m        "external_application_access": False,[m
+[32m+[m[32m        "build_approval_required": True,[m
+[32m+[m[32m    }[m
+[32m+[m
+     def __init__(self):[m
+         self.security_file = Path(__file__).parent / "security_settings.json"[m
+         self.settings = self._load()[m
+ [m
+[32m+[m[32m    @classmethod[m
+[32m+[m[32m    def _validate_settings(cls, settings):[m
+[32m+[m[32m        if not isinstance(settings, dict):[m
+[32m+[m[32m            raise ValueError("Security configuration must be a dictionary.")[m
+[32m+[m
+[32m+[m[32m        unknown_keys = set(settings) - set(cls.DEFAULT_SETTINGS)[m
+[32m+[m
+[32m+[m[32m        if unknown_keys:[m
+[32m+[m[32m            raise ValueError([m
+[32m+[m[32m                f"Unknown security settings: {sorted(unknown_keys)}"[m
+[32m+[m[32m            )[m
+[32m+[m
+[32m+[m[32m        for key, value in settings.items():[m
+[32m+[m[32m            if type(value) is not bool:[m
+[32m+[m[32m                raise ValueError([m
+[32m+[m[32m                    f"Security setting '{key}' must be a Boolean."[m
+[32m+[m[32m                )[m
+[32m+[m
+[32m+[m[32m        validated = dict(cls.DEFAULT_SETTINGS)[m
+[32m+[m[32m        validated.update(settings)[m
+[32m+[m
+[32m+[m[32m        return validated[m
+[32m+[m
+     def _load(self):[m
+         if not self.security_file.exists():[m
+[31m-            settings = {[m
+[31m-                "computer_control": False,[m
+[31m-                "file_access": False,[m
+[31m-                "code_execution": False,[m
+[31m-                "external_application_access": False,[m
+[31m-                "build_approval_required": True,[m
+[31m-            }[m
+[32m+[m[32m            settings = dict(self.DEFAULT_SETTINGS)[m
+             self._save(settings)[m
+             return settings[m
+ [m
+[31m-        with open(self.security_file, "r", encoding="utf-8") as file:[m
+[31m-            return json.load(file)[m
+[32m+[m[32m        try:[m
+[32m+[m[32m            with open(self.security_file, "r", encoding="utf-8") as file:[m
+[32m+[m[32m                loaded_settings = json.load(file)[m
+[32m+[m
+[32m+[m[32m            return self._validate_settings(loaded_settings)[m
+[32m+[m
+[32m+[m[32m        except (json.JSONDecodeError, UnicodeDecodeError) as exc:[m
+[32m+[m[32m            raise ValueError([m
+[32m+[m[32m                "Security configuration is corrupted or invalid."[m
+[32m+[m[32m            ) from exc[m
+ [m
+     def _save(self, settings=None):[m
+         if settings is None:[m
+             settings = self.settings[m
+ [m
+[31m-        with open(self.security_file, "w", encoding="utf-8") as file:[m
+[31m-            json.dump(settings, file, indent=4)[m
+[32m+[m[32m        validated = self._validate_settings(settings)[m
+[32m+[m
+[32m+[m[32m        self.security_file.parent.mkdir(parents=True, exist_ok=True)[m
+[32m+[m[32m        temporary_path = None[m
+[32m+[m
+[32m+[m[32m        try:[m
+[32m+[m[32m            with tempfile.NamedTemporaryFile([m
+[32m+[m[32m                mode="w",[m
+[32m+[m[32m                encoding="utf-8",[m
+[32m+[m[32m                dir=self.security_file.parent,[m
+[32m+[m[32m                prefix=".security_settings_",[m
+[32m+[m[32m                suffix=".tmp",[m
+[32m+[m[32m                delete=False,[m
+[32m+[m[32m            ) as temporary_file:[m
+[32m+[m
+[32m+[m[32m                temporary_path = Path(temporary_file.name)[m
+[32m+[m
+[32m+[m[32m                json.dump([m
+[32m+[m[32m                    validated,[m
+[32m+[m[32m                    temporary_file,[m
+[32m+[m[32m                    indent=4,[m
+[32m+[m[32m                )[m
+[32m+[m
+[32m+[m[32m                temporary_file.flush()[m
+[32m+[m[32m                os.fsync(temporary_file.fileno())[m
+[32m+[m
+[32m+[m[32m            os.replace(temporary_path, self.security_file)[m
+[32m+[m[32m            temporary_path = None[m
+[32m+[m
+[32m+[m[32m        finally:[m
+[32m+[m[32m            if temporary_path is not None and temporary_path.exists():[m
+[32m+[m[32m                temporary_path.unlink()[m
+ [m
+     def is_enabled(self, permission):[m
+[31m-        return self.settings.get(permission, False)[m
+[32m+[m[32m        if not isinstance(permission, str):[m
+[32m+[m[32m            return False[m
+[32m+[m
+[32m+[m[32m        if permission not in self.DEFAULT_SETTINGS:[m
+[32m+[m[32m            return False[m
+[32m+[m
+[32m+[m[32m        if not isinstance(self.settings, dict):[m
+[32m+[m[32m            return False[m
+[32m+[m
+[32m+[m[32m        return type(self.settings.get(permission)) is bool and ([m
+[32m+[m[32m            self.settings[permission] is True[m
+[32m+[m[32m        )[m
+ [m
+     def enable(self, permission):[m
+[31m-        self.settings[permission] = True[m
+[31m-        self._save()[m
+[32m+[m[32m        if not isinstance(permission, str):[m
+[32m+[m[32m            raise ValueError("Invalid security permission name.")[m
+[32m+[m
+[32m+[m[32m        if permission not in self.DEFAULT_SETTINGS:[m
+[32m+[m[32m            raise ValueError(f"Unknown security permission: {permission}")[m
+[32m+[m
+[32m+[m[32m        candidate = dict(self.settings)[m
+[32m+[m[32m        candidate[permission] = True[m
+[32m+[m
+[32m+[m[32m        self._save(candidate)[m
+[32m+[m[32m        self.settings = self._validate_settings(candidate)[m
+ [m
+     def disable(self, permission):[m
+[31m-        self.settings[permission] = False[m
+[31m-        self._save()[m
+[32m+[m[32m        if not isinstance(permission, str):[m
+[32m+[m[32m            raise ValueError("Invalid security permission name.")[m
+[32m+[m
+[32m+[m[32m        if permission not in self.DEFAULT_SETTINGS:[m
+[32m+[m[32m            raise ValueError(f"Unknown security permission: {permission}")[m
+[32m+[m
+[32m+[m[32m        candidate = dict(self.settings)[m
+[32m+[m[32m        candidate[permission] = False[m
+[32m+[m
+[32m+[m[32m        self._save(candidate)[m
+[32m+[m[32m        self.settings = self._validate_settings(candidate)[m
+ [m
+     def get_settings(self):[m
+[31m-        return self.settings.copy()[m
+\ No newline at end of file[m
+[32m+[m[32m        return dict(self.settings)[m

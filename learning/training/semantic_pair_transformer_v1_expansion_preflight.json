@@ -1,0 +1,37 @@
+{
+  "total_records": 544,
+  "SAME": 369,
+  "DIFFERENT": 175,
+  "unique_unordered_pairs": 543,
+  "duplicate_groups": 1,
+  "duplicate_extra_rows": 1,
+  "conflicting_pair_groups": 0,
+  "duplicate_details": [
+    {
+      "pair": [
+        "a printer produces physical documents.",
+        "the operating system manages hardware."
+      ],
+      "count": 2,
+      "labels": [
+        0
+      ],
+      "sources": [
+        "semantic_pairs.jsonl:14",
+        "paraphrase_pairs.jsonl:64"
+      ]
+    }
+  ],
+  "conflict_details": [],
+  "source_counts": {
+    "semantic_pairs.jsonl": 20,
+    "paraphrase_pairs.jsonl": 72,
+    "semantic_targeted_v3_pairs.jsonl": 72,
+    "semantic_positive_augmentation_v7_1.jsonl": 48,
+    "semantic_targeted_v7_2_pairs.jsonl": 48,
+    "semantic_entity_generalization_v7_4.jsonl": 36,
+    "semantic_relation_equivalence_v7_5.jsonl": 48,
+    "semantic_expansion_v1_approved.jsonl": 200
+  },
+  "protected_benchmark_loaded": false
+}

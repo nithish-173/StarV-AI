@@ -1,0 +1,811 @@
+{
+    "nodes": [
+        {
+            "id": 1,
+            "name": "Python",
+            "type": "programming_language"
+        },
+        {
+            "id": 2,
+            "name": "Programming Language",
+            "type": "concept"
+        },
+        {
+            "id": 3,
+            "name": "Application Development",
+            "type": "domain"
+        },
+        {
+            "id": 4,
+            "name": "Java",
+            "type": "programming_language"
+        },
+        {
+            "id": 5,
+            "name": "Tamil",
+            "type": "natural_language"
+        },
+        {
+            "id": 6,
+            "name": "Tamil Alphabet",
+            "type": "script"
+        },
+        {
+            "id": 7,
+            "name": "StarV AI",
+            "type": "assistant"
+        },
+        {
+            "id": 8,
+            "name": "CPU",
+            "type": "concept"
+        },
+        {
+            "id": 9,
+            "name": "Computer Hardware",
+            "type": "domain"
+        },
+        {
+            "id": 10,
+            "name": "RAM",
+            "type": "concept"
+        },
+        {
+            "id": 11,
+            "name": "Storage",
+            "type": "concept"
+        },
+        {
+            "id": 12,
+            "name": "Input",
+            "type": "concept"
+        },
+        {
+            "id": 13,
+            "name": "Output",
+            "type": "concept"
+        },
+        {
+            "id": 14,
+            "name": "CPU Core",
+            "type": "concept"
+        },
+        {
+            "id": 15,
+            "name": "Control Unit",
+            "type": "concept"
+        },
+        {
+            "id": 16,
+            "name": "Arithmetic Logic Unit",
+            "type": "concept"
+        },
+        {
+            "id": 17,
+            "name": "CPU Registers",
+            "type": "concept"
+        },
+        {
+            "id": 18,
+            "name": "Clock Speed",
+            "type": "concept"
+        },
+        {
+            "id": 19,
+            "name": "Instruction Cycle",
+            "type": "concept"
+        },
+        {
+            "id": 20,
+            "name": "Volatile Memory",
+            "type": "concept"
+        },
+        {
+            "id": 21,
+            "name": "RAM Capacity",
+            "type": "concept"
+        },
+        {
+            "id": 22,
+            "name": "RAM and Running Programs",
+            "type": "concept"
+        },
+        {
+            "id": 23,
+            "name": "Operating Software",
+            "type": "domain"
+        },
+        {
+            "id": 24,
+            "name": "Operating System",
+            "type": "concept"
+        },
+        {
+            "id": 25,
+            "name": "RAM and Storage",
+            "type": "concept"
+        },
+        {
+            "id": 26,
+            "name": "Input Device",
+            "type": "concept"
+        },
+        {
+            "id": 27,
+            "name": "Output Device",
+            "type": "concept"
+        },
+        {
+            "id": 28,
+            "name": "Keyboard",
+            "type": "concept"
+        },
+        {
+            "id": 29,
+            "name": "Mouse",
+            "type": "concept"
+        },
+        {
+            "id": 30,
+            "name": "Monitor",
+            "type": "concept"
+        },
+        {
+            "id": 31,
+            "name": "Speaker",
+            "type": "concept"
+        },
+        {
+            "id": 32,
+            "name": "Computer Storage",
+            "type": "concept"
+        },
+        {
+            "id": 33,
+            "name": "HDD",
+            "type": "concept"
+        },
+        {
+            "id": 34,
+            "name": "SSD",
+            "type": "concept"
+        },
+        {
+            "id": 35,
+            "name": "External Storage",
+            "type": "concept"
+        },
+        {
+            "id": 36,
+            "name": "Long-Term Storage",
+            "type": "concept"
+        },
+        {
+            "id": 37,
+            "name": "Computer Software",
+            "type": "concept"
+        },
+        {
+            "id": 38,
+            "name": "System Software",
+            "type": "concept"
+        },
+        {
+            "id": 39,
+            "name": "Application Software",
+            "type": "concept"
+        },
+        {
+            "id": 40,
+            "name": "Utility Software",
+            "type": "concept"
+        },
+        {
+            "id": 41,
+            "name": "Tamil Language",
+            "type": "domain"
+        },
+        {
+            "id": 42,
+            "name": "Tamil Reading",
+            "type": "concept"
+        },
+        {
+            "id": 43,
+            "name": "Tamil Writing",
+            "type": "concept"
+        },
+        {
+            "id": 44,
+            "name": "Artificial Intelligence",
+            "type": "domain"
+        },
+        {
+            "id": 45,
+            "name": "Tamil Speaking",
+            "type": "concept"
+        },
+        {
+            "id": 46,
+            "name": "Knowledge",
+            "type": "concept"
+        },
+        {
+            "id": 47,
+            "name": "Sheela Rajkumar",
+            "type": "concept"
+        },
+        {
+            "id": 48,
+            "name": "Science & Medicine",
+            "type": "domain"
+        },
+        {
+            "id": 49,
+            "name": "Hello, world",
+            "type": "concept"
+        },
+        {
+            "id": 50,
+            "name": "Google",
+            "type": "concept"
+        },
+        {
+            "id": 51,
+            "name": "AlphaGo versus Lee Sedol",
+            "type": "concept"
+        },
+        {
+            "id": 52,
+            "name": "Capital of Japan",
+            "type": "concept"
+        },
+        {
+            "id": 53,
+            "name": "Immutable object",
+            "type": "concept"
+        },
+        {
+            "id": 54,
+            "name": "Alien: Romulus",
+            "type": "concept"
+        },
+        {
+            "id": 55,
+            "name": "Join (SQL)",
+            "type": "concept"
+        },
+        {
+            "id": 56,
+            "name": "Bash (Unix shell)",
+            "type": "concept"
+        },
+        {
+            "id": 57,
+            "name": "HTML element",
+            "type": "concept"
+        },
+        {
+            "id": 58,
+            "name": "Recursion (computer science)",
+            "type": "concept"
+        },
+        {
+            "id": 59,
+            "name": "HTTPS",
+            "type": "concept"
+        },
+        {
+            "id": 60,
+            "name": "Photosynthesis",
+            "type": "concept"
+        },
+        {
+            "id": 61,
+            "name": "Order of the Sinking Star",
+            "type": "concept"
+        },
+        {
+            "id": 62,
+            "name": "String (computer science)",
+            "type": "concept"
+        },
+        {
+            "id": 63,
+            "name": "Sketch (streamer)",
+            "type": "concept"
+        },
+        {
+            "id": 64,
+            "name": "Recursive self-improvement",
+            "type": "concept"
+        },
+        {
+            "id": 65,
+            "name": "Palindrome",
+            "type": "concept"
+        },
+        {
+            "id": 66,
+            "name": "E (mathematical constant)",
+            "type": "concept"
+        }
+    ],
+    "relationships": [
+        {
+            "source": "Python",
+            "relation": "type",
+            "target": "Programming Language"
+        },
+        {
+            "source": "Python",
+            "relation": "used_for",
+            "target": "Application Development"
+        },
+        {
+            "source": "Java",
+            "relation": "type",
+            "target": "Programming Language"
+        },
+        {
+            "source": "Java",
+            "relation": "used_for",
+            "target": "Application Development"
+        },
+        {
+            "source": "Tamil",
+            "relation": "uses_script",
+            "target": "Tamil Alphabet"
+        },
+        {
+            "source": "CPU",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "RAM",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Storage",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Input",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Output",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "CPU Core",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "CPU Core",
+            "relation": "related_to",
+            "target": "CPU"
+        },
+        {
+            "source": "Control Unit",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "CPU Registers",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "CPU Registers",
+            "relation": "related_to",
+            "target": "CPU"
+        },
+        {
+            "source": "CPU Registers",
+            "relation": "related_to",
+            "target": "Storage"
+        },
+        {
+            "source": "Clock Speed",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Clock Speed",
+            "relation": "related_to",
+            "target": "CPU"
+        },
+        {
+            "source": "Instruction Cycle",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Instruction Cycle",
+            "relation": "related_to",
+            "target": "CPU"
+        },
+        {
+            "source": "Volatile Memory",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Volatile Memory",
+            "relation": "related_to",
+            "target": "RAM"
+        },
+        {
+            "source": "RAM Capacity",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "RAM Capacity",
+            "relation": "related_to",
+            "target": "RAM"
+        },
+        {
+            "source": "RAM and Running Programs",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "RAM and Running Programs",
+            "relation": "belongs_to",
+            "target": "Operating Software"
+        },
+        {
+            "source": "RAM and Running Programs",
+            "relation": "related_to",
+            "target": "CPU"
+        },
+        {
+            "source": "RAM and Running Programs",
+            "relation": "related_to",
+            "target": "Operating System"
+        },
+        {
+            "source": "RAM and Running Programs",
+            "relation": "related_to",
+            "target": "RAM"
+        },
+        {
+            "source": "RAM and Storage",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "RAM and Storage",
+            "relation": "related_to",
+            "target": "RAM"
+        },
+        {
+            "source": "RAM and Storage",
+            "relation": "related_to",
+            "target": "Storage"
+        },
+        {
+            "source": "Input Device",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Input Device",
+            "relation": "related_to",
+            "target": "Input"
+        },
+        {
+            "source": "Output Device",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Output Device",
+            "relation": "related_to",
+            "target": "Output"
+        },
+        {
+            "source": "Keyboard",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Keyboard",
+            "relation": "related_to",
+            "target": "Input"
+        },
+        {
+            "source": "Keyboard",
+            "relation": "related_to",
+            "target": "Input Device"
+        },
+        {
+            "source": "Mouse",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Mouse",
+            "relation": "related_to",
+            "target": "Input"
+        },
+        {
+            "source": "Mouse",
+            "relation": "related_to",
+            "target": "Input Device"
+        },
+        {
+            "source": "Monitor",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Monitor",
+            "relation": "related_to",
+            "target": "Output"
+        },
+        {
+            "source": "Monitor",
+            "relation": "related_to",
+            "target": "Output Device"
+        },
+        {
+            "source": "Speaker",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Speaker",
+            "relation": "related_to",
+            "target": "Output"
+        },
+        {
+            "source": "Speaker",
+            "relation": "related_to",
+            "target": "Output Device"
+        },
+        {
+            "source": "Computer Storage",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Computer Storage",
+            "relation": "related_to",
+            "target": "Storage"
+        },
+        {
+            "source": "SSD",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "External Storage",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "External Storage",
+            "relation": "related_to",
+            "target": "Storage"
+        },
+        {
+            "source": "Long-Term Storage",
+            "relation": "belongs_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Long-Term Storage",
+            "relation": "related_to",
+            "target": "Storage"
+        },
+        {
+            "source": "System Software",
+            "relation": "related_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Operating System",
+            "relation": "belongs_to",
+            "target": "Operating Software"
+        },
+        {
+            "source": "Operating System",
+            "relation": "related_to",
+            "target": "Computer Hardware"
+        },
+        {
+            "source": "Application Software",
+            "relation": "belongs_to",
+            "target": "Operating Software"
+        },
+        {
+            "source": "Utility Software",
+            "relation": "belongs_to",
+            "target": "Operating Software"
+        },
+        {
+            "source": "Utility Software",
+            "relation": "related_to",
+            "target": "Monitor"
+        },
+        {
+            "source": "Tamil Alphabet",
+            "relation": "belongs_to",
+            "target": "Tamil Language"
+        },
+        {
+            "source": "Tamil Alphabet",
+            "relation": "related_to",
+            "target": "Tamil"
+        },
+        {
+            "source": "Tamil Reading",
+            "relation": "belongs_to",
+            "target": "Tamil Language"
+        },
+        {
+            "source": "Tamil Reading",
+            "relation": "related_to",
+            "target": "Tamil"
+        },
+        {
+            "source": "Tamil Writing",
+            "relation": "belongs_to",
+            "target": "Tamil Language"
+        },
+        {
+            "source": "Tamil Writing",
+            "relation": "belongs_to",
+            "target": "Artificial Intelligence"
+        },
+        {
+            "source": "Tamil Writing",
+            "relation": "related_to",
+            "target": "Tamil"
+        },
+        {
+            "source": "Tamil Speaking",
+            "relation": "belongs_to",
+            "target": "Tamil Language"
+        },
+        {
+            "source": "Tamil Speaking",
+            "relation": "related_to",
+            "target": "Tamil"
+        },
+        {
+            "source": "Java",
+            "relation": "belongs_to",
+            "target": "Programming Language"
+        },
+        {
+            "source": "Java",
+            "relation": "related_to",
+            "target": "Programming Language"
+        },
+        {
+            "source": "StarV AI",
+            "relation": "belongs_to",
+            "target": "Artificial Intelligence"
+        },
+        {
+            "source": "Sheela Rajkumar",
+            "relation": "belongs_to",
+            "target": "Tamil Language"
+        },
+        {
+            "source": "Sheela Rajkumar",
+            "relation": "belongs_to",
+            "target": "Science & Medicine"
+        },
+        {
+            "source": "Sheela Rajkumar",
+            "relation": "related_to",
+            "target": "Tamil"
+        },
+        {
+            "source": "Hello, world",
+            "relation": "belongs_to",
+            "target": "Programming Language"
+        },
+        {
+            "source": "Hello, world",
+            "relation": "related_to",
+            "target": "Programming Language"
+        },
+        {
+            "source": "AlphaGo versus Lee Sedol",
+            "relation": "belongs_to",
+            "target": "Artificial Intelligence"
+        },
+        {
+            "source": "AlphaGo versus Lee Sedol",
+            "relation": "related_to",
+            "target": "Artificial Intelligence"
+        },
+        {
+            "source": "AlphaGo versus Lee Sedol",
+            "relation": "related_to",
+            "target": "Google"
+        },
+        {
+            "source": "Capital of Japan",
+            "relation": "belongs_to",
+            "target": "Programming Language"
+        },
+        {
+            "source": "Immutable object",
+            "relation": "belongs_to",
+            "target": "Programming Language"
+        },
+        {
+            "source": "Immutable object",
+            "relation": "related_to",
+            "target": "Python"
+        },
+        {
+            "source": "Alien: Romulus",
+            "relation": "belongs_to",
+            "target": "Artificial Intelligence"
+        },
+        {
+            "source": "Photosynthesis",
+            "relation": "belongs_to",
+            "target": "Science & Medicine"
+        },
+        {
+            "source": "Order of the Sinking Star",
+            "relation": "belongs_to",
+            "target": "Programming Language"
+        },
+        {
+            "source": "Order of the Sinking Star",
+            "relation": "related_to",
+            "target": "Programming Language"
+        },
+        {
+            "source": "String (computer science)",
+            "relation": "belongs_to",
+            "target": "Programming Language"
+        },
+        {
+            "source": "String (computer science)",
+            "relation": "related_to",
+            "target": "Java"
+        },
+        {
+            "source": "Palindrome",
+            "relation": "belongs_to",
+            "target": "Tamil Language"
+        },
+        {
+            "source": "Palindrome",
+            "relation": "related_to",
+            "target": "Tamil"
+        },
+        {
+            "source": "E (mathematical constant)",
+            "relation": "belongs_to",
+            "target": "Programming Language"
+        },
+        {
+            "source": "E (mathematical constant)",
+            "relation": "related_to",
+            "target": "Java"
+        },
+        {
+            "source": "E (mathematical constant)",
+            "relation": "related_to",
+            "target": "Python"
+        }
+    ]
+}

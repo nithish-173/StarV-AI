@@ -1,0 +1,67 @@
+[
+    {
+        "File":  "web-ui\\src\\MultiDeviceController.jsx",
+        "Status":  "VERIFIED",
+        "SHA256":  "8771D4F26CE7322787F43203780550648F93BD9E5B83CD78A34766FDE201E15C"
+    },
+    {
+        "File":  "web-ui\\src\\App.jsx",
+        "Status":  "VERIFIED",
+        "SHA256":  "E6F0E19BAED3DD54D0505DFBCB4A18A4093695D883B5933DD6F721751187FF1F"
+    },
+    {
+        "File":  "web-ui\\src\\MultiDeviceController.css",
+        "Status":  "VERIFIED",
+        "SHA256":  "BFD63C9F4B70AE17213EEC15510C953E79999A2B987031A31F7315918AAEE197"
+    },
+    {
+        "File":  "web\\api_server.py",
+        "Status":  "VERIFIED",
+        "SHA256":  "5D5568BB220D01C948225C19F4D94809156771810DD0556437D6DB0E23DD37B0"
+    },
+    {
+        "File":  "orchestrator\\jarvis_orchestrator.py",
+        "Status":  "VERIFIED",
+        "SHA256":  "7D631E5BCF9B9AD80BC09C1833EED62F8BAFE9DEA5D785710B8C6F80DE1AE009"
+    },
+    {
+        "File":  "agent\\agent.py",
+        "Status":  "VERIFIED",
+        "SHA256":  "6A54C319C240C6B8A6620A392539265776578978370E33928EA84148D5535506"
+    },
+    {
+        "File":  "agent\\command_parser.py",
+        "Status":  "VERIFIED",
+        "SHA256":  "49DAF1A2DBFEF38E91669890492992C5AC29E353CEA618E759EAEFC38A3E1090"
+    },
+    {
+        "File":  "agent\\verifier.py",
+        "Status":  "VERIFIED",
+        "SHA256":  "448BBE1E559D136392CB20B80CB7E97D359750B93291F6E33BA085CC9096EDDB"
+    },
+    {
+        "File":  "agent\\task_runner.py",
+        "Status":  "VERIFIED",
+        "SHA256":  "21277B0354F7B12D9A5E9919699CADA58B5D20CA1E1853AA1E41C6797079C85A"
+    },
+    {
+        "File":  "security\\security_manager.py",
+        "Status":  "VERIFIED",
+        "SHA256":  "B5C3D8C45852ED236B77C7D171DFF319FB3424DC323B88FF365F4548215AE110"
+    },
+    {
+        "File":  "permissions\\permission_manager.py",
+        "Status":  "VERIFIED",
+        "SHA256":  "9F9BA2C123E817F351C893876FA395A8B52F9CFDA5786173BB5EE09E1B28029D"
+    },
+    {
+        "File":  "permissions\\permissions.json",
+        "Status":  "VERIFIED",
+        "SHA256":  "EE95FB4843CE2069164E9518599F4CEBE3F62947A58898C04549814F02D881A9"
+    },
+    {
+        "File":  "security\\security_settings.json",
+        "Status":  "VERIFIED",
+        "SHA256":  "316A97A0DA5326543DD1EEAC375E55E4A3001335F50C3D8AC3C39F37CA8F233B"
+    }
+]

@@ -1,0 +1,89 @@
+{
+  "stage": "pretrain",
+  "model_path": "ai_core\\starv_brain_52k_pretrained.pt",
+  "tokenizer_path": "ai_core\\starv_brain_52k_tokenizer.json",
+  "config": {
+    "vocab_size": 52000,
+    "context_length": 160,
+    "embedding_size": 160,
+    "num_layers": 4,
+    "num_heads": 4,
+    "num_kv_heads": 2,
+    "ffn_hidden_size": 448,
+    "rms_norm_eps": 1e-06,
+    "rope_theta": 10000.0,
+    "dropout": 0.06
+  },
+  "param_count": 9488800,
+  "train_docs": 1327,
+  "val_docs": 78,
+  "weighted_train_sequences": 874,
+  "epochs": 8,
+  "total_seconds": 405.5,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 9.0227,
+      "train_ppl": 8288.97,
+      "val_loss": 6.8059,
+      "val_ppl": 903.18,
+      "seconds": 44.3
+    },
+    {
+      "epoch": 2,
+      "train_loss": 6.4026,
+      "train_ppl": 603.42,
+      "val_loss": 6.1565,
+      "val_ppl": 471.78,
+      "seconds": 42.2
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.9631,
+      "train_ppl": 388.8,
+      "val_loss": 5.8134,
+      "val_ppl": 334.77,
+      "seconds": 41.1
+    },
+    {
+      "epoch": 4,
+      "train_loss": 5.6015,
+      "train_ppl": 270.82,
+      "val_loss": 5.5378,
+      "val_ppl": 254.11,
+      "seconds": 46.5
+    },
+    {
+      "epoch": 5,
+      "train_loss": 5.2494,
+      "train_ppl": 190.46,
+      "val_loss": 5.3054,
+      "val_ppl": 201.42,
+      "seconds": 43.1
+    },
+    {
+      "epoch": 6,
+      "train_loss": 4.9246,
+      "train_ppl": 137.63,
+      "val_loss": 5.1361,
+      "val_ppl": 170.05,
+      "seconds": 70.2
+    },
+    {
+      "epoch": 7,
+      "train_loss": 4.7028,
+      "train_ppl": 110.25,
+      "val_loss": 5.0106,
+      "val_ppl": 150.0,
+      "seconds": 67.7
+    },
+    {
+      "epoch": 8,
+      "train_loss": 4.5553,
+      "train_ppl": 95.14,
+      "val_loss": 4.9233,
+      "val_ppl": 137.45,
+      "seconds": 49.5
+    }
+  ]
+}

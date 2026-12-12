@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StarV Android — Connect Server</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #06111c; color: #dff8ff; padding: 20px; line-height: 1.5; }
+    .card { max-width: 560px; margin: 24px auto; background: #0b1e31; border: 1px solid #1e5775; border-radius: 12px; padding: 20px; }
+    h1 { color: #54cfe8; font-size: 20px; margin-top: 0; }
+    code { background: #071422; padding: 2px 6px; border-radius: 4px; color: #8deaff; font-size: 13px; }
+    li { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>StarV Android Client Ready</h1>
+    <p>Start the StarV backend on your PC, then tap <strong>Reload</strong> (or <strong>Server</strong> to choose an IP):</p>
+    <ul>
+      <li><strong>Android Emulator:</strong> Run <code>python -m uvicorn web.api_server:app --host 127.0.0.1 --port 8000</code> on your PC and connect to <code>http://10.0.2.2:8000</code>.</li>
+      <li><strong>Physical Phone over USB:</strong> Run <code>adb reverse tcp:8000 tcp:8000</code> and select <code>http://127.0.0.1:8000</code>.</li>
+      <li><strong>Physical Phone over Wi-Fi:</strong> Start StarV with <code>--host 0.0.0.0 --port 8000</code> and enter <code>http://&lt;PC-LAN-IP&gt;:8000</code>.</li>
+    </ul>
+  </div>
+</body>
+</html>

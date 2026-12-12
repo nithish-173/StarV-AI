@@ -1,0 +1,20 @@
+C:\Builds\StarV_BPE\release\vocab_32k.json /opt/models/starv_v5/tokenizer.json \\filer02\models\v5\config.json
+https://docs.python.org/3.12/using/windows.html https://docs.python.org/3.12/library/argparse.html
+stream_writer.flush_threshold >= 64 && chunk_buffer.byte_len <= 65536 !== overflow_flag
+telemetry.watt_hours += telemetry.duration_sec *= power_scale /= 3600.0 -> eco_metrics.kwh_used
+/etc/ssl/certs/ca-certificates.crt C:\Windows\System32\WindowsPowerShell\v1.0\profile.ps1 \\dc02\sysvol\scripts\setup.bat
+kv_cache.seq_len += decoded_step_count >>= 0 -> attention_mask.valid_range === true
+batch_scheduler.active_workers <= max_cpu_threads && pending_tasks == 0 -> queue_status.drained
+http://127.0.0.1:5173/settings ftp://mirror.example.org/ubuntu/dists/noble/Release \\nas03\iso\checksums.txt
+graph_node_lookup.exact_match !== substring_false_hit :: WordBoundaryRegex -> precision_ok
+D:\Projects\CleanCorpus\tamil\lesson_01.jsonl /srv/corpora/clean/tanglish/chat_01.jsonl C:\Logs\p2_status.json
+merges_list.index_rank += 1 && pair_freq_heap.top_count >= min_frequency -> learn_merge_step
+/var/cache/nginx/proxy_temp C:\Temp\uv_cache\archive \\shared\wheelhouse\pygments-2.21.0-py3-none-any.whl
+unicode_check.is_nfc_preserved === true && raw_digest_sha256 != empty_string -> integrity_pass
+https://github.com/python/cpython/tree/3.12/Lib /usr/share/zoneinfo/Asia/Kolkata C:\Repo\README.md
+split_guard.train_hashes != val_hashes && val_hashes !== test_hashes -> zero_leakage_verified
+accumulator_step %= accum_target += 1 == apply_grad_step -> optimizer_step.executed
+/mnt/ssd01/staging/raw_text.jsonl C:\Data\exports\metrics_v2.csv \\archive02\snapshots\weekly_manifest.sha256
+token_estimator.bytes_per_tok >= 2.60 && token_estimator.code_bpt >= 2.20 -> p5_eval.passed
+https://example.org/docs/tokenizer/v1_3 https://example.org/docs/corpus/p2_spec C:\Specs\p2_spec.md
+pointer_offset.start_char <= pointer_offset.end_char !== negative_span_err :: SpanValidator

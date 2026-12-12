@@ -1,0 +1,106 @@
+{
+  "experiment": "Personal-AI V1 expansion training",
+  "seed": 42,
+  "device": "cpu",
+  "base_checkpoint": "ai_core\\semantic_pair_transformer_v7_5.pt",
+  "base_vocabulary": "ai_core\\semantic_pair_transformer_v7_5_vocabulary.json",
+  "output_checkpoint": "ai_core\\semantic_pair_transformer_v1_classifier_only.pt",
+  "output_vocabulary": "ai_core\\semantic_pair_transformer_v1_classifier_only_vocabulary.json",
+  "training_files": [
+    "semantic_pairs.jsonl",
+    "paraphrase_pairs.jsonl",
+    "semantic_targeted_v3_pairs.jsonl",
+    "semantic_positive_augmentation_v7_1.jsonl",
+    "semantic_targeted_v7_2_pairs.jsonl",
+    "semantic_entity_generalization_v7_4.jsonl",
+    "semantic_relation_equivalence_v7_5.jsonl",
+    "semantic_expansion_v1_approved.jsonl"
+  ],
+  "dataset_audit": {
+    "raw_records": 544,
+    "unique_records": 543,
+    "duplicate_groups": 1,
+    "duplicate_extra_rows": 1,
+    "duplicate_details": [
+      {
+        "pair": [
+          "a printer produces physical documents.",
+          "the operating system manages hardware."
+        ],
+        "count": 2,
+        "labels": [
+          0
+        ],
+        "sources": [
+          "semantic_pairs.jsonl:14",
+          "paraphrase_pairs.jsonl:64"
+        ]
+      }
+    ],
+    "SAME": 369,
+    "DIFFERENT": 174,
+    "conflicting_pair_groups": 0,
+    "source_counts_raw": {
+      "semantic_pairs.jsonl": 20,
+      "paraphrase_pairs.jsonl": 72,
+      "semantic_targeted_v3_pairs.jsonl": 72,
+      "semantic_positive_augmentation_v7_1.jsonl": 48,
+      "semantic_targeted_v7_2_pairs.jsonl": 48,
+      "semantic_entity_generalization_v7_4.jsonl": 36,
+      "semantic_relation_equivalence_v7_5.jsonl": 48,
+      "semantic_expansion_v1_approved.jsonl": 200
+    }
+  },
+  "configuration": {
+    "epochs": 5,
+    "batch_size": 16,
+    "learning_rate": 1e-05,
+    "max_sequence_length": 256,
+    "embedding_dim": 128,
+    "num_heads": 4,
+    "num_layers": 2,
+    "feedforward_dim": 256,
+    "dropout": 0.1,
+    "loss": "BCEWithLogitsLoss",
+    "sampling": "WeightedRandomSampler with replacement"
+  },
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "mean_loss": 2.3247993168031753,
+      "sampled_accuracy": 0.6316758747697975,
+      "sampled_same": 282,
+      "sampled_different": 261
+    },
+    {
+      "epoch": 2,
+      "mean_loss": 2.339849367545674,
+      "sampled_accuracy": 0.6058931860036832,
+      "sampled_same": 270,
+      "sampled_different": 273
+    },
+    {
+      "epoch": 3,
+      "mean_loss": 2.414778965393263,
+      "sampled_accuracy": 0.6040515653775322,
+      "sampled_same": 277,
+      "sampled_different": 266
+    },
+    {
+      "epoch": 4,
+      "mean_loss": 2.5486302305541204,
+      "sampled_accuracy": 0.580110497237569,
+      "sampled_same": 259,
+      "sampled_different": 284
+    },
+    {
+      "epoch": 5,
+      "mean_loss": 2.4489636473892804,
+      "sampled_accuracy": 0.5893186003683242,
+      "sampled_same": 264,
+      "sampled_different": 279
+    }
+  ],
+  "protected_benchmark_loaded": false,
+  "warning": "Training metrics are sampled training metrics, not an independent measure of generalization. Evaluate separately."
+}

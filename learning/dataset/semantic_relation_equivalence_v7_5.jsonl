@@ -1,0 +1,53 @@
+{"id":"v7_5_relation_001","sentence_a":"The CPU executes instructions.","sentence_b":"The processor carries out program commands.","label":1}
+{"id":"v7_5_relation_002","sentence_a":"The CPU performs calculations.","sentence_b":"The processor handles numerical operations.","label":1}
+{"id":"v7_5_relation_003","sentence_a":"The CPU processes program instructions.","sentence_b":"The processor carries out the steps of a program.","label":1}
+{"id":"v7_5_relation_004","sentence_a":"The CPU runs instructions.","sentence_b":"The processor executes the commands of a program.","label":1}
+{"id":"v7_5_relation_005","sentence_a":"The CPU performs arithmetic operations.","sentence_b":"The processor carries out mathematical operations.","label":1}
+{"id":"v7_5_relation_006","sentence_a":"The CPU executes software instructions.","sentence_b":"The processor handles the commands issued by software.","label":1}
+{"id":"v7_5_relation_007","sentence_a":"The CPU processes computational tasks.","sentence_b":"The processor performs the required calculations.","label":1}
+{"id":"v7_5_relation_008","sentence_a":"The CPU handles instruction processing.","sentence_b":"The processor carries out instruction execution.","label":1}
+
+{"id":"v7_5_relation_009","sentence_a":"The display presents visual information.","sentence_b":"The monitor shows information visually.","label":1}
+{"id":"v7_5_relation_010","sentence_a":"The display shows images.","sentence_b":"The monitor presents pictures on the screen.","label":1}
+{"id":"v7_5_relation_011","sentence_a":"The display produces visual output.","sentence_b":"The monitor provides visible output.","label":1}
+{"id":"v7_5_relation_012","sentence_a":"The display presents graphics.","sentence_b":"The monitor shows graphical content.","label":1}
+{"id":"v7_5_relation_013","sentence_a":"The display shows video.","sentence_b":"The monitor presents moving visual content.","label":1}
+{"id":"v7_5_relation_014","sentence_a":"The display renders pictures.","sentence_b":"The monitor shows images.","label":1}
+{"id":"v7_5_relation_015","sentence_a":"The display provides visual feedback.","sentence_b":"The monitor presents visual feedback to the user.","label":1}
+{"id":"v7_5_relation_016","sentence_a":"The display shows screen content.","sentence_b":"The monitor presents the content visually.","label":1}
+
+{"id":"v7_5_relation_017","sentence_a":"RAM stores temporary data.","sentence_b":"Memory holds information temporarily.","label":1}
+{"id":"v7_5_relation_018","sentence_a":"RAM keeps data available during execution.","sentence_b":"Memory maintains information while programs are running.","label":1}
+{"id":"v7_5_relation_019","sentence_a":"RAM stores information needed by active programs.","sentence_b":"Memory keeps required information available to running programs.","label":1}
+{"id":"v7_5_relation_020","sentence_a":"RAM temporarily holds program data.","sentence_b":"Memory keeps program information available for a short period.","label":1}
+{"id":"v7_5_relation_021","sentence_a":"RAM provides temporary data storage.","sentence_b":"Memory holds data for active processing.","label":1}
+{"id":"v7_5_relation_022","sentence_a":"RAM keeps currently used information.","sentence_b":"Memory retains information that active programs are using.","label":1}
+{"id":"v7_5_relation_023","sentence_a":"RAM holds data during program execution.","sentence_b":"Memory keeps information available while software runs.","label":1}
+{"id":"v7_5_relation_024","sentence_a":"RAM temporarily retains active data.","sentence_b":"Memory maintains data needed during current operations.","label":1}
+
+{"id":"v7_5_relation_025","sentence_a":"The keyboard accepts user input.","sentence_b":"The input device receives information from the user.","label":1}
+{"id":"v7_5_relation_026","sentence_a":"The keyboard allows users to enter text.","sentence_b":"The input device lets users provide textual information.","label":1}
+{"id":"v7_5_relation_027","sentence_a":"The keyboard captures keystrokes.","sentence_b":"The input device receives typed commands.","label":1}
+{"id":"v7_5_relation_028","sentence_a":"The keyboard is used to enter information.","sentence_b":"The input device allows information to be provided by the user.","label":1}
+{"id":"v7_5_relation_029","sentence_a":"The keyboard receives typed input.","sentence_b":"The input device captures information entered by the user.","label":1}
+{"id":"v7_5_relation_030","sentence_a":"The keyboard enables text entry.","sentence_b":"The input device allows the user to provide text.","label":1}
+{"id":"v7_5_relation_031","sentence_a":"The keyboard takes commands from the user.","sentence_b":"The input device receives commands entered by the user.","label":1}
+{"id":"v7_5_relation_032","sentence_a":"The keyboard collects user keystrokes.","sentence_b":"The input device captures keystrokes supplied by the user.","label":1}
+
+{"id":"v7_5_relation_033","sentence_a":"The SSD stores files persistently.","sentence_b":"Solid-state storage keeps files after shutdown.","label":1}
+{"id":"v7_5_relation_034","sentence_a":"The SSD retains stored data without power.","sentence_b":"Solid-state storage preserves information when the system is turned off.","label":1}
+{"id":"v7_5_relation_035","sentence_a":"The SSD keeps files permanently.","sentence_b":"Solid-state storage retains files for later use.","label":1}
+{"id":"v7_5_relation_036","sentence_a":"The SSD provides persistent storage.","sentence_b":"Solid-state storage preserves data between system sessions.","label":1}
+{"id":"v7_5_relation_037","sentence_a":"The SSD saves data for long-term storage.","sentence_b":"Solid-state storage keeps information available after power is removed.","label":1}
+{"id":"v7_5_relation_038","sentence_a":"The SSD preserves files when the computer is powered off.","sentence_b":"Solid-state storage keeps files even without power.","label":1}
+{"id":"v7_5_relation_039","sentence_a":"The SSD stores data for future access.","sentence_b":"Solid-state storage retains information for later retrieval.","label":1}
+{"id":"v7_5_relation_040","sentence_a":"The SSD maintains persistent copies of files.","sentence_b":"Solid-state storage keeps file data available over time.","label":1}
+
+{"id":"v7_5_relation_041","sentence_a":"The operating system manages hardware.","sentence_b":"System software controls computer hardware.","label":1}
+{"id":"v7_5_relation_042","sentence_a":"The operating system manages system resources.","sentence_b":"System software coordinates the resources of the computer.","label":1}
+{"id":"v7_5_relation_043","sentence_a":"The operating system controls hardware resources.","sentence_b":"System software manages the hardware resources of the system.","label":1}
+{"id":"v7_5_relation_044","sentence_a":"The operating system coordinates system resources.","sentence_b":"System software manages the resources used by the computer.","label":1}
+{"id":"v7_5_relation_045","sentence_a":"The operating system manages devices.","sentence_b":"System software controls connected hardware devices.","label":1}
+{"id":"v7_5_relation_046","sentence_a":"The operating system controls computer resources.","sentence_b":"System software coordinates the resources available to the computer.","label":1}
+{"id":"v7_5_relation_047","sentence_a":"The operating system manages hardware components.","sentence_b":"System software controls the computer's hardware components.","label":1}
+{"id":"v7_5_relation_048","sentence_a":"The operating system coordinates hardware operations.","sentence_b":"System software manages how hardware resources are used.","label":1}

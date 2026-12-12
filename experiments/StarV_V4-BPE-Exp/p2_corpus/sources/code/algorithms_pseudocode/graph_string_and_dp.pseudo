@@ -1,0 +1,173 @@
+ALGORITHM FloydWarshallAllPairs(dist, nodeCount)
+BEGIN
+  FOR k <- 0 TO nodeCount - 1 DO
+    FOR i <- 0 TO nodeCount - 1 DO
+      FOR j <- 0 TO nodeCount - 1 DO
+        candidate <- dist[i][k] + dist[k][j]
+        IF candidate < dist[i][j] THEN
+          dist[i][j] <- candidate
+        ENDIF
+      ENDFOR
+    ENDFOR
+  ENDFOR
+  RETURN dist
+END
+
+FUNCTION BellmanFordShortest(edges, vertexCount, source)
+BEGIN
+  LET dist <- array_fill(vertexCount, INF)
+  dist[source] <- 0
+  FOR iter <- 1 TO vertexCount - 1 DO
+    LET changed <- FALSE
+    FOR EACH u, v, weight IN edges DO
+      IF dist[u] != INF AND dist[u] + weight < dist[v] THEN
+        dist[v] <- dist[u] + weight
+        changed <- TRUE
+      ENDIF
+    ENDFOR
+    IF NOT changed THEN
+      BREAK
+    ENDIF
+  ENDFOR
+  RETURN dist
+END
+
+PROCEDURE TrieInsertWord(rootNode, word)
+BEGIN
+  LET curr <- rootNode
+  FOR EACH ch IN word DO
+    IF ch NOT IN children(curr) THEN
+      CALL set_child(curr, ch, new_trie_node())
+    ENDIF
+    curr <- get_child(curr, ch)
+  ENDFOR
+  CALL mark_terminal(curr, TRUE)
+END
+
+FUNCTION KMPPrefixTable(pattern)
+BEGIN
+  m <- length(pattern)
+  LET lps <- array_fill(m, 0)
+  len <- 0
+  i <- 1
+  WHILE i < m DO
+    IF pattern[i] == pattern[len] THEN
+      len <- len + 1
+      lps[i] <- len
+      i <- i + 1
+    ELIF len > 0 THEN
+      len <- lps[len - 1]
+    ELSE
+      lps[i] <- 0
+      i <- i + 1
+    ENDIF
+  ENDWHILE
+  RETURN lps
+END
+
+FUNCTION PrimMinimumSpanningTree(adj, nodeCount)
+BEGIN
+  LET inMst <- array_fill(nodeCount, FALSE)
+  LET minHeap <- priority_queue()
+  CALL push(minHeap, 0, 0)
+  totalCost <- 0
+  WHILE NOT is_empty(minHeap) DO
+    weight, u <- pop_min(minHeap)
+    IF NOT inMst[u] THEN
+      inMst[u] <- TRUE
+      totalCost <- totalCost + weight
+      FOR EACH v, edgeWeight IN adj[u] DO
+        IF NOT inMst[v] THEN
+          CALL push(minHeap, edgeWeight, v)
+        ENDIF
+      ENDFOR
+    ENDIF
+  ENDWHILE
+  RETURN totalCost
+END
+
+PROCEDURE FenwickPointUpdate(tree, idx, delta, maxIdx)
+BEGIN
+  WHILE idx ≤ maxIdx DO
+    tree[idx] <- tree[idx] + delta
+    idx <- idx + lowbit(idx)
+  ENDWHILE
+END
+
+FUNCTION FenwickPrefixSum(tree, idx)
+BEGIN
+  sumVal <- 0
+  WHILE idx > 0 DO
+    sumVal <- sumVal + tree[idx]
+    idx <- idx - lowbit(idx)
+  ENDWHILE
+  RETURN sumVal
+END
+
+ALGORITHM KosarajuStronglyConnected(adj, revAdj, nodeCount)
+BEGIN
+  LET visited <- array_fill(nodeCount, FALSE)
+  LET orderStack <- empty_stack()
+  FOR u <- 0 TO nodeCount - 1 DO
+    IF NOT visited[u] THEN
+      CALL FillPostOrder(adj, u, visited, orderStack)
+    ENDIF
+  ENDFOR
+  LET compId <- array_fill(nodeCount, -1)
+  nextId <- 0
+  WHILE NOT is_empty(orderStack) DO
+    root <- pop(orderStack)
+    IF compId[root] == -1 THEN
+      CALL AssignComponentDFS(revAdj, root, compId, nextId)
+      nextId <- nextId + 1
+    ENDIF
+  ENDWHILE
+  RETURN compId
+END
+
+FUNCTION KadaneMaxSubarray(nums)
+BEGIN
+  bestSoFar <- nums[0]
+  currSum <- nums[0]
+  FOR i <- 1 TO length(nums) - 1 DO
+    currSum <- max(nums[i], currSum + nums[i])
+    bestSoFar <- max(bestSoFar, currSum)
+  ENDFOR
+  RETURN bestSoFar
+END
+
+ALGORITHM SlidingWindowMaxUnique(arr, k)
+BEGIN
+  LET windowFreq <- empty_map()
+  bestUnique <- 0
+  left <- 0
+  FOR right <- 0 TO length(arr) - 1 DO
+    CALL increment_count(windowFreq, arr[right])
+    IF right - left + 1 > k THEN
+      CALL decrement_count(windowFreq, arr[left])
+      left <- left + 1
+    ENDIF
+    IF right - left + 1 == k THEN
+      bestUnique <- max(bestUnique, map_size(windowFreq))
+    ENDIF
+  ENDFOR
+  RETURN bestUnique
+END
+
+FUNCTION ReservoirSampleStream(stream, k)
+BEGIN
+  LET sample <- array_fill(k, NULL)
+  idx <- 0
+  FOR EACH item IN stream DO
+    IF idx < k THEN
+      sample[idx] <- item
+    ELSE
+      pick <- random_int(0, idx)
+      IF pick < k THEN
+        sample[pick] <- item
+      ENDIF
+    ENDIF
+    idx <- idx + 1
+  ENDFOR
+  RETURN sample
+END

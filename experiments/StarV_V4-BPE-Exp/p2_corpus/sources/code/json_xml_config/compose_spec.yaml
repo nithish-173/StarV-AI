@@ -1,0 +1,24 @@
+services:
+  corpus_validator:
+    image: python:3.12.9-slim
+    read_only_root: true
+    mem_limit_mb: 1024
+    cpus: 2.0
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      STRICT_UTF8: "true"
+  bpe_evaluator:
+    depends_on:
+      - corpus_validator
+    max_workers: 4
+    thresholds:
+      tamil_fertility_max: 3.2
+      tanglish_fertility_max: 2.3
+      code_bytes_per_token_min: 2.2
+      overall_bytes_per_token_min: 2.6
+      unknown_token_rate_exact: 0.0
+storage:
+  validated_path: p2_corpus/validated/p2_validated_records.jsonl
+  manifest_path: p2_corpus/manifests/p2_corpus_manifest.json
+  backup_enabled: true
+  retention_days: 30

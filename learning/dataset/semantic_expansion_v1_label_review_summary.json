@@ -1,0 +1,721 @@
+{
+  "experiment": "V1 expansion manual label review",
+  "records_reviewed": 100,
+  "by_category": {
+    "CPU": 48,
+    "DISPLAY": 48,
+    "RAM": 4
+  },
+  "decision_counts": {
+    "KEEP_DIFFERENT": 32,
+    "KEEP_DIFFERENT_PROVISIONALLY": 52,
+    "KEEP_SAME_PROVISIONALLY": 16
+  },
+  "proposed_label_changes": 0,
+  "approved_dataset_modified": false,
+  "checkpoints_modified": false,
+  "training_performed": false,
+  "caveat": "Provisional human review only; labels are not independently verified ground truth.",
+  "records": [
+    {
+      "id": "exp_v1_101",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_102",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_103",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_104",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_105",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_106",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_107",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_108",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_109",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_110",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_111",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_112",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_113",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_114",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_115",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_116",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_117",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_118",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_119",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_120",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_121",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_122",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_123",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_124",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_125",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_126",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_127",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_128",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_129",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_130",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_131",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_132",
+      "category": "CPU",
+      "original_label": 1,
+      "review_decision": "KEEP_SAME_PROVISIONALLY",
+      "confidence": "LOWER_CONFIDENCE"
+    },
+    {
+      "id": "exp_v1_133",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_134",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_135",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_136",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_137",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_138",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_139",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_140",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_141",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_142",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_143",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_144",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_145",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_146",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_147",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_148",
+      "category": "CPU",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_149",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_150",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_151",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_152",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_153",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_154",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_155",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_156",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_157",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_158",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_159",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_160",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_161",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_162",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_163",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_164",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_165",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_166",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_167",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_168",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_169",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_170",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_171",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_172",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_173",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_174",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_175",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_176",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_177",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_178",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_179",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_180",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_181",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_182",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_183",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_184",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_185",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_186",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_187",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_188",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_189",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_190",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_191",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_192",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_193",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_194",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_195",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_196",
+      "category": "DISPLAY",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_197",
+      "category": "RAM",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_198",
+      "category": "RAM",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_199",
+      "category": "RAM",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    },
+    {
+      "id": "exp_v1_200",
+      "category": "RAM",
+      "original_label": 0,
+      "review_decision": "KEEP_DIFFERENT_PROVISIONALLY",
+      "confidence": "PROVISIONAL"
+    }
+  ]
+}

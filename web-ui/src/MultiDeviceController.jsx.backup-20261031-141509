@@ -1,0 +1,320 @@
+﻿import { useEffect, useRef, useState } from 'react'
+import './MultiDeviceController.css'
+
+const initialDevices = [
+  { name: 'This Browser', type: 'Computer', status: 'AVAILABLE' },
+  { name: 'Android Device', type: 'Mobile', status: 'NOT CONNECTED' },
+  { name: 'ESP32 Hardware', type: 'IoT Device', status: 'NOT CONNECTED' },
+]
+
+export default function MultiDeviceController() {
+  const [messages, setMessages] = useState([
+    {
+      role: 'assistant',
+      text: 'Personal-AI interface initialized. AI model connection is pending.',
+    },
+  ])
+  const [input, setInput] = useState('')
+  const [listening, setListening] = useState(false)
+  const [speaking, setSpeaking] = useState(false)
+  const [devices] = useState(initialDevices)
+  const [activePanel, setActivePanel] = useState('Overview')
+  const [clock, setClock] = useState(new Date())
+  const recognitionRef = useRef(null)
+  const chatEndRef = useRef(null)
+
+  useEffect(() => {
+    const timer = setInterval(() => setClock(new Date()), 1000)
+    return () => clearInterval(timer)
+  }, [])
+
+  useEffect(() => {
+    chatEndRef.current?.scrollIntoView({ behavior: 'smooth' })
+  }, [messages])
+
+  useEffect(() => {
+    return () => {
+      recognitionRef.current?.stop()
+      window.speechSynthesis?.cancel()
+    }
+  }, [])
+
+  function startVoice() {
+    const SpeechRecognition =
+      window.SpeechRecognition || window.webkitSpeechRecognition
+
+    if (!SpeechRecognition) {
+      setMessages((previous) => [
+        ...previous,
+        {
+          role: 'assistant',
+          text: 'Speech recognition is not supported in this browser. Try Chrome.',
+        },
+      ])
+      return
+    }
+
+    if (listening) {
+      recognitionRef.current?.stop()
+      setListening(false)
+      return
+    }
+
+    const recognition = new SpeechRecognition()
+    recognition.lang = 'en-US'
+    recognition.continuous = false
+    recognition.interimResults = false
+
+    recognition.onstart = () => setListening(true)
+    recognition.onresult = (event) => {
+      setInput(event.results[0][0].transcript)
+    }
+    recognition.onerror = () => setListening(false)
+    recognition.onend = () => setListening(false)
+
+    recognitionRef.current = recognition
+    recognition.start()
+  }
+
+  function sendMessage(event) {
+    event.preventDefault()
+    const question = input.trim()
+    if (!question) return
+
+    setMessages((previous) => [
+      ...previous,
+      { role: 'user', text: question },
+      {
+        role: 'assistant',
+        text: 'Your message is received. Browser AI inference is not connected yet. The local ONNX model must be integrated before Personal-AI can generate intelligent answers.',
+      },
+    ])
+    setInput('')
+  }
+
+  function speakStatus() {
+    if (!window.speechSynthesis) return
+
+    if (speaking) {
+      window.speechSynthesis.cancel()
+      setSpeaking(false)
+      return
+    }
+
+    const utterance = new SpeechSynthesisUtterance(
+      'Personal AI voice system is ready. AI core connection is pending.'
+    )
+    utterance.onend = () => setSpeaking(false)
+    utterance.onerror = () => setSpeaking(false)
+    setSpeaking(true)
+    window.speechSynthesis.speak(utterance)
+  }
+
+  const panels = ['Overview', 'Devices', 'AI Core', 'Activity']
+
+  return (
+    <div className="mdc-page">
+      <header className="mdc-header">
+        <div className="mdc-brand">
+          <span className="mdc-brand-mark">✧</span>
+          <div>
+            <strong>Personal-AI</strong>
+            <small>INTELLIGENT CONTROL CENTER</small>
+          </div>
+        </div>
+
+        <div className="mdc-header-right">
+          <span className="mdc-status-dot" />
+          <span>INTERFACE ACTIVE</span>
+          <time>{clock.toLocaleTimeString()}</time>
+        </div>
+      </header>
+
+      <nav className="mdc-navigation">
+        {panels.map((panel) => (
+          <button
+            key={panel}
+            className={activePanel === panel ? 'active' : ''}
+            onClick={() => setActivePanel(panel)}
+          >
+            {panel}
+          </button>
+        ))}
+      </nav>
+
+      <main className="mdc-content">
+        <section className="mdc-overview">
+          <div className="mdc-section-heading">
+            <div>
+              <span className="mdc-eyebrow">PERSONAL ASSISTANT / CONTROL SYSTEM</span>
+              <h1>{activePanel === 'Overview' ? 'System Overview' : activePanel}</h1>
+            </div>
+            <span className="mdc-live-label">
+              <i /> INTERFACE ONLINE
+            </span>
+          </div>
+
+          <div className="mdc-main-grid">
+            <section className="mdc-hologram-panel">
+              <div className="mdc-holo-label">CENTRAL INTELLIGENCE CORE</div>
+
+              <div className={`mdc-hologram ${listening ? 'is-listening' : ''} ${speaking ? 'is-speaking' : ''}`}>
+                <div className="mdc-orbit orbit-one" />
+                <div className="mdc-orbit orbit-two" />
+                <div className="mdc-orbit orbit-three" />
+                <div className="mdc-orbit orbit-four" />
+                <div className="mdc-sphere">
+                  <div className="mdc-sphere-grid" />
+                  <div className="mdc-sphere-glow" />
+                  <div className="mdc-sphere-core">✧</div>
+                </div>
+                {Array.from({ length: 24 }, (_, index) => (
+                  <span
+                    key={index}
+                    className="mdc-particle"
+                    style={{
+                      '--i': index,
+                      '--angle': `${index * 15}deg`,
+                    }}
+                  />
+                ))}
+              </div>
+
+              <div className="mdc-core-caption">
+                <span className="mdc-core-indicator" />
+                <strong>PERSONAL-AI</strong>
+                <small>
+                  {listening
+                    ? 'LISTENING TO YOUR VOICE'
+                    : speaking
+                      ? 'VOICE OUTPUT ACTIVE'
+                      : 'VISUAL CORE ACTIVE'}
+                </small>
+              </div>
+
+              <div className="mdc-core-warning">
+                AI MODEL: NOT CONNECTED · INFERENCE PENDING
+              </div>
+            </section>
+
+            <aside className="mdc-status-column">
+              <div className="mdc-info-card">
+                <span className="mdc-card-icon">◈</span>
+                <div>
+                  <small>AI CORE</small>
+                  <strong className="mdc-offline">NOT CONNECTED</strong>
+                  <p>Local model integration pending</p>
+                </div>
+              </div>
+
+              <div className="mdc-info-card">
+                <span className="mdc-card-icon">♫</span>
+                <div>
+                  <small>VOICE AI</small>
+                  <strong className="mdc-ready">BROWSER READY</strong>
+                  <p>Speech features available if supported</p>
+                </div>
+              </div>
+
+              <div className="mdc-info-card">
+                <span className="mdc-card-icon">▣</span>
+                <div>
+                  <small>DEVICE NETWORK</small>
+                  <strong className="mdc-offline">NOT CONNECTED</strong>
+                  <p>No remote devices paired</p>
+                </div>
+              </div>
+
+              <div className="mdc-info-card">
+                <span className="mdc-card-icon">⌘</span>
+                <div>
+                  <small>EXECUTION ENGINE</small>
+                  <strong className="mdc-offline">STANDBY</strong>
+                  <p>Awaiting secure integration</p>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <section className="mdc-device-section">
+            <div className="mdc-section-title">
+              <div>
+                <span className="mdc-eyebrow">NETWORK MANAGEMENT</span>
+                <h2>Connected Devices</h2>
+              </div>
+              <span className="mdc-count">0 PAIRED</span>
+            </div>
+
+            <div className="mdc-device-grid">
+              {devices.map((device) => (
+                <article className="mdc-device-card" key={device.name}>
+                  <span className="mdc-device-icon">
+                    {device.type === 'Computer' ? '▣' : device.type === 'Mobile' ? '▯' : '⌘'}
+                  </span>
+                  <div>
+                    <strong>{device.name}</strong>
+                    <small>{device.type}</small>
+                  </div>
+                  <span className={device.status === 'AVAILABLE' ? 'mdc-device-available' : 'mdc-device-offline'}>
+                    {device.status}
+                  </span>
+                </article>
+              ))}
+            </div>
+          </section>
+        </section>
+
+        <section className="mdc-assistant-section">
+          <div className="mdc-section-title">
+            <div>
+              <span className="mdc-eyebrow">INTERACTION TERMINAL</span>
+              <h2>Talk to Personal-AI</h2>
+            </div>
+            <span className="mdc-terminal-status">LOCAL INTERFACE</span>
+          </div>
+
+          <div className="mdc-chat-window">
+            {messages.map((message, index) => (
+              <div className={`mdc-message ${message.role}`} key={index}>
+                <span>{message.role === 'user' ? 'YOU' : 'PERSONAL-AI'}</span>
+                <p>{message.text}</p>
+              </div>
+            ))}
+            <div ref={chatEndRef} />
+          </div>
+
+          <form className="mdc-chat-form" onSubmit={sendMessage}>
+            <input
+              value={input}
+              onChange={(event) => setInput(event.target.value)}
+              placeholder="Enter a command or ask Personal-AI..."
+            />
+            <button
+              type="button"
+              className={listening ? 'voice-active' : ''}
+              onClick={startVoice}
+              title="Voice input"
+            >
+              {listening ? '■' : '🎙'}
+            </button>
+            <button type="submit" disabled={!input.trim()}>
+              SEND ↗
+            </button>
+          </form>
+
+          <div className="mdc-voice-controls">
+            <button onClick={startVoice} className={listening ? 'voice-active' : ''}>
+              {listening ? '■ STOP LISTENING' : '🎙 START VOICE INPUT'}
+            </button>
+            <button onClick={speakStatus} className={speaking ? 'voice-active' : ''}>
+              {speaking ? '■ STOP SPEAKING' : '♫ TEST VOICE OUTPUT'}
+            </button>
+          </div>
+          <p className="mdc-disclaimer">
+            AI inference and remote device control are not connected yet.
+          </p>
+        </section>
+      </main>
+    </div>
+  )
+}

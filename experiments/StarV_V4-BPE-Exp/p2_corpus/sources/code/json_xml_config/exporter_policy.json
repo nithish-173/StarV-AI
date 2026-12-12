@@ -1,0 +1,11 @@
+{
+  "telemetry_exporters": {
+    "prometheus": {"enabled": true, "bind": "127.0.0.1", "port": 9108, "path": "/metrics"},
+    "json_dump": {"enabled": true, "interval_sec": 60, "output_file": "reports/telemetry.json"}
+  },
+  "split_audit": {
+    "require_document_disjointness": true,
+    "require_zero_hash_overlap": true,
+    "check_normalized_text_overlap": true
+  }
+}

@@ -1,0 +1,240 @@
+from dataclasses import dataclass, field
+from typing import Any, Optional
+
+
+@dataclass
+class ManagerResult:
+    status: str
+    request: str
+    plan: Any = None
+    execution_result: Any = None
+    verification_result: Any = None
+    recovery_result: Any = None
+    attempts: int = 0
+    error: Optional[str] = None
+    history: list = field(default_factory=list)
+    attempt_history: list = field(default_factory=list)
+
+
+class Manager:
+    """Planner -> Executor -> Verifier -> Recovery -> Retry loop."""
+
+    MAX_ATTEMPTS = 3
+
+    def __init__(
+        self,
+        planner=None,
+        executor=None,
+        verifier=None,
+        recovery=None,
+        max_attempts=MAX_ATTEMPTS,
+        resume_executor=None,
+    ):
+        self.planner = planner
+        self.executor = executor
+        self.verifier = verifier
+        self.recovery = recovery
+        self.max_attempts = max(1, max_attempts)
+        self.resume_executor = resume_executor
+
+    def _call(self, component, *args):
+        if component is None:
+            raise RuntimeError("Manager component is not configured.")
+        return component(*args)
+
+    def run(self, request: str, prepared_plan=None) -> ManagerResult:
+        result = ManagerResult(status="STARTED", request=request)
+
+        try:
+            if prepared_plan is None:
+                result.plan = self._call(self.planner, request)
+                planning_status = "completed"
+            else:
+                result.plan = prepared_plan
+                planning_status = "provided"
+
+            result.history.append({
+                "stage": "PLANNING",
+                "status": planning_status,
+            })
+
+            current_plan = result.plan
+
+            for attempt in range(1, self.max_attempts + 1):
+                result.attempts = attempt
+
+                attempt_record = {
+                    "attempt": attempt,
+                    "plan": current_plan,
+                    "execution_result": None,
+                    "verification_result": None,
+                    "verification_state": None,
+                    "recovery_result": None,
+                }
+                result.attempt_history.append(attempt_record)
+
+                if attempt > 1 and self.resume_executor is not None:
+                    previous_attempt = result.attempt_history[-2]
+
+                    result.execution_result = self._call(
+                        self.resume_executor,
+                        current_plan,
+                        previous_attempt["plan"],
+                        previous_attempt["execution_result"],
+                    )
+                    execution_mode = "resume_executor"
+                else:
+                    result.execution_result = self._call(
+                        self.executor,
+                        current_plan,
+                    )
+                    execution_mode = "executor"
+
+                attempt_record["execution_result"] = result.execution_result
+                attempt_record["execution_mode"] = execution_mode
+
+                result.history.append({
+                    "stage": "EXECUTION",
+                    "attempt": attempt,
+                    "mode": execution_mode,
+                    "status": "completed",
+                })
+
+                result.verification_result = self._call(
+                    self.verifier,
+                    current_plan,
+                    result.execution_result,
+                )
+
+                attempt_record["verification_result"] = (
+                    result.verification_result
+                )
+
+                state = self._verification_state(
+                    result.verification_result
+                )
+                attempt_record["verification_state"] = state
+
+                result.history.append({
+                    "stage": "VERIFICATION",
+                    "attempt": attempt,
+                    "status": state.lower(),
+                })
+
+                if state == "VERIFIED":
+                    result.status = "SUCCESS"
+                    return result
+
+                if state == "UNCONFIRMED":
+                    result.status = "UNCONFIRMED"
+                    result.error = (
+                        "Execution could not be independently verified. "
+                        "Automatic retry was prevented."
+                    )
+                    return result
+
+                if state == "SKIPPED":
+                    result.status = "SKIPPED"
+                    result.error = (
+                        "One or more execution steps were skipped. "
+                        "The request was not fully completed."
+                    )
+                    return result
+
+                if attempt >= self.max_attempts:
+                    break
+
+                result.recovery_result = self._call(
+                    self.recovery,
+                    current_plan,
+                    result.execution_result,
+                    result.verification_result,
+                )
+
+                attempt_record["recovery_result"] = result.recovery_result
+
+                result.history.append({
+                    "stage": "RECOVERY",
+                    "attempt": attempt,
+                    "status": "completed",
+                })
+
+                if not self._retry_authorized(result.recovery_result):
+                    result.status = "FAILED"
+                    result.error = (
+                        "Recovery did not explicitly authorize a retry."
+                    )
+                    return result
+
+                current_plan = self._get_recovered_plan(
+                    current_plan,
+                    result.recovery_result,
+                )
+
+            result.status = "FAILED"
+            result.error = "Maximum recovery attempts reached."
+            return result
+
+        except Exception as exc:
+            result.status = "ERROR"
+            result.error = str(exc)
+            result.history.append({
+                "stage": "MANAGER",
+                "status": "error",
+                "error": str(exc),
+            })
+            return result
+
+    def run_prepared_plan(self, request: str, plan) -> ManagerResult:
+        """Execute an already prepared plan without invoking the planner."""
+
+        if plan is None:
+            result = ManagerResult(status="ERROR", request=request)
+            result.error = "A prepared plan is required."
+            return result
+
+        return self.run(request, prepared_plan=plan)
+
+    @staticmethod
+    def _verification_state(value):
+        if value is True:
+            return "VERIFIED"
+
+        if not isinstance(value, dict):
+            return "UNCONFIRMED"
+
+        if value.get("verified") is True:
+            return "VERIFIED"
+
+        status = str(value.get("status", "")).strip().upper()
+
+        if status in {"UNCONFIRMED", "UNKNOWN", "PENDING"}:
+            return "UNCONFIRMED"
+
+        if status == "SKIPPED":
+            return "SKIPPED"
+
+        if status in {"FAILED", "ERROR", "BLOCKED"}:
+            return "FAILED"
+
+        if value.get("verified") is False:
+            return "FAILED"
+
+        return "UNCONFIRMED"
+
+    @staticmethod
+    def _retry_authorized(recovery_result):
+        return (
+            isinstance(recovery_result, dict)
+            and recovery_result.get("retry") is True
+        )
+
+    @staticmethod
+    def _get_recovered_plan(current_plan, recovery_result):
+        if isinstance(recovery_result, dict):
+            return recovery_result.get(
+                "plan",
+                recovery_result.get("updated_plan", current_plan),
+            )
+
+        return current_plan

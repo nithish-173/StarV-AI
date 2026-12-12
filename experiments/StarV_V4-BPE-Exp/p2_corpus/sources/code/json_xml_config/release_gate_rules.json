@@ -1,0 +1,12 @@
+{
+  "release_gate": {
+    "phase": "P2_TO_P3_READY",
+    "require_zero_baseline_overlap": true,
+    "require_zero_split_leakage": true,
+    "require_sha256_manifest": true,
+    "blocked_origins": ["unknown_license", "private_conversation", "web_scraping", "external_api"],
+    "allowed_origins": ["original", "public_domain", "open_license_technical", "permission_verified"]
+  },
+  "checksum_algorithms": ["sha256", "blake2b"],
+  "max_record_bytes": 65536
+}

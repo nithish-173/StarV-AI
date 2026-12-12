@@ -1,0 +1,84 @@
+{
+    "experiment_id":  "semantic_augmentation_experiment_v1",
+    "phase":  "OPTION_A_CLASSIFIER_ONLY",
+    "status":  "SPECIFICATION_ONLY",
+    "training_approved":  false,
+    "training_performed":  false,
+    "base_checkpoint":  "ai_core/semantic_pair_transformer_v7_5.pt",
+    "base_vocabulary":  "ai_core/semantic_pair_transformer_v7_5_vocabulary.json",
+    "training_datasets":  [
+                              "learning/dataset/semantic_pairs.jsonl",
+                              "learning/dataset/paraphrase_pairs.jsonl",
+                              "learning/dataset/semantic_targeted_v3_pairs.jsonl",
+                              "learning/dataset/semantic_positive_augmentation_v7_1.jsonl",
+                              "learning/dataset/semantic_targeted_v7_2_pairs.jsonl",
+                              "learning/dataset/semantic_entity_generalization_v7_4.jsonl",
+                              "learning/dataset/semantic_relation_equivalence_v7_5.jsonl",
+                              "learning/dataset/semantic_expansion_v1_approved.jsonl",
+                              "learning/dataset/semantic_augmentation_experimental_v1_corrected.jsonl"
+                          ],
+    "field_normalization":  {
+                                "sentence_a_to_text_a":  true,
+                                "sentence_b_to_text_b":  true,
+                                "same_or_one_to_one":  1,
+                                "different_or_zero":  0,
+                                "unknown_labels":  "FAIL_FAST"
+                            },
+    "duplicate_policy":  {
+                             "automatic_source_modification":  false,
+                             "conflicting_labels":  "FAIL_FAST",
+                             "report_duplicate_pairs":  true,
+                             "retain_reversed_pairs_for_order_robustness":  true,
+                             "do_not_silently_drop_records":  true
+                         },
+    "model":  {
+                  "architecture":  "ai_core.semantic_pair_transformer_v7.SemanticPairTransformerV7",
+                  "strict_checkpoint_loading":  true,
+                  "freeze_all_parameters_first":  true,
+                  "unfreeze_classifier_only":  true,
+                  "loss":  "BCEWithLogitsLoss",
+                  "optimizer":  "Adam",
+                  "device":  "cpu"
+              },
+    "proposed_training_settings":  {
+                                       "seed":  42,
+                                       "epochs":  1,
+                                       "batch_size":  16,
+                                       "learning_rate":  0.000001,
+                                       "max_sequence_length":  256,
+                                       "status":  "PROPOSED_NOT_APPROVED"
+                                   },
+    "protected_benchmark":  {
+                                "path":  "learning/evaluation/semantic_controlled_factor_benchmark_v7_5.py",
+                                "evaluation_only":  true,
+                                "training_use_allowed":  false,
+                                "modify_records_allowed":  false
+                            },
+    "output_paths":  [
+                         "ai_core/semantic_augmentation_experiment_v1.pt",
+                         "ai_core/semantic_augmentation_experiment_v1_vocabulary.json",
+                         "learning/training/semantic_augmentation_experiment_v1_report.json",
+                         "learning/evaluation/semantic_augmentation_experiment_v1_evaluation.json"
+                     ],
+    "output_protection":  {
+                              "refuse_existing_outputs":  true,
+                              "preserve_v7_5_checkpoint":  true,
+                              "write_temporary_files_and_validate":  true,
+                              "record_partial_publication_if_saving_fails":  true
+                          },
+    "required_preflight_checks":  [
+                                      "Validate all nine dataset paths",
+                                      "Validate the experimental candidate status and approval flags",
+                                      "Validate normalized labels and sentence fields",
+                                      "Strict-load V7.5 checkpoint into the expected architecture",
+                                      "Verify vocabulary size and special token IDs",
+                                      "Verify only classifier parameters are trainable",
+                                      "Verify protected benchmark is excluded from training",
+                                      "Verify all output destinations are unused",
+                                      "Require explicit training approval before optimizer steps"
+                                  ],
+    "future_option_b":  {
+                            "allowed_only_as_separate_experiment":  true,
+                            "may_overwrite_v7_5":  false
+                        }
+}

@@ -1,0 +1,26 @@
+{
+  "telemetry_pipeline": {
+    "service_name": "eco-monitor-collector",
+    "poll_interval_ms": 2500,
+    "batch_flush_size": 64,
+    "retention_days": 90,
+    "exporters": ["sqlite_local", "json_snapshot"]
+  },
+  "routes": [
+    {"path": "/api/health", "method": "GET", "auth_required": false, "timeout_ms": 1000},
+    {"path": "/api/chat", "method": "POST", "auth_required": false, "timeout_ms": 15000},
+    {"path": "/api/learning/unknown-questions", "method": "GET", "auth_required": true, "timeout_ms": 3000},
+    {"path": "/api/learning/knowledge-graph", "method": "GET", "auth_required": true, "timeout_ms": 3000}
+  ],
+  "limits": {
+    "max_payload_bytes": 131072,
+    "max_history_turns": 24,
+    "rate_limit_rpm": 120,
+    "strict_utf8": true
+  },
+  "feature_flags": {
+    "enable_graph_linking": true,
+    "enable_atomic_writes": true,
+    "enable_external_apis": false
+  }
+}

@@ -1,0 +1,77 @@
+{"text_a":"The CPU executes program instructions.","text_b":"Program instructions are processed by the processor.","label":1}
+{"text_a":"RAM temporarily stores active data.","text_b":"Information used by running programs is held temporarily in memory.","label":1}
+{"text_a":"The operating system manages hardware resources.","text_b":"Computer hardware resources are controlled by the system software.","label":1}
+{"text_a":"A monitor displays visual information.","text_b":"Visual information is shown on the computer display.","label":1}
+{"text_a":"An SSD stores data persistently.","text_b":"Data can be stored permanently using a solid state drive.","label":1}
+{"text_a":"A keyboard is an input device.","text_b":"Users enter information through the keyboard.","label":1}
+{"text_a":"A printer produces physical documents.","text_b":"Documents can be printed as physical copies.","label":1}
+{"text_a":"The CPU performs calculations.","text_b":"Computational operations are carried out by the processor.","label":1}
+{"text_a":"RAM stores temporary information.","text_b":"Temporary information is kept in computer memory.","label":1}
+{"text_a":"An operating system coordinates system resources.","text_b":"System resources are coordinated by the operating system.","label":1}
+{"text_a":"A keyboard accepts user input.","text_b":"A monitor presents visual output.","label":0}
+{"text_a":"The processor executes instructions.","text_b":"A hard disk stores files.","label":0}
+{"text_a":"RAM temporarily holds data.","text_b":"A printer produces documents.","label":0}
+{"text_a":"The operating system manages resources.","text_b":"A keyboard enters information.","label":0}
+{"text_a":"An SSD provides permanent storage.","text_b":"A CPU performs calculations.","label":0}
+{"text_a":"The screen presents visual information.","text_b":"A display shows information to the user.","label":1}
+{"text_a":"Users can see information on the monitor.","text_b":"The display provides visual information.","label":1}
+{"text_a":"The keyboard allows users to enter data.","text_b":"People provide input through a keyboard.","label":1}
+
+{"text_a":"The operating system manages computer resources.","text_b":"System software controls hardware resources.","label":1}
+{"text_a":"The OS manages memory and processor resources.","text_b":"System software coordinates the computer's resources.","label":1}
+
+{"text_a":"The operating system manages resources.","text_b":"An SSD stores files permanently.","label":0}
+{"text_a":"A keyboard lets users enter data.","text_b":"A processor executes instructions.","label":0}
+{"text_a":"A display shows visual information.","text_b":"RAM temporarily stores data for running programs.","label":0}
+{"text_a":"The operating system controls hardware resources.","text_b":"An SSD provides permanent file storage.","label":0}
+{"text_a":"A monitor presents information visually.","text_b":"The keyboard is used to enter information.","label":0}
+{"text_a":"RAM temporarily stores data for active programs.","text_b":"The processor performs calculations and executes instructions.","label":0}
+{"text_a":"The printer produces physical documents.","text_b":"The operating system manages hardware resources.","label":0}
+{"text_a":"The CPU executes instructions.","text_b":"A monitor displays visual output.","label":0}
+{"text_a":"The processor performs calculations.","text_b":"A keyboard accepts user input.","label":0}
+{"text_a":"The CPU processes program instructions.","text_b":"An SSD stores files permanently.","label":0}
+
+{"text_a":"RAM temporarily stores active data.","text_b":"A printer produces physical documents.","label":0}
+{"text_a":"Memory holds data while programs are running.","text_b":"A monitor presents visual information.","label":0}
+{"text_a":"RAM provides temporary storage.","text_b":"A solid-state drive provides permanent storage.","label":0}
+
+{"text_a":"A keyboard accepts user input.","text_b":"A hard disk stores files.","label":0}
+{"text_a":"Users enter information using a keyboard.","text_b":"A printer creates physical copies.","label":0}
+{"text_a":"The keyboard receives input from the user.","text_b":"An SSD stores data persistently.","label":0}
+
+{"text_a":"A printer produces physical documents.","text_b":"The operating system manages hardware resources.","label":0}
+{"text_a":"Printed documents are created by a printer.","text_b":"RAM temporarily holds data for applications.","label":0}
+{"text_a":"The printer outputs physical documents.","text_b":"The processor executes computer instructions.","label":0}
+{"text_a":"A solid-state drive provides persistent storage.","text_b":"An SSD keeps files stored even when the computer is powered off.","label":1}
+{"text_a":"An SSD is used for long-term data storage.","text_b":"A solid-state drive stores information permanently.","label":1}
+{"text_a":"The keyboard is used to provide input to the computer.","text_b":"Users enter information through the keyboard.","label":1}
+{"text_a":"User input is provided through the keyboard.","text_b":"A keyboard receives information entered by a user.","label":1}
+{"text_a":"The printer produces paper copies of documents.","text_b":"A printer creates physical output from digital documents.","label":1}
+{"text_a":"A monitor displays visual information.","text_b":"A display presents computer output to the user.","label":1}
+{"text_a":"RAM temporarily holds application data.","text_b":"Working data for active programs is stored in memory.","label":1}
+{"text_a":"System software manages hardware resources.","text_b":"The operating system coordinates computer hardware resources.","label":1}
+{"text_a":"A printer produces physical documents.","text_b":"A monitor displays visual information.","label":0}
+{"text_a":"A display shows computer output.","text_b":"A printer creates paper copies.","label":0}
+{"text_a":"An SSD stores files permanently.","text_b":"A monitor presents visual output.","label":0}
+{"text_a":"A solid-state drive stores data.","text_b":"RAM temporarily holds application information.","label":0}
+{"text_a":"System software manages hardware resources.","text_b":"RAM stores temporary program data.","label":0}
+{"text_a":"A keyboard accepts user input.","text_b":"The processor executes program instructions.","label":0}
+{"text_a":"The keyboard provides computer input.","text_b":"The processor performs mathematical calculations.","label":0}
+{"text_a":"A printer outputs physical documents.","text_b":"An SSD provides persistent file storage.","label":0}
+{"text_a":"A monitor shows visual information.","text_b":"RAM stores temporary application data.","label":0}
+{"text_a":"A display presents visual output.","text_b":"The CPU executes program instructions.","label":0}
+{"text_a":"A keyboard receives user input.","text_b":"An SSD stores files permanently.","label":0}
+{"text_a":"The operating system manages hardware.","text_b":"A printer produces physical documents.","label":0}
+{"text_a":"An SSD keeps information stored for long-term use.","text_b":"A solid-state drive retains data for persistent storage.","label":1}
+{"text_a":"Files stored on an SSD remain available after shutdown.","text_b":"A solid-state drive keeps stored files even when power is removed.","label":1}
+{"text_a":"The keyboard lets users enter information.","text_b":"Users can provide data to the computer through the keyboard.","label":1}
+{"text_a":"A keyboard accepts information from the user.","text_b":"The user enters data using a keyboard.","label":1}
+{"text_a":"Printers create physical copies from digital files.","text_b":"A printer turns digital documents into paper copies.","label":1}
+{"text_a":"The monitor presents information visually.","text_b":"A computer display lets the user see visual output.","label":1}
+{"text_a":"A display is used to show information from the computer.","text_b":"Computer information can be viewed through a monitor.","label":1}
+{"text_a":"RAM provides temporary storage for active programs.","text_b":"Running applications use memory to hold temporary data.","label":1}
+{"text_a":"Active software uses RAM for working information.","text_b":"Memory temporarily stores data needed by running programs.","label":1}
+{"text_a":"The operating system controls computer hardware resources.","text_b":"System software manages the resources provided by the hardware.","label":1}
+{"text_a":"System software coordinates hardware resources.","text_b":"The operating system manages resources used by computer hardware.","label":1}
+{"text_a":"An SSD keeps files available for later use.","text_b":"Persistent storage allows files to remain saved on a solid-state drive.","label":1}
+{"text_a":"Users enter commands and information through a keyboard.","text_b":"The keyboard provides a way to enter information into a computer.","label":1}

@@ -1,0 +1,50 @@
+﻿/* Consistent alignment for Terms & Conditions and Privacy Policy */
+.legal-page {
+  box-sizing: border-box;
+  width: min(820px, 100%);
+  margin-inline: auto;
+  padding: clamp(20px, 4vw, 40px);
+  color: var(--text-primary, #eaf2ff);
+  text-align: left;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+
+.legal-page h1 {
+  margin: 0 0 10px;
+  text-align: left;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  font-size: clamp(1.7rem, 4vw, 2.35rem);
+}
+
+.legal-page h2 {
+  margin: 28px 0 8px;
+  text-align: left;
+  font-size: 1.08rem;
+  line-height: 1.4;
+  font-weight: 650;
+}
+
+.legal-page p {
+  margin: 0 0 14px;
+  color: var(--text-secondary, #b7c3d8);
+  text-align: left;
+  line-height: 1.75;
+}
+
+.legal-page .legal-updated {
+  margin: 0 0 28px;
+  color: var(--text-secondary, #9aa9c0);
+  font-size: 0.88rem;
+}
+
+@media (max-width: 600px) {
+  .legal-page {
+    padding: 22px 16px;
+  }
+
+  .legal-page h2 {
+    margin-top: 23px;
+  }
+}

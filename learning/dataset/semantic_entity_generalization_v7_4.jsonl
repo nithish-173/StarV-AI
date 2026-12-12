@@ -1,0 +1,42 @@
+{"id":"v7_4_001","category":"CPU/Processor","factor":"ENTITY","sentence_a":"The CPU performs calculations.","sentence_b":"The processor performs calculations.","label":1}
+{"id":"v7_4_002","category":"CPU/Processor","factor":"ENTITY","sentence_a":"The processor executes instructions.","sentence_b":"The CPU executes instructions.","label":1}
+{"id":"v7_4_003","category":"CPU/Processor","factor":"ENTITY","sentence_a":"The CPU handles program operations.","sentence_b":"The processor handles program operations.","label":1}
+{"id":"v7_4_004","category":"CPU/Processor","factor":"ENTITY","sentence_a":"The processor carries out computational tasks.","sentence_b":"The CPU carries out computational tasks.","label":1}
+
+{"id":"v7_4_005","category":"Display/Monitor","factor":"ENTITY","sentence_a":"The monitor shows visual output.","sentence_b":"The display shows visual output.","label":1}
+{"id":"v7_4_006","category":"Display/Monitor","factor":"ENTITY","sentence_a":"The display presents images.","sentence_b":"The monitor presents images.","label":1}
+{"id":"v7_4_007","category":"Display/Monitor","factor":"ENTITY","sentence_a":"The monitor provides visual information.","sentence_b":"The display provides visual information.","label":1}
+{"id":"v7_4_008","category":"Display/Monitor","factor":"ENTITY","sentence_a":"The screen presents graphical output.","sentence_b":"The display presents graphical output.","label":1}
+
+{"id":"v7_4_009","category":"RAM/Memory","factor":"ENTITY","sentence_a":"RAM stores temporary data.","sentence_b":"Memory stores temporary data.","label":1}
+{"id":"v7_4_010","category":"RAM/Memory","factor":"ENTITY","sentence_a":"Memory holds data for active programs.","sentence_b":"RAM holds data for active programs.","label":1}
+{"id":"v7_4_011","category":"RAM/Memory","factor":"ENTITY","sentence_a":"RAM provides temporary working storage.","sentence_b":"Memory provides temporary working storage.","label":1}
+{"id":"v7_4_012","category":"RAM/Memory","factor":"ENTITY","sentence_a":"The computer uses memory during execution.","sentence_b":"The computer uses RAM during execution.","label":1}
+
+{"id":"v7_4_013","category":"Keyboard/Input","factor":"ENTITY","sentence_a":"The keyboard accepts user input.","sentence_b":"The input device accepts user input.","label":1}
+{"id":"v7_4_014","category":"Keyboard/Input","factor":"ENTITY","sentence_a":"The input device receives commands.","sentence_b":"The keyboard receives commands.","label":1}
+{"id":"v7_4_015","category":"Keyboard/Input","factor":"ENTITY","sentence_a":"Users enter text with a keyboard.","sentence_b":"Users enter text with an input device.","label":1}
+{"id":"v7_4_016","category":"Keyboard/Input","factor":"ENTITY","sentence_a":"The keyboard sends information to the computer.","sentence_b":"The input device sends information to the computer.","label":1}
+
+{"id":"v7_4_017","category":"SSD/Storage","factor":"ENTITY","sentence_a":"An SSD stores files persistently.","sentence_b":"Solid-state storage stores files persistently.","label":1}
+{"id":"v7_4_018","category":"SSD/Storage","factor":"ENTITY","sentence_a":"Solid-state storage keeps data after shutdown.","sentence_b":"An SSD keeps data after shutdown.","label":1}
+{"id":"v7_4_019","category":"SSD/Storage","factor":"ENTITY","sentence_a":"The SSD stores permanent data.","sentence_b":"The solid-state drive stores permanent data.","label":1}
+{"id":"v7_4_020","category":"SSD/Storage","factor":"ENTITY","sentence_a":"The solid-state drive preserves files.","sentence_b":"The SSD preserves files.","label":1}
+
+{"id":"v7_4_021","category":"OS/System Software","factor":"ENTITY","sentence_a":"The operating system manages hardware.","sentence_b":"System software manages hardware.","label":1}
+{"id":"v7_4_022","category":"OS/System Software","factor":"ENTITY","sentence_a":"System software controls computer resources.","sentence_b":"The operating system controls computer resources.","label":1}
+{"id":"v7_4_023","category":"OS/System Software","factor":"ENTITY","sentence_a":"The operating system coordinates system resources.","sentence_b":"System software coordinates system resources.","label":1}
+{"id":"v7_4_024","category":"OS/System Software","factor":"ENTITY","sentence_a":"System software provides system-level control.","sentence_b":"The operating system provides system-level control.","label":1}
+
+{"id":"v7_4_025","category":"CPU/Processor","factor":"ENTITY_DIFFERENT","sentence_a":"The CPU performs calculations.","sentence_b":"The keyboard performs calculations.","label":0}
+{"id":"v7_4_026","category":"CPU/Processor","factor":"ENTITY_DIFFERENT","sentence_a":"The processor executes instructions.","sentence_b":"The display executes instructions.","label":0}
+{"id":"v7_4_027","category":"Display/Monitor","factor":"ENTITY_DIFFERENT","sentence_a":"The monitor shows visual output.","sentence_b":"RAM shows visual output.","label":0}
+{"id":"v7_4_028","category":"Display/Monitor","factor":"ENTITY_DIFFERENT","sentence_a":"The display presents images.","sentence_b":"The SSD presents images.","label":0}
+{"id":"v7_4_029","category":"RAM/Memory","factor":"ENTITY_DIFFERENT","sentence_a":"RAM stores temporary data.","sentence_b":"The keyboard stores temporary data.","label":0}
+{"id":"v7_4_030","category":"RAM/Memory","factor":"ENTITY_DIFFERENT","sentence_a":"Memory holds data for active programs.","sentence_b":"The monitor holds data for active programs.","label":0}
+{"id":"v7_4_031","category":"Keyboard/Input","factor":"ENTITY_DIFFERENT","sentence_a":"The keyboard accepts user input.","sentence_b":"The SSD accepts user input.","label":0}
+{"id":"v7_4_032","category":"Keyboard/Input","factor":"ENTITY_DIFFERENT","sentence_a":"The input device receives commands.","sentence_b":"The CPU receives commands.","label":0}
+{"id":"v7_4_033","category":"SSD/Storage","factor":"ENTITY_DIFFERENT","sentence_a":"An SSD stores files persistently.","sentence_b":"The display stores files persistently.","label":0}
+{"id":"v7_4_034","category":"SSD/Storage","factor":"ENTITY_DIFFERENT","sentence_a":"Solid-state storage keeps data after shutdown.","sentence_b":"The keyboard keeps data after shutdown.","label":0}
+{"id":"v7_4_035","category":"OS/System Software","factor":"ENTITY_DIFFERENT","sentence_a":"The operating system manages hardware.","sentence_b":"RAM manages hardware.","label":0}
+{"id":"v7_4_036","category":"OS/System Software","factor":"ENTITY_DIFFERENT","sentence_a":"System software controls computer resources.","sentence_b":"The monitor controls computer resources.","label":0}

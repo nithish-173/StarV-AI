@@ -1,0 +1,122 @@
+{
+  "generated_at": "2026-12-08T12:06:10+05:30",
+  "collection_status": "PARTIAL_WITH_REPORTED_SHORTFALLS",
+  "approved_sources_used": [
+    {
+      "source_root": "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python312",
+      "license": "PSF-2.0",
+      "license_evidence": "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python312\\LICENSE.txt",
+      "attribution": "Python Software Foundation (Python 3.12.9 Documentation, Stdlib, C API Headers)"
+    },
+    {
+      "repository": "python/python-docs-theme",
+      "package": "python-docs-theme",
+      "version": "2025.2",
+      "commit": "24ed1541324a8d94e5113b4116943aec0ec43681",
+      "css_path": "python_docs_theme/static/pydoctheme.css",
+      "license": "PSF-2.0",
+      "css_sha256": "e1cb51019067f7284ab6f14ac432f93cf412210153f5482eb81f6ba064e83dee",
+      "pypi_sdist_sha256": "dbf43d771453976a3f49c51c80cb44a9d302156be607d4f729552d95278ee3d8",
+      "license_evidence": "https://raw.githubusercontent.com/python/python-docs-theme/24ed1541324a8d94e5113b4116943aec0ec43681/LICENSE",
+      "attribution": "Python Software Foundation (python-docs-theme 2025.2, PSF-2.0)"
+    }
+  ],
+  "category_targets": {
+    "english": 650,
+    "tamil": 650,
+    "tanglish": 500,
+    "code": 600,
+    "total": 2400
+  },
+  "category_collected": {
+    "english": 400,
+    "tamil": 0,
+    "tanglish": 0,
+    "code": 560,
+    "total": 960
+  },
+  "category_shortfalls": {
+    "english": 250,
+    "tamil": 650,
+    "tanglish": 500,
+    "code": 40,
+    "total": 1440
+  },
+  "subcategory_collected": {
+    "english:computer_science": 150,
+    "english:science_and_technology": 150,
+    "english:reasoning_and_explanations": 100,
+    "code:python": 120,
+    "code:c_cpp_java": 100,
+    "code:javascript_html_css": 100,
+    "code:sql_database": 43,
+    "code:json_xml_config": 70,
+    "code:shell_commands": 47,
+    "code:algorithms_pseudocode": 50,
+    "code:paths_operators_identifiers": 30
+  },
+  "subcategory_shortfalls_summary": {
+    "english:general_knowledge": {
+      "target": 150,
+      "collected": 0,
+      "shortfall": 150,
+      "reason": "No verified local approved general-knowledge source (StarV datasets excluded)."
+    },
+    "english:daily_communication": {
+      "target": 100,
+      "collected": 0,
+      "shortfall": 100,
+      "reason": "No verified local open-license everyday chat corpus (StarV datasets excluded)."
+    },
+    "tamil:*": {
+      "target": 650,
+      "collected": 0,
+      "shortfall": 650,
+      "reason": "Zero Tamil Unicode files or open-license Tamil corpora exist locally."
+    },
+    "tanglish:*": {
+      "target": 500,
+      "collected": 0,
+      "shortfall": 500,
+      "reason": "Zero approved Tanglish corpora exist locally."
+    },
+    "code:c_cpp_java": {
+      "target": 100,
+      "collected": 100,
+      "shortfall": 0,
+      "note": "C headers collected from PSF-2.0 Include/; 0 approved local Java sources."
+    },
+    "code:javascript_html_css": {
+      "target": 100,
+      "collected": 100,
+      "shortfall": 0
+    },
+    "code:sql_database": {
+      "target": 80,
+      "collected": 43,
+      "shortfall": 37
+    },
+    "code:json_xml_config": {
+      "target": 70,
+      "collected": 70,
+      "shortfall": 0
+    },
+    "code:shell_commands": {
+      "target": 50,
+      "collected": 47,
+      "shortfall": 3
+    },
+    "code:algorithms_pseudocode": {
+      "target": 50,
+      "collected": 50,
+      "shortfall": 0
+    },
+    "code:paths_operators_identifiers": {
+      "target": 30,
+      "collected": 30,
+      "shortfall": 0
+    }
+  },
+  "exact_duplicates_flagged": 8,
+  "excluded_source_categories": 7
+}

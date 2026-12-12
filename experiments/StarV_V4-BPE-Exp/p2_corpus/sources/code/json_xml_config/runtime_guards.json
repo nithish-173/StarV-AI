@@ -1,0 +1,21 @@
+{
+  "cache_policy": {
+    "max_entries": 4096,
+    "eviction_strategy": "lru",
+    "ttl_seconds": 900,
+    "persist_snapshot": false
+  },
+  "network_guards": {
+    "block_loopback": true,
+    "block_private_cidr": true,
+    "allowed_schemes": ["https"],
+    "max_redirect_hops": 3,
+    "timeout_ms": 8000
+  },
+  "worker_pool": {
+    "min_threads": 2,
+    "max_threads": 8,
+    "queue_capacity": 256,
+    "shutdown_grace_ms": 5000
+  }
+}

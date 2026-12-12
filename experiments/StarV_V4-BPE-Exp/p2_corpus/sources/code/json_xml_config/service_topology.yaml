@@ -1,0 +1,17 @@
+api:
+  gateway_host: localhost
+  gateway_port: 8443
+  tls_enabled: true
+  request_timeout_ms: 10000
+  keepalive_seconds: 60
+workers:
+  queue_backend: sqlite
+  prefetch_batch: 8
+  graceful_shutdown_seconds: 25
+  restart_on_oom: true
+logging:
+  format: json
+  level: warning
+  rotate_max_mb: 50
+  keep_files: 10
+  redact_secrets: true

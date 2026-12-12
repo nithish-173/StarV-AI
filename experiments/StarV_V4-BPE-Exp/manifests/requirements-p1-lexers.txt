@@ -1,0 +1,4 @@
+# StarV V4-BPE-Exp — P1 Isolated Lexer Requirements (Offline Pin)
+# Runtime verified: CPython 3.12.9 (tags/v3.12.9:fdb8142)
+# Exact wheel integrity tracked via RECORD SHA-256 in p1_environment_lock.json
+Pygments==2.21.0

@@ -1,0 +1,130 @@
+{
+  "lesson": {
+    "id": "T0_02",
+    "track": "technology",
+    "level": "T0",
+    "subject": "CPU",
+    "title": "Understanding the Central Processing Unit",
+    "prerequisites": [
+      "T0_01"
+    ],
+    "learning_objectives": [
+      "Understand what a CPU is",
+      "Understand the basic role of a CPU",
+      "Identify the main functional parts of a CPU",
+      "Understand the difference between CPU cores and clock speed",
+      "Understand the basic CPU instruction cycle"
+    ],
+    "concepts": [
+      {
+        "name": "CPU",
+        "description": "The Central Processing Unit is the main processing component of a computer. It executes instructions and performs calculations."
+      },
+      {
+        "name": "CPU Core",
+        "description": "A CPU core is an individual processing unit inside a CPU. Multiple cores allow a CPU to work on multiple tasks concurrently."
+      },
+      {
+        "name": "Control Unit",
+        "description": "The Control Unit coordinates the execution of instructions and controls the flow of data inside the processor."
+      },
+      {
+        "name": "Arithmetic Logic Unit",
+        "description": "The Arithmetic Logic Unit performs arithmetic operations and logical comparisons."
+      },
+      {
+        "name": "CPU Registers",
+        "description": "Registers are very small and fast storage locations inside the CPU used to temporarily hold data, instructions, and intermediate results."
+      },
+      {
+        "name": "Clock Speed",
+        "description": "Clock speed represents the frequency at which a CPU clock operates and is commonly expressed in gigahertz (GHz)."
+      },
+      {
+        "name": "Instruction Cycle",
+        "description": "The instruction cycle is the basic sequence in which a CPU fetches an instruction, decodes it, and executes it."
+      }
+    ],
+    "examples": [
+      {
+        "concept": "CPU Core",
+        "examples": [
+          "Dual-core CPU",
+          "Quad-core CPU",
+          "Eight-core CPU"
+        ]
+      },
+      {
+        "concept": "Arithmetic Logic Unit",
+        "examples": [
+          "Addition",
+          "Subtraction",
+          "Comparison"
+        ]
+      },
+      {
+        "concept": "CPU Registers",
+        "examples": [
+          "Instruction Register",
+          "Program Counter"
+        ]
+      },
+      {
+        "concept": "Clock Speed",
+        "examples": [
+          "2.5 GHz",
+          "3.2 GHz",
+          "4.0 GHz"
+        ]
+      }
+    ],
+    "practice_questions": [
+      {
+        "question": "What does CPU stand for?",
+        "answer": "Central Processing Unit"
+      },
+      {
+        "question": "What is the main job of a CPU?",
+        "answer": "To execute instructions and perform calculations."
+      },
+      {
+        "question": "What does the ALU do?",
+        "answer": "It performs arithmetic operations and logical comparisons."
+      },
+      {
+        "question": "What is a CPU core?",
+        "answer": "A CPU core is an individual processing unit inside a CPU."
+      },
+      {
+        "question": "What are the basic steps of the instruction cycle?",
+        "answer": "Fetch, decode, and execute."
+      }
+    ],
+    "test": {
+      "passing_score": 80,
+      "questions": [
+        {
+          "question": "What does CPU stand for?",
+          "answer": "Central Processing Unit"
+        },
+        {
+          "question": "Which CPU component performs arithmetic and logical operations?",
+          "answer": "Arithmetic Logic Unit"
+        },
+        {
+          "question": "What is a CPU core?",
+          "answer": "An individual processing unit inside a CPU."
+        },
+        {
+          "question": "What is clock speed commonly measured in?",
+          "answer": "Gigahertz (GHz)"
+        },
+        {
+          "question": "What are the three basic stages of the instruction cycle?",
+          "answer": "Fetch, decode, and execute."
+        }
+      ]
+    },
+    "difficulty": "beginner"
+  }
+}

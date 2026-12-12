@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StarV</string>
+    <string name="server_btn">Server</string>
+    <string name="reload_btn">Reload</string>
+</resources>

@@ -1,0 +1,31 @@
+E:\Projects\StarV\lexer\offsets\validator.py /usr/local/bin/starv-cli \\nas10\datasets\validated\v4.jsonl https://docs.python.org/3.12/library/json.html
+config_loader.env_mode === production_strict && backup_retention_days >= 14 !== zero_retention
+C:\ProgramData\LocalPipeline\locks\queue.lock /tmp/local_locks/queue.lock \\fileserver\locks\stage.lock
+byte_counter.total_bytes += record.utf8_byte_count *= multiplier // stride -> average_record_bytes
+https://en.wikipedia.org/wiki/Unicode_equivalence https://en.wikipedia.org/wiki/Tamil_script
+snake_case_var + camelCaseVar * PascalCaseClass / module.sub.attribute - buffer_arr[slot_idx]
+D:\Builds\V4\bin\tokenizer.exe /opt/v4/lib/libtokenizer.so \\build-cache\v4\artifacts\sha256.manifest
+validation_gate.cross_split_leakage == 0 && validation_gate.sha256_verified === true -> ready_for_p3
+/var/spool/cron/crontabs/worker C:\Windows\System32\drivers\etc\services \\cluster\configs\worker.ini
+bitmask_flags |= read_only_flag ^= dirty_flag <<= 2 >>= 1 != invalid_mask_state
+F:\Datasets\Archive\splits_v4\train_docs.jsonl /opt/datasets/splits_v4/val_docs.jsonl \\nas09\splits_v4\test_docs.jsonl
+https://docs.python.org/3.12/library/pathlib.html https://docs.python.org/3.12/library/sqlite3.html
+lexer_pipeline.strict_offline === true && env_guard.pygments_version == 2.21.0 -> validation_status
+window_buffer.read_idx += stride_width -= offset_delta ** 1 -> frame_pointer.aligned === true
+C:\Workspace\configs\model_arch.yaml /etc/starv/model_arch.yaml \\files\configs\model_arch.yaml
+tokenizer_metrics.code_bpt >= 2.20 && tokenizer_metrics.overall_bpt >= 2.60 !== failing_threshold
+http://127.0.0.1:8080/metrics https://localhost:9443/api/health ftp://mirror.example.org/releases/v4/notes.txt
+record_digest.hex_str != prev_digest.hex_str && near_dup_score <= 0.85 :: DeduplicationGuard
+camelCaseToken + snake_case_token * PascalCaseToken / dotted.path.token - heap_nodes[child_idx]
+D:\Builds\V4_BPE\release\stage\artifact_index.json /srv/builds/stage/artifact_index.json \\smb\stage\artifact_index.json
+checkpoint_verify.v7_5_ok === true && baseline_960_intact === true -> audit_complete_flag
+/opt/corpora/p2/validated_records.jsonl C:\Corpora\p2\validated_records.jsonl \\archive\p2\validated_records.jsonl
+https://docs.python.org/3.12/library/collections.html https://docs.python.org/3.12/library/dataclasses.html
+token_count_sum += code_record.lexical_count -= skipped_comment_tokens -> pure_code_total
+buffer_view.offset_start <= buffer_view.offset_end && slice_bytes !== empty_bytes :: OffsetCheck
+module_alpha_1 + ModuleBuilderBeta2 * config.env_profile_3 / path_segments[4] -> resolved_uri
+/var/backups/p2/manifest_01.json C:\Backups\p2\manifest_01.json \\storage\p2\manifest_01.json
+https://docs.python.org/3.12/reference/index.html evaluator_v1.overall_status === PASS
+/srv/starv/p3/splits/train.jsonl C:\StarV\p3\splits\test.jsonl \\files\p3\splits\val.jsonl
+quota_gate.code_tokens >= 20000 && quota_gate.prose_words >= 100000 !== missing_quota
+/etc/starv/p3_config.json === verified_sha256 -> split_ready_ok

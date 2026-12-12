@@ -1,0 +1,7 @@
+{
+    "computer_control": true,
+    "file_access": true,
+    "code_execution": true,
+    "external_application_access": true,
+    "build_approval_required": true
+}

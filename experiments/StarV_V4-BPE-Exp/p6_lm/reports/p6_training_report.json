@@ -1,0 +1,84 @@
+{
+  "experiment": "StarV_V4-BPE-Exp",
+  "phase": "P6_StarV_LM_Training",
+  "generated_at": "2026-12-11T20:58:51+05:30",
+  "status": "PRODUCTION_P6_TRAINED",
+  "gates": {
+    "p3_freeze_status": "FROZEN_FOR_P4",
+    "p5_decision": "PASS_APPROVED_FOR_LM_EXPERIMENT"
+  },
+  "model_config": {
+    "vocab_size": 16676,
+    "context_length": 128,
+    "embedding_size": 192,
+    "num_layers": 4,
+    "num_heads": 4,
+    "num_kv_heads": 2,
+    "ffn_hidden_size": 512,
+    "rms_norm_eps": 1e-06,
+    "rope_theta": 10000.0,
+    "dropout": 0.05
+  },
+  "training_config": {
+    "context_length": 128,
+    "embedding_size": 192,
+    "num_layers": 4,
+    "num_heads": 4,
+    "num_kv_heads": 2,
+    "ffn_hidden_size": 512,
+    "dropout": 0.05,
+    "epochs": 2,
+    "batch_size": 16,
+    "learning_rate": 0.0008,
+    "weight_decay": 0.01,
+    "seed": 42
+  },
+  "parameter_count": 4825536,
+  "data": {
+    "train_records_used": 807,
+    "train_tokens": 148145,
+    "train_sequences": 1158,
+    "val_records_used": 102,
+    "val_tokens": 19167,
+    "val_sequences": 150,
+    "val_eval_tokens": 19166
+  },
+  "metrics": {
+    "initial_val_loss": 9.7579,
+    "initial_val_perplexity": 17291.0259,
+    "final_train_loss": 6.531,
+    "final_val_loss": 6.7602,
+    "final_val_perplexity": 862.8534,
+    "epoch_history": [
+      {
+        "epoch": 1,
+        "steps": 73,
+        "train_tokens": 148144,
+        "train_loss": 7.7016,
+        "val_loss": 7.0785,
+        "val_perplexity": 1186.1525
+      },
+      {
+        "epoch": 2,
+        "steps": 73,
+        "train_tokens": 148144,
+        "train_loss": 6.531,
+        "val_loss": 6.7602,
+        "val_perplexity": 862.8534
+      }
+    ]
+  },
+  "artifact": {
+    "checkpoint_path": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\experiments\\StarV_V4-BPE-Exp\\p6_lm\\artifacts\\starv_v4_bpe_lm.pt",
+    "checkpoint_sha256": "97c93675daada873273eb1b78a4f1ee2a9cf80dbb284e64d930d2a9ac1d90512",
+    "tokenizer_path": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Projects\\StarV\\experiments\\StarV_V4-BPE-Exp\\p4_bpe\\artifacts\\starv_v4_bpe_tokenizer.json",
+    "tokenizer_sha256": "0a31b915aa841ab97706c7f395b15a1d7f73ad31bc2f0fb069476f603fe94140"
+  },
+  "protected_integrity": {
+    "v7_5_pt_sha256": "3c74efc5c68ec7eea311716463b90f044a21051efe5df6afa9bda4ec59de924e",
+    "v7_5_vocab_sha256": "e111afac75b38bb810ca4ec9a1d9eff6c88cb78ced368c1361c3f2f18cb6d49b",
+    "personal_ai_model_pt_sha256": "0e34fcd35715802be218bb1d195a8d40a9456ca405f0e0223bef2f46404d2d1f",
+    "baseline_960_count": 960,
+    "production_models_modified": false
+  }
+}

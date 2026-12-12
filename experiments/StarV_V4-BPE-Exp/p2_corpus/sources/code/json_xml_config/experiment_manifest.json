@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.2",
+  "tokenizer_experiment": {
+    "name": "StarV-V4-BPE-Exp",
+    "target_vocab_size": 32768,
+    "byte_fallback": true,
+    "allow_unknown_token": false,
+    "special_tokens": ["<PAD>", "<UNK>", "<BOS>", "<EOS>", "<USER>", "<ASSISTANT>", "<SYSTEM>"]
+  },
+  "acceptance_thresholds": {
+    "tamil_fertility_max": 3.2,
+    "tanglish_fertility_max": 2.3,
+    "code_bytes_per_token_min": 2.2,
+    "overall_bytes_per_token_min": 2.6
+  },
+  "datasets": [
+    {"id": "prose_en_gk", "target_words": 20000, "split_strategy": "document_level"},
+    {"id": "prose_en_sci", "target_words": 15000, "split_strategy": "document_level"},
+    {"id": "prose_tamil", "target_words": 20000, "split_strategy": "document_level"},
+    {"id": "prose_tanglish", "target_words": 20000, "split_strategy": "document_level"},
+    {"id": "prose_cs", "target_words": 15000, "split_strategy": "document_level"},
+    {"id": "prose_reasoning", "target_words": 10000, "split_strategy": "document_level"}
+  ],
+  "code_quotas": {
+    "python": 4000,
+    "c_cpp_java": 4000,
+    "javascript_html_css": 3000,
+    "sql_database": 2000,
+    "json_xml_config": 2000,
+    "shell": 2000,
+    "algorithms_pseudocode": 2000,
+    "paths_operators_identifiers": 1000
+  }
+}

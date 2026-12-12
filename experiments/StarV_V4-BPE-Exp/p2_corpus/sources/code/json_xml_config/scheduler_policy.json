@@ -1,0 +1,19 @@
+{
+  "scheduler": {
+    "cron_enabled": true,
+    "default_timezone": "Asia/Kolkata",
+    "max_concurrent_jobs": 4,
+    "retry_backoff_seconds": [15, 60, 300]
+  },
+  "jobs": [
+    {"id": "digest_verify", "cron": "0 3 * * *", "mode": "read_only", "timeout_sec": 120},
+    {"id": "health_probe", "cron": "*/15 * * * *", "mode": "read_only", "timeout_sec": 30},
+    {"id": "vacuum_wal", "cron": "0 4 * * 0", "mode": "maintenance", "timeout_sec": 300}
+  ],
+  "alerts": {
+    "disk_warn_percent": 80,
+    "disk_crit_percent": 92,
+    "ram_warn_mb": 512,
+    "notify_channels": ["in_app", "audit_log"]
+  }
+}

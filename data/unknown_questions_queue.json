@@ -1,0 +1,663 @@
+[
+    {
+        "id": 1,
+        "question": "What is your name",
+        "status": "APPROVED",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T13:44:06.724814+00:00",
+        "updated_at": "2026-12-12T06:08:00.116628+00:00",
+        "learned_at": "2026-12-12T06:08:00.116628+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "What is your name"
+    },
+    {
+        "id": 2,
+        "question": "How is today",
+        "status": "APPROVED",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T13:45:08.680114+00:00",
+        "updated_at": "2026-12-12T06:08:32.579914+00:00",
+        "learned_at": "2026-12-12T06:08:32.579914+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "How is today"
+    },
+    {
+        "id": 3,
+        "question": "what is knowledge",
+        "status": "REJECTED",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T13:45:23.266691+00:00",
+        "updated_at": "2026-12-12T06:09:12.660293+00:00",
+        "learned_at": null,
+        "rejection_reason": "Rejected in owner review."
+    },
+    {
+        "id": 4,
+        "question": "Create a Hello worldjava program",
+        "status": "REJECTED",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T14:07:23.768710+00:00",
+        "updated_at": "2026-12-12T06:09:14.492086+00:00",
+        "learned_at": null,
+        "rejection_reason": "Rejected in owner review."
+    },
+    {
+        "id": 5,
+        "question": "What is java",
+        "status": "REJECTED",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T15:17:29.314357+00:00",
+        "updated_at": "2026-12-12T06:09:21.461996+00:00",
+        "learned_at": null,
+        "rejection_reason": "Rejected in owner review."
+    },
+    {
+        "id": 6,
+        "question": "What is Gemini and how does Vertex AI support it?",
+        "status": "REJECTED",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T15:37:17.810300+00:00",
+        "updated_at": "2026-12-12T06:09:19.689926+00:00",
+        "learned_at": null,
+        "rejection_reason": "Rejected in owner review."
+    },
+    {
+        "id": 7,
+        "question": "what is javaa",
+        "status": "REJECTED",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T15:48:18.693260+00:00",
+        "updated_at": "2026-12-12T06:09:18.384899+00:00",
+        "learned_at": null,
+        "rejection_reason": "Rejected in owner review."
+    },
+    {
+        "id": 8,
+        "question": "What is your problem",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T16:15:48.052072+00:00",
+        "updated_at": "2026-12-09T16:15:48.052072+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 9,
+        "question": "What is my name?",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T16:19:20.048628+00:00",
+        "updated_at": "2026-12-09T16:19:20.048628+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 10,
+        "question": "Which model version are you?",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T16:31:17.693589+00:00",
+        "updated_at": "2026-12-09T16:31:17.693589+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 11,
+        "question": "Research google",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T16:49:38.661076+00:00",
+        "updated_at": "2026-12-09T16:49:38.661076+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 12,
+        "question": "create a Hello world in python",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-09T17:41:54.079033+00:00",
+        "updated_at": "2026-12-09T17:41:54.079033+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 13,
+        "question": "Vanakam",
+        "status": "RESEARCHED",
+        "answer": "Research findings for: Vanakam\n\n- Adhuve Dharmam Viji Movie Buff Tamil 2022 Seethai Seethai Jolly Wood 2022 Vanakam Tamizha Herself Sun TV Guest 2022 Something Something Herself Adithya TV [1]\n- January 2025. Retrieved 9 April 2025. Darshan, Navein (15 July 2019). &quot;Vanakam sumo&quot;. The New Indian Express. Archived from the original on 10 April 2025 [2]\n- Tamil, Tamilan TV, and Sun TV. She has also worked on the morning show Vanakam Tamizha on Sun TV. Sampath made cameo appearances in Sarkar (2018) and [3]\n\nSources:\n[1] Sheela Rajkumar — https://en.wikipedia.org/wiki/Sheela_Rajkumar\n[2] Sumo (film) — https://en.wikipedia.org/wiki/Sumo_%28film%29\n[3] Anitha Sampath — https://en.wikipedia.org/wiki/Anitha_Sampath",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Sheela_Rajkumar",
+            "https://en.wikipedia.org/wiki/Sumo_%28film%29",
+            "https://en.wikipedia.org/wiki/Anitha_Sampath"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-10T13:56:03.493661+00:00",
+        "updated_at": "2026-12-10T13:56:03.518132+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 14,
+        "question": "nan unkita edhalam kekalayae",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-10T14:01:17.775813+00:00",
+        "updated_at": "2026-12-10T14:01:17.775813+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 15,
+        "question": "create a hello world program",
+        "status": "RESEARCHED",
+        "answer": "Research findings for: create a hello world program\n\n- A &quot;Hello, world&quot; program is usually a simple computer program that outputs a message similar to &quot;Hello, world&quot;. The text may be printed out or displayed [1]\n- The following code snippets create an instance foo of class Foo and invoke its method printHello(). For each programming language, normal and reflection-based [2]\n- Hello Kitty, also known by her real name Kitty White, is a fictional character created by Yuko Shimizu, designed by Yuko Yamaguchi, and owned by the Japanese [3]\n\nSources:\n[1] Hello, world — https://en.wikipedia.org/wiki/Hello%2C_world\n[2] Reflective programming — https://en.wikipedia.org/wiki/Reflective_programming\n[3] Hello Kitty — https://en.wikipedia.org/wiki/Hello_Kitty",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Hello%2C_world",
+            "https://en.wikipedia.org/wiki/Reflective_programming",
+            "https://en.wikipedia.org/wiki/Hello_Kitty"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-10T14:04:51.383027+00:00",
+        "updated_at": "2026-12-10T14:04:51.399678+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 16,
+        "question": "unaku enalam theriyum",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-10T14:17:32.692896+00:00",
+        "updated_at": "2026-12-10T14:17:32.692896+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 17,
+        "question": "Vakkam",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-10T14:47:23.622665+00:00",
+        "updated_at": "2026-12-10T14:47:23.622665+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 18,
+        "question": "only explain for java no code explain",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-10T16:27:56.394288+00:00",
+        "updated_at": "2026-12-10T16:27:56.394288+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 19,
+        "question": "Google",
+        "status": "RESEARCHED",
+        "answer": "Research findings for: Google\n\n- Google LLC (also known simply as Google and pronounced /ˈɡuː.ɡəl/ or GOO-gəl) is an American multinational technology corporation focused on information [1]\n- Google Chrome is a cross-platform web browser developed by Google. It was launched in September 2008 for Microsoft Windows, built with free and open-source [2]\n- Google+ (sometimes written as Google Plus, stylized as G+ or g+) was a social network owned and operated by Google until it ceased operations in 2019. [3]\n\nSources:\n[1] Google — https://en.wikipedia.org/wiki/Google\n[2] Google Chrome — https://en.wikipedia.org/wiki/Google_Chrome\n[3] Google+ — https://en.wikipedia.org/wiki/Google%2B",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Google",
+            "https://en.wikipedia.org/wiki/Google_Chrome",
+            "https://en.wikipedia.org/wiki/Google%2B"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-10T16:45:28.304048+00:00",
+        "updated_at": "2026-12-10T16:45:28.309052+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 20,
+        "question": "Explain Cloud Run, GKE, Pub/Sub, and BigQuery together.",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-10T16:45:36.518177+00:00",
+        "updated_at": "2026-12-10T16:45:36.518177+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 21,
+        "question": "Tell me about AlphaFold.",
+        "status": "RESEARCHED",
+        "answer": "Research findings for: Tell me about AlphaFold.\n\n- though the professional commentators could not tell which player was ahead. Michael Redmond (9p) noted that AlphaGo&#039;s 19th stone (move 37) was &quot;creative&quot; and [1]\n- &quot;Facebook to schedule the protests, Twitter to coordinate, and YouTube to tell the world.&quot; In 2012, more than a third of the U.S. Senate introduced a resolution [2]\n- backgammon neural network Pluribus (poker bot) AlphaZero AlphaFold &quot;Artificial intelligence: Google&#039;s AlphaGo beats Go master Lee Se-dol&quot;. BBC News. 12 March [3]\n\nSources:\n[1] AlphaGo versus Lee Sedol — https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol\n[2] YouTube — https://en.wikipedia.org/wiki/YouTube\n[3] AlphaGo — https://en.wikipedia.org/wiki/AlphaGo",
+        "sources": [
+            "https://en.wikipedia.org/wiki/AlphaGo_versus_Lee_Sedol",
+            "https://en.wikipedia.org/wiki/YouTube",
+            "https://en.wikipedia.org/wiki/AlphaGo"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-10T16:45:48.224431+00:00",
+        "updated_at": "2026-12-10T16:45:48.234906+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 22,
+        "question": "create a python program for addition of two string",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-10T16:50:00.585521+00:00",
+        "updated_at": "2026-12-10T16:50:00.585521+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 23,
+        "question": "Create a Python program usind concatenated",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-10T16:52:17.423350+00:00",
+        "updated_at": "2026-12-10T16:52:17.423350+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 24,
+        "question": "What is the capital of Japan?",
+        "status": "APPROVED",
+        "answer": "Research findings for: What is the capital of Japan?\n\n- The capital of Japan is Tokyo. Throughout its history, Japan has had capitals at locations other than Tokyo. Heijō-kyō, in present-day Nara, became the [1]\n- Capital punishment is a legal penalty in Japan. The Penal Code of Japan and several laws list 14 capital crimes, though in practice it is applied only [2]\n- combination of the four terms. Tokyo, capital city of Japan is referred to as to (都; [toꜜ]), which is often translated as \"metropolis\". The Japanese government [3]\n\nSources:\n[1] Capital of Japan — https://en.wikipedia.org/wiki/Capital_of_Japan\n[2] Capital punishment in Japan — https://en.wikipedia.org/wiki/Capital_punishment_in_Japan\n[3] Prefectures of Japan — https://en.wikipedia.org/wiki/Prefectures_of_Japan",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Capital_of_Japan",
+            "https://en.wikipedia.org/wiki/Capital_punishment_in_Japan",
+            "https://en.wikipedia.org/wiki/Prefectures_of_Japan"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-10T16:57:17.752825+00:00",
+        "updated_at": "2026-12-12T06:10:02.826612+00:00",
+        "learned_at": "2026-12-12T06:10:02.826612+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "What is the capital of Japan?"
+    },
+    {
+        "id": 25,
+        "question": "What is 15 + 27?",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-10T17:07:32.703896+00:00",
+        "updated_at": "2026-12-10T17:07:32.703896+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 26,
+        "question": "Write a Python function to add two numbers",
+        "status": "APPROVED",
+        "answer": "Research findings for: Write a Python function to add two numbers\n\n- public function __construct(string $title, Status $status) { $this->title = $title; $this->status = $status; } } In Python, some built-in types (numbers, Booleans [1]\n- with Python 3.5, capabilities and keywords for typing were added to the language, allowing optional static typing. As of 2026[update], the Python Software [2]\n- when added to 1 gives the additive identity element, 0. It is the negative integer greater than negative two (−2) and less than 0. Multiplying a number [3]\n\nSources:\n[1] Immutable object — https://en.wikipedia.org/wiki/Immutable_object\n[2] Python (programming language) — https://en.wikipedia.org/wiki/Python_%28programming_language%29\n[3] −1 — https://en.wikipedia.org/wiki/%E2%88%921",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Immutable_object",
+            "https://en.wikipedia.org/wiki/Python_%28programming_language%29",
+            "https://en.wikipedia.org/wiki/%E2%88%921"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-10T17:07:42.383381+00:00",
+        "updated_at": "2026-12-12T06:10:00.020053+00:00",
+        "learned_at": "2026-12-12T06:10:00.020053+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Write a Python function to add two numbers"
+    },
+    {
+        "id": 27,
+        "question": "Explain gravity simply",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-10T17:07:42.447754+00:00",
+        "updated_at": "2026-12-10T17:07:42.447754+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 28,
+        "question": "[Previous context]\nUser: What is 15 + 27?\nAI: 15 + 27 = 42\n[End context]\nUser question: Explain gravity simply",
+        "status": "RESEARCHED",
+        "answer": "Research findings for: [Previous context]\nUser: What is 15 + 27?\nAI: 15 + 27 = 42\n[End context]\nUser question: Explain gravity simply\n\n- disables the station's gravity, allowing her to shoot them without their blood touching the hull. As the gravity reactivates, Rain is confronted by the Navarro [1]\n- a further 6.0 per cent did not answer the optional question. In the census of Northern Ireland, 42.3 per cent of the population was recorded as Catholic [2]\n- improve what is already there, and remove irrelevant or incorrect information. Halfbakery is an example of a slightly less serious ideas bank. Users submit [3]\n\nSources:\n[1] Alien: Romulus — https://en.wikipedia.org/wiki/Alien%3A_Romulus\n[2] United Kingdom — https://en.wikipedia.org/wiki/United_Kingdom\n[3] Crowdsourcing — https://en.wikipedia.org/wiki/Crowdsourcing",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Alien%3A_Romulus",
+            "https://en.wikipedia.org/wiki/United_Kingdom",
+            "https://en.wikipedia.org/wiki/Crowdsourcing"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-10T22:37:37.147236+00:00",
+        "updated_at": "2026-12-12T07:10:26.266211+00:00",
+        "learned_at": "2026-12-12T06:09:45.266281+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "[Previous context]\nUser: What is 15 + 27?\nAI: 15 + 27 = 42\n[End context]\nUser question: Explain gravity simply"
+    },
+    {
+        "id": 29,
+        "question": "What is SQL JOIN used for?",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-11T06:07:27.967656+00:00",
+        "updated_at": "2026-12-11T06:07:27.967656+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 30,
+        "question": "Write a C++ Hello World program",
+        "status": "APPROVED",
+        "answer": "Research findings for: Write a C++ Hello World program\n\n- A \"Hello, world\" program is usually a simple computer program that outputs a message similar to \"Hello, world\". The text may be printed out or displayed [1]\n- introduced the \"Hello, World!\" program, which prints only the text \"hello, world\" as an illustration of a minimal working C program. Since then, many [2]\n- to the C standard is also a valid C++ hello world program. The following is adapted from Bjarne Stroustrup's version of the Hello world program that uses [3]\n\nSources:\n[1] Hello, world — https://en.wikipedia.org/wiki/Hello%2C_world\n[2] The C Programming Language — https://en.wikipedia.org/wiki/The_C_Programming_Language\n[3] C++ — https://en.wikipedia.org/wiki/C%2B%2B",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Hello%2C_world",
+            "https://en.wikipedia.org/wiki/The_C_Programming_Language",
+            "https://en.wikipedia.org/wiki/C%2B%2B"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T07:36:39.352983+00:00",
+        "updated_at": "2026-12-12T06:11:22.490860+00:00",
+        "learned_at": "2026-12-12T06:11:22.490860+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Write a C++ Hello World program"
+    },
+    {
+        "id": 31,
+        "question": "Write a SQL JOIN query for two tables",
+        "status": "APPROVED",
+        "answer": "Research findings for: Write a SQL JOIN query for two tables\n\n- A join clause in the Structured Query Language (SQL) combines columns from one or more tables into a new table. The operation corresponds to a join operation [1]\n- in a NoSQL database. (See table join and ACID support for NoSQL databases that support joins.) Instead of retrieving all the data with one query, it [2]\n- A hierarchical query is a type of SQL query that handles hierarchical model data. These are useful for working with databases of graph-structured data [3]\n\nSources:\n[1] Join (SQL) — https://en.wikipedia.org/wiki/Join_%28SQL%29\n[2] NoSQL — https://en.wikipedia.org/wiki/NoSQL\n[3] Hierarchical and recursive queries in SQL — https://en.wikipedia.org/wiki/Hierarchical_and_recursive_queries_in_SQL",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Join_%28SQL%29",
+            "https://en.wikipedia.org/wiki/NoSQL",
+            "https://en.wikipedia.org/wiki/Hierarchical_and_recursive_queries_in_SQL"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T07:37:36.461820+00:00",
+        "updated_at": "2026-12-12T06:11:24.090266+00:00",
+        "learned_at": "2026-12-12T06:11:24.090266+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Write a SQL JOIN query for two tables"
+    },
+    {
+        "id": 32,
+        "question": "Write a Bash command to list large files",
+        "status": "APPROVED",
+        "answer": "Research findings for: Write a Bash command to list large files\n\n- supports the execution of commands from files known as shell scripts, facilitating automation. The Bash command syntax is a superset of the Bourne shell's [1]\n- Bash, tcsh, and the KornShell are also provided. Before macOS Catalina, Bash was the default. A CLI is used whenever a large vocabulary of commands or [2]\n- truncating a file at any point or seeking in a file. The command supports reading and writing files, and if a driver is available to support file-like access [3]\n\nSources:\n[1] Bash (Unix shell) — https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29\n[2] Command-line interface — https://en.wikipedia.org/wiki/Command-line_interface\n[3] Dd (Unix) — https://en.wikipedia.org/wiki/Dd_%28Unix%29",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Bash_%28Unix_shell%29",
+            "https://en.wikipedia.org/wiki/Command-line_interface",
+            "https://en.wikipedia.org/wiki/Dd_%28Unix%29"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T07:38:03.059677+00:00",
+        "updated_at": "2026-12-12T06:11:25.471930+00:00",
+        "learned_at": "2026-12-12T06:11:25.471930+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Write a Bash command to list large files"
+    },
+    {
+        "id": 33,
+        "question": "Create a simple HTML webpage with a heading",
+        "status": "APPROVED",
+        "answer": "Research findings for: Create a simple HTML webpage with a heading\n\n- and is known as the HTML Living Standard. An HTML document is composed of a tree of simple HTML nodes, such as text nodes, and HTML elements, which add [1]\n- the rendered page. HTML provides a means to create structured documents by denoting structural semantics for text such as headings, paragraphs, lists [2]\n- of an HTML element with a \"name\" or \"id\" attribute at that position of the HTML document. The URL of the position is the URL of the webpage with a fragment [3]\n\nSources:\n[1] HTML element — https://en.wikipedia.org/wiki/HTML_element\n[2] HTML — https://en.wikipedia.org/wiki/HTML\n[3] Hyperlink — https://en.wikipedia.org/wiki/Hyperlink",
+        "sources": [
+            "https://en.wikipedia.org/wiki/HTML_element",
+            "https://en.wikipedia.org/wiki/HTML",
+            "https://en.wikipedia.org/wiki/Hyperlink"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T07:38:19.827827+00:00",
+        "updated_at": "2026-12-12T06:11:17.682523+00:00",
+        "learned_at": "2026-12-12T06:11:17.682523+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Create a simple HTML webpage with a heading"
+    },
+    {
+        "id": 34,
+        "question": "Explain recursion simply",
+        "status": "APPROVED",
+        "answer": "Research findings for: Explain recursion simply\n\n- recursion is a method of solving a computational problem where the solution depends on solutions to smaller instances of the same problem. Recursion solves [1]\n- In computability theory, Kleene's recursion theorems are a pair of fundamental results about the application of computable functions to their own descriptions [2]\n- extensions of the simply typed lambda calculus with constructs such as products, coproducts or natural numbers (System T) or even full recursion (like PCF). [3]\n\nSources:\n[1] Recursion (computer science) — https://en.wikipedia.org/wiki/Recursion_%28computer_science%29\n[2] Kleene's recursion theorem — https://en.wikipedia.org/wiki/Kleene%27s_recursion_theorem\n[3] Simply typed lambda calculus — https://en.wikipedia.org/wiki/Simply_typed_lambda_calculus",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Recursion_%28computer_science%29",
+            "https://en.wikipedia.org/wiki/Kleene%27s_recursion_theorem",
+            "https://en.wikipedia.org/wiki/Simply_typed_lambda_calculus"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T08:11:43.581280+00:00",
+        "updated_at": "2026-12-12T06:11:16.081192+00:00",
+        "learned_at": "2026-12-12T06:11:16.081192+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Explain recursion simply"
+    },
+    {
+        "id": 35,
+        "question": "How does HTTPS TLS protect browser connections?",
+        "status": "APPROVED",
+        "answer": "Research findings for: How does HTTPS TLS protect browser connections?\n\n- scheme HTTPS has identical usage syntax to the HTTP scheme. However, HTTPS signals the browser to use an added encryption layer of SSL/TLS to protect the [1]\n- TLS, connections between a client (e.g., a web browser) and a server (e.g., wikipedia.org) will have all of the following properties: The connection is [2]\n- servers (Zone Transfer-over-TLS or \"xfr-over-TLS\"). BIND supports DoT connections as of version 9.17. Earlier versions offered DoT capability by proxying [3]\n\nSources:\n[1] HTTPS — https://en.wikipedia.org/wiki/HTTPS\n[2] Transport Layer Security — https://en.wikipedia.org/wiki/Transport_Layer_Security\n[3] DNS over TLS — https://en.wikipedia.org/wiki/DNS_over_TLS",
+        "sources": [
+            "https://en.wikipedia.org/wiki/HTTPS",
+            "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+            "https://en.wikipedia.org/wiki/DNS_over_TLS"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T08:13:38.976981+00:00",
+        "updated_at": "2026-12-12T06:11:14.742328+00:00",
+        "learned_at": "2026-12-12T06:11:14.742328+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "How does HTTPS TLS protect browser connections?"
+    },
+    {
+        "id": 36,
+        "question": "What is photosynthesis?",
+        "status": "APPROVED",
+        "answer": "Research findings for: What is photosynthesis?\n\n- Photosynthesis is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert [1]\n- Artificial photosynthesis is a chemical process that biomimics the natural process of photosynthesis. The term artificial photosynthesis is used loosely [2]\n- Photosynthesis is a biological process to convert light into chemical energy. Photosynthesis may also refer to: Photosynthesis (board game), first introduced [3]\n\nSources:\n[1] Photosynthesis — https://en.wikipedia.org/wiki/Photosynthesis\n[2] Artificial photosynthesis — https://en.wikipedia.org/wiki/Artificial_photosynthesis\n[3] Photosynthesis (disambiguation) — https://en.wikipedia.org/wiki/Photosynthesis_%28disambiguation%29",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Photosynthesis",
+            "https://en.wikipedia.org/wiki/Artificial_photosynthesis",
+            "https://en.wikipedia.org/wiki/Photosynthesis_%28disambiguation%29"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T12:47:18.690068+00:00",
+        "updated_at": "2026-12-12T06:11:12.646764+00:00",
+        "learned_at": "2026-12-12T06:11:12.646764+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "What is photosynthesis?"
+    },
+    {
+        "id": 37,
+        "question": "Create a Star program",
+        "status": "APPROVED",
+        "answer": "Research findings for: Create a Star program\n\n- Order of the Sinking Star is a puzzle video game developed by Thekla, Inc. and published by Arc Games. It is the third game directed by Jonathan Blow [1]\n- a random time limit. Mike Mayfield wrote the game in the BASIC programming language for the SDS Sigma 7 mainframe computer with the goal of creating a [2]\n- Star Wars is an American media franchise created by George Lucas. The space opera saga began with the original Star Wars film (1977) and quickly became [3]\n\nSources:\n[1] Order of the Sinking Star — https://en.wikipedia.org/wiki/Order_of_the_Sinking_Star\n[2] Star Trek (1971 video game) — https://en.wikipedia.org/wiki/Star_Trek_%281971_video_game%29\n[3] Star Wars — https://en.wikipedia.org/wiki/Star_Wars",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Order_of_the_Sinking_Star",
+            "https://en.wikipedia.org/wiki/Star_Trek_%281971_video_game%29",
+            "https://en.wikipedia.org/wiki/Star_Wars"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T12:57:22.209855+00:00",
+        "updated_at": "2026-12-12T06:11:10.589901+00:00",
+        "learned_at": "2026-12-12T06:11:10.589901+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Create a Star program"
+    },
+    {
+        "id": 38,
+        "question": "Create a java program for palindrome",
+        "status": "APPROVED",
+        "answer": "Research findings for: Create a java program for palindrome\n\n- called a palindrome, which also includes the empty string and all strings of length 1. A string s=uv is said to be a rotation of t if t=vu. For example [1]\n- Relational Database Systems and Programming Languages. As part of his PhD program on information technology, he developed a Java-based simulation platform called [2]\n\nSources:\n[1] String (computer science) — https://en.wikipedia.org/wiki/String_%28computer_science%29\n[2] Madhan Karky — https://en.wikipedia.org/wiki/Madhan_Karky",
+        "sources": [
+            "https://en.wikipedia.org/wiki/String_%28computer_science%29",
+            "https://en.wikipedia.org/wiki/Madhan_Karky"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T12:58:04.862799+00:00",
+        "updated_at": "2026-12-12T06:11:09.173692+00:00",
+        "learned_at": "2026-12-12T06:11:09.173692+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Create a java program for palindrome"
+    },
+    {
+        "id": 39,
+        "question": "Whats Up",
+        "status": "APPROVED",
+        "answer": "Research findings for: Whats Up\n\n- For The Win. April 11, 2024. Retrieved April 28, 2024. \"Twitch named \"Whats up brother!\" the phrase of the year\". Dexerto. December 11, 2024. Retrieved [1]\n\nSources:\n[1] Sketch (streamer) — https://en.wikipedia.org/wiki/Sketch_%28streamer%29",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Sketch_%28streamer%29"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T13:57:00.688615+00:00",
+        "updated_at": "2026-12-12T06:11:07.144539+00:00",
+        "learned_at": "2026-12-12T06:11:07.144539+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Whats Up"
+    },
+    {
+        "id": 40,
+        "question": "Explain HTTP cookies in 2 crisp sentences.",
+        "status": "APPROVED",
+        "answer": "Research findings for: Explain HTTP cookies in 2 crisp sentences.\n\n- misconception. Fortune cookies are not authentically part of Chinese cuisine, despite their ubiquity in Chinese restaurants in the United States and other [1]\n- meaning of cotton wool in Longman Dictionary of Contemporary English - LDOCE\". www.ldoceonline.com. \"crisp: definition of crisp in Oxford dictionary (British [2]\n- bottles due to a parts failure in the manufacturing process. And in the UK, they have recalled Doritos Chili Heatwave crisps because they contain undisclosed [3]\n\nSources:\n[1] List of common misconceptions about arts and culture — https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_arts_and_culture\n[2] List of words having different meanings in American and British English (A–L) — https://en.wikipedia.org/wiki/List_of_words_having_different_meanings_in_American_and_British_English_%28A%E2%80%93L%29\n[3] Product recall — https://en.wikipedia.org/wiki/Product_recall",
+        "sources": [
+            "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_arts_and_culture",
+            "https://en.wikipedia.org/wiki/List_of_words_having_different_meanings_in_American_and_British_English_%28A%E2%80%93L%29",
+            "https://en.wikipedia.org/wiki/Product_recall"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T14:11:30.634292+00:00",
+        "updated_at": "2026-12-12T06:11:06.066964+00:00",
+        "learned_at": "2026-12-12T06:11:06.066964+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Explain HTTP cookies in 2 crisp sentences."
+    },
+    {
+        "id": 41,
+        "question": "Introduce your self",
+        "status": "APPROVED",
+        "answer": "Research findings for: Introduce your self\n\n- that an AGI system, in the pursuit of its primary goal, such as \"self-improve your capabilities\", might inadvertently develop instrumental goals that [1]\n- crimes. Whether a jurisdiction follows stand-your-ground or duty-to-retreat is just one element of its self-defense laws. Different jurisdictions allow [2]\n- Ringmaster Is Pleased to Introduce...\" (2013) with Big Ears Glenn \"Hey\" (2017) (from: January) with Human Zoo \"Aphrodite, Your Electric Sexiness\" (2019) [3]\n\nSources:\n[1] Recursive self-improvement — https://en.wikipedia.org/wiki/Recursive_self-improvement\n[2] Stand-your-ground law — https://en.wikipedia.org/wiki/Stand-your-ground_law\n[3] Will Wood — https://en.wikipedia.org/wiki/Will_Wood",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Recursive_self-improvement",
+            "https://en.wikipedia.org/wiki/Stand-your-ground_law",
+            "https://en.wikipedia.org/wiki/Will_Wood"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T14:12:25.774459+00:00",
+        "updated_at": "2026-12-12T06:11:04.419226+00:00",
+        "learned_at": "2026-12-12T06:11:04.419226+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Introduce your self"
+    },
+    {
+        "id": 42,
+        "question": "Write a Python function to check if a number is prime.",
+        "status": "APPROVED",
+        "answer": "Research findings for: Write a Python function to check if a number is prime.\n\n- The number e is a mathematical constant that is the base of the natural logarithm and exponential function. It is approximately equal to 2.718281828459045235360287471352 [1]\n- elimination, which is not a feature of all languages. C, Java, and Python are notable mainstream languages in which all function calls, including tail [2]\n\nSources:\n[1] E (mathematical constant) — https://en.wikipedia.org/wiki/E_%28mathematical_constant%29\n[2] Recursion (computer science) — https://en.wikipedia.org/wiki/Recursion_%28computer_science%29",
+        "sources": [
+            "https://en.wikipedia.org/wiki/E_%28mathematical_constant%29",
+            "https://en.wikipedia.org/wiki/Recursion_%28computer_science%29"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T14:14:02.326364+00:00",
+        "updated_at": "2026-12-12T06:11:02.063422+00:00",
+        "learned_at": "2026-12-12T06:11:02.063422+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Write a Python function to check if a number is prime."
+    },
+    {
+        "id": 43,
+        "question": "create a C++ program for palindrome",
+        "status": "APPROVED",
+        "answer": "Research findings for: create a C++ program for palindrome\n\n- A palindrome (/ˈpælɪndroʊm/) is a word, number, phrase, or other sequence of symbols that reads the same backwards as forwards, such as madam or racecar [1]\n- compared to palíndromos (παλίνδρομος), \"running back again\" (whence palindrome). There is a long history (dating at least to the fourteenth century, as with [2]\n- from Ko and \"Panikoozh\" from I). He also wrote the first palindrome song in Tamil cinema for the film Vinodhan. As of the end of 2025, he has over one [3]\n\nSources:\n[1] Palindrome — https://en.wikipedia.org/wiki/Palindrome\n[2] Anadrome — https://en.wikipedia.org/wiki/Anadrome\n[3] Madhan Karky — https://en.wikipedia.org/wiki/Madhan_Karky",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Palindrome",
+            "https://en.wikipedia.org/wiki/Anadrome",
+            "https://en.wikipedia.org/wiki/Madhan_Karky"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-11T14:22:56.346411+00:00",
+        "updated_at": "2026-12-12T06:10:58.738861+00:00",
+        "learned_at": "2026-12-12T06:10:58.738861+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "create a C++ program for palindrome"
+    },
+    {
+        "id": 44,
+        "question": "Create a Concatenated program for python",
+        "status": "PENDING_RESEARCH",
+        "answer": null,
+        "sources": [],
+        "confidence": 0.0,
+        "created_at": "2026-12-11T14:30:12.025463+00:00",
+        "updated_at": "2026-12-11T14:30:12.025463+00:00",
+        "learned_at": null,
+        "rejection_reason": null
+    },
+    {
+        "id": 45,
+        "question": "Show my calendar",
+        "status": "APPROVED",
+        "answer": "Research findings for: Show my calendar\n\n- Google Calendar is a time-management and scheduling calendar service developed by Google. It was initially created by Mike Samuel as part of his 20% project [1]\n- The Gregorian calendar is the calendar currently used in most parts of the world. It went into effect in October 1582 following the papal bull Inter gravissimas [2]\n- (ME)) is a lunisolar calendar in which the months are based on lunar months and years are based on sidereal years. The calendar is largely based on an [3]\n\nSources:\n[1] Google Calendar — https://en.wikipedia.org/wiki/Google_Calendar\n[2] Gregorian calendar — https://en.wikipedia.org/wiki/Gregorian_calendar\n[3] Burmese calendar — https://en.wikipedia.org/wiki/Burmese_calendar",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Google_Calendar",
+            "https://en.wikipedia.org/wiki/Gregorian_calendar",
+            "https://en.wikipedia.org/wiki/Burmese_calendar"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-12T06:07:03.187639+00:00",
+        "updated_at": "2026-12-12T06:10:56.010652+00:00",
+        "learned_at": "2026-12-12T06:10:56.010652+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Show my calendar"
+    },
+    {
+        "id": 46,
+        "question": "Show map for madurai",
+        "status": "APPROVED",
+        "answer": "Research findings for: Show map for madurai\n\n- Madurai International Airport (IATA: IXM, ICAO: VOMD) is an international airport in Madurai, Tamil Nadu, India. It is the fourth busiest airport by passenger [1]\n- Madurai is a major city in the Indian state of Tamil Nadu. It is the cultural capital of Tamil Nadu and the administrative headquarters of Madurai district [2]\n- historic Hindu temple located on the southern bank of the Vaigai River in Madurai, Tamil Nadu, India. It is dedicated to Meenakshi, a form of Parvati, and [3]\n\nSources:\n[1] Madurai International Airport — https://en.wikipedia.org/wiki/Madurai_International_Airport\n[2] Madurai — https://en.wikipedia.org/wiki/Madurai\n[3] Meenakshi Temple — https://en.wikipedia.org/wiki/Meenakshi_Temple",
+        "sources": [
+            "https://en.wikipedia.org/wiki/Madurai_International_Airport",
+            "https://en.wikipedia.org/wiki/Madurai",
+            "https://en.wikipedia.org/wiki/Meenakshi_Temple"
+        ],
+        "confidence": 0.68,
+        "created_at": "2026-12-12T06:07:33.512848+00:00",
+        "updated_at": "2026-12-12T06:10:54.490266+00:00",
+        "learned_at": "2026-12-12T06:10:54.490266+00:00",
+        "rejection_reason": null,
+        "promoted_topic": "Show map for madurai"
+    }
+]

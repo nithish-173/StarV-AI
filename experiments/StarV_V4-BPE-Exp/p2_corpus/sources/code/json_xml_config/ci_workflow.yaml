@@ -1,0 +1,26 @@
+name: Offline Test and Static Check Workflow
+on:
+  push:
+    branches: ["main", "experiment/*"]
+  pull_request:
+    branches: ["main"]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUTF8: "1"
+    steps:
+      - name: Check Python Version
+        run: python3 --version
+      - name: Run Lexer and Corpus Tests
+        run: python3 -B -m pytest -p no:cacheprovider experiments/StarV_V4-BPE-Exp/tests/ -q
+      - name: Verify Manifest Digests
+        run: python3 -B -c "import json; print(len(json.load(open('manifest.json'))))"
+  package-artifacts:
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build Summary Archive
+        run: tar -czf artifacts.tar.gz reports/ manifests/

@@ -1,0 +1,267 @@
+# =============================================================
+# Personal-AI  —  .gitignore
+# =============================================================
+# Keep:  all source code (.py), tests, curriculum, required
+#        runtime data (vocabulary, knowledge, training sets,
+#        active model weights), README, config JSON files.
+# Ignore: caches, venvs, secrets, logs, generated outputs,
+#         backup/candidate files, scratch dirs, IDE settings.
+# =============================================================
+
+
+# -------------------------------------------------------------
+# Python cache & compiled bytecode
+# -------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+
+# -------------------------------------------------------------
+# Virtual environments
+# -------------------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+.env/
+Lib/
+Scripts/
+
+
+# -------------------------------------------------------------
+# Secrets & environment variables
+# -------------------------------------------------------------
+.env
+.env.*
+*.env
+secrets.json
+secrets.yaml
+secrets.toml
+api_keys.json
+
+
+# -------------------------------------------------------------
+# Test / coverage caches
+# -------------------------------------------------------------
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+*.cover
+
+
+# -------------------------------------------------------------
+# Backup files generated during development
+# (*.bak, *.bak_*, *.pre_*.bak, date-stamped backups, *.tmp)
+# These are proliferated throughout ai_core/, learning/, etc.
+# -------------------------------------------------------------
+*.bak
+*.bak_*
+*.pre_*.bak
+*.tmp
+*.id_fix.tmp
+*.path_fix.tmp
+
+
+# -------------------------------------------------------------
+# IDE / editor settings
+# -------------------------------------------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+
+
+# -------------------------------------------------------------
+# OS artefacts
+# -------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+
+# -------------------------------------------------------------
+# Logs & runtime checkpoint data
+# (logs/ only holds runtime task state; keep the folder itself
+#  tracked via a .gitkeep if desired, but ignore its contents)
+# -------------------------------------------------------------
+logs/
+*.log
+
+
+# -------------------------------------------------------------
+# Runtime / generated model output directories
+# -------------------------------------------------------------
+# The 'backups/' tree holds copies of models & training data
+# that are already tracked in their canonical locations.
+backups/
+
+
+# -------------------------------------------------------------
+# Candidate & intermediate model checkpoint files
+# These are versioned iteration files; only the active weights
+# committed in ai_core/ are needed to run the application.
+#
+# KEEP (active, app-required):
+#   ai_core/personal_ai_model.pt
+#   ai_core/semantic_encoder.pt
+#   ai_core/semantic_pair_transformer_v7_10.pt  (latest active)
+#   ai_core/semantic_pair_transformer_v7_10_vocabulary.json
+#
+# IGNORE: all candidate / superseded checkpoints
+# -------------------------------------------------------------
+
+# Large main-model candidates (not the production model.pt)
+ai_core/personal_ai_model_candidate*.pt
+
+# All intermediate semantic transformer checkpoint versions
+# that have been superseded by v7_10 (the active checkpoint).
+ai_core/semantic_pair_transformer_v7.pt
+ai_core/semantic_pair_transformer_v7_[0-9].pt
+ai_core/semantic_pair_transformer_v7_[0-9]_vocabulary.json
+ai_core/semantic_pair_transformer_v7_1.pt
+ai_core/semantic_pair_transformer_v7_1_vocabulary.json
+ai_core/semantic_pair_transformer_v7_2.pt
+ai_core/semantic_pair_transformer_v7_2_vocabulary.json
+ai_core/semantic_pair_transformer_v7_3.pt
+ai_core/semantic_pair_transformer_v7_3_vocabulary.json
+ai_core/semantic_pair_transformer_v7_4.pt
+ai_core/semantic_pair_transformer_v7_4_vocabulary.json
+ai_core/semantic_pair_transformer_v7_5.pt
+ai_core/semantic_pair_transformer_v7_5_vocabulary.json
+ai_core/semantic_pair_transformer_v7_6.pt
+ai_core/semantic_pair_transformer_v7_6_vocabulary.json
+ai_core/semantic_pair_transformer_v7_6b.pt
+ai_core/semantic_pair_transformer_v7_6b_vocabulary.json
+ai_core/semantic_pair_transformer_v7_7.pt
+ai_core/semantic_pair_transformer_v7_7_vocabulary.json
+ai_core/semantic_pair_transformer_v7_8.pt
+ai_core/semantic_pair_transformer_v7_8_vocabulary.json
+ai_core/semantic_pair_transformer_v7_9.pt
+ai_core/semantic_pair_transformer_v7_9_vocabulary.json
+
+# Superseded classifier-only and expansion checkpoint versions
+ai_core/semantic_pair_transformer_v1_classifier_only.pt
+ai_core/semantic_pair_transformer_v1_expansion_training.pt
+
+# Superseded contrastive / paraphrase transformer versions
+ai_core/semantic_transformer.pt
+ai_core/semantic_transformer_contrastive_v4.pt
+ai_core/semantic_transformer_contrastive_v5.pt
+ai_core/semantic_transformer_paraphrase.pt
+ai_core/semantic_transformer_paraphrase_v2.pt
+ai_core/semantic_transformer_paraphrase_v3.pt
+ai_core/semantic_transformer_relation_v6.pt
+
+# Superseded vocabulary files for those checkpoints
+ai_core/semantic_pair_transformer_v1_classifier_only_vocabulary.json
+ai_core/semantic_pair_transformer_v1_expansion_training_vocabulary.json
+ai_core/semantic_pair_v7_vocabulary.json
+ai_core/semantic_pair_transformer_v7_vocabulary.json
+ai_core/semantic_transformer_contrastive_v4_vocabulary.json
+ai_core/semantic_transformer_contrastive_v5_vocabulary.json
+ai_core/semantic_transformer_paraphrase_vocabulary.json
+ai_core/semantic_transformer_paraphrase_v2_vocabulary.json
+ai_core/semantic_transformer_paraphrase_v3_vocabulary.json
+ai_core/semantic_transformer_relation_v6_vocabulary.json
+ai_core/semantic_transformer_vocabulary.json
+ai_core/semantic_vocabulary.json
+ai_core/semantic_vocabulary_rebuilt.json
+ai_core/semantic_vocabulary_rebuilt_metadata.json
+ai_core/semantic_vocabulary_v2.json
+
+# Rebuilt / candidate vocabulary files
+ai_core/vocabulary_candidate_v1.json
+
+
+# -------------------------------------------------------------
+# Bulk evaluation output / generated report JSON files
+# These are large, reproducible outputs — not source artefacts.
+# -------------------------------------------------------------
+learning/evaluation/*_normalization_preview.json
+learning/evaluation/*_preparation_report.json
+learning/evaluation/*_comparison.json
+learning/evaluation/semantic_duplicate_groups_v1_review.json
+learning/evaluation/unknown_questions.json
+
+# Spec / plan timestamps / reconciliation backups inside training
+learning/training/*.bak
+learning/training/*.tmp
+learning/training/*.path_fix.tmp
+
+# Tokenized-candidate intermediate data files
+learning/dataset/tokenized_data_candidate*.jsonl
+learning/dataset/candidate_examples_v*.jsonl
+learning/dataset/*tokenized_preview*.jsonl
+learning/dataset/semantic_augmentation_experimental_v1.jsonl.id_fix.tmp
+
+
+# -------------------------------------------------------------
+# AI-generated scratch / test application directories
+# Produced by the agent at runtime; not part of the project.
+# -------------------------------------------------------------
+Builder_Test_2/
+GUI_Test_Project/
+StudentApp/
+my_app/
+test_workspace/
+
+
+# -------------------------------------------------------------
+# Distribution / packaging artefacts
+# -------------------------------------------------------------
+dist/
+build/
+*.egg-info/
+*.egg
+MANIFEST
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+
+# -------------------------------------------------------------
+# Jupyter notebooks (checkpoints, not source)
+# -------------------------------------------------------------
+.ipynb_checkpoints/
+
+
+# -------------------------------------------------------------
+# Type-checker / linter caches
+# -------------------------------------------------------------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+.ruff_cache/
+
+# Private runtime data
+/security/accounts.json
+/security/session.json
+/memory/memory.json
+/memory/multi_memory.json
+
+# Generated GUI test report
+/gui_test_results.txt
+
+# Android build artifacts & local SDK config
+android-app/.gradle/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+android-app/app/src/main/assets/www/assets/
+android-app/app/src/main/assets/www/index.html
+
+# Ephemeral live market tracker cache
+/data/live_market_tracking_cache.json
+
+# Root npm packages (e.g. Supabase JS SDK)
+/node_modules/
+
+

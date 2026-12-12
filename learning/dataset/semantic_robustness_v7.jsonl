@@ -1,0 +1,49 @@
+{"text_a":"The CPU executes instructions.","text_b":"The processor runs program instructions.","label":1}
+{"text_a":"The processor performs calculations.","text_b":"The CPU carries out computations.","label":1}
+{"text_a":"The CPU handles program operations.","text_b":"The processor executes program tasks.","label":1}
+{"text_a":"The processor is responsible for instruction execution.","text_b":"The CPU executes instructions.","label":1}
+
+{"text_a":"A monitor displays visual output.","text_b":"A display shows visual information.","label":1}
+{"text_a":"The display presents images to the user.","text_b":"The monitor shows images on the screen.","label":1}
+{"text_a":"A monitor provides visual output.","text_b":"A display provides visual output.","label":1}
+{"text_a":"The screen displays graphical information.","text_b":"The monitor presents graphics.","label":1}
+
+{"text_a":"RAM temporarily holds data for running programs.","text_b":"Memory stores data needed by active applications.","label":1}
+{"text_a":"The computer uses RAM while programs are running.","text_b":"Applications use memory during execution.","label":1}
+{"text_a":"RAM provides temporary working storage.","text_b":"Memory provides temporary storage for active tasks.","label":1}
+{"text_a":"Programs use RAM for temporary data.","text_b":"Applications use memory for working data.","label":1}
+
+{"text_a":"A keyboard accepts user input.","text_b":"The keyboard is used to enter information.","label":1}
+{"text_a":"The user enters text with a keyboard.","text_b":"A keyboard provides text input.","label":1}
+{"text_a":"A keyboard sends input to the computer.","text_b":"The keyboard is an input device.","label":1}
+{"text_a":"Users type information using a keyboard.","text_b":"A keyboard allows users to enter text.","label":1}
+
+{"text_a":"An SSD stores data persistently.","text_b":"Solid-state storage keeps files after shutdown.","label":1}
+{"text_a":"The SSD provides permanent storage.","text_b":"Solid-state storage retains files.","label":1}
+{"text_a":"Files remain stored on an SSD.","text_b":"An SSD keeps data in persistent storage.","label":1}
+{"text_a":"The computer saves files on an SSD.","text_b":"Solid-state storage stores files persistently.","label":1}
+
+{"text_a":"The operating system manages computer resources.","text_b":"System software controls hardware and system resources.","label":1}
+{"text_a":"The OS manages hardware resources.","text_b":"System software manages computer hardware.","label":1}
+{"text_a":"An operating system provides system-level control.","text_b":"System software controls the computer system.","label":1}
+{"text_a":"The OS coordinates hardware and software.","text_b":"System software coordinates system resources.","label":1}
+
+{"text_a":"The CPU executes instructions.","text_b":"An SSD stores files persistently.","label":0}
+{"text_a":"A processor performs calculations.","text_b":"A keyboard accepts user input.","label":0}
+{"text_a":"A monitor displays images.","text_b":"RAM temporarily stores active data.","label":0}
+{"text_a":"A keyboard enters information.","text_b":"An SSD stores files.","label":0}
+
+{"text_a":"RAM stores temporary data.","text_b":"A printer produces paper copies.","label":0}
+{"text_a":"The operating system manages resources.","text_b":"A monitor displays visual output.","label":0}
+{"text_a":"System software manages hardware.","text_b":"A keyboard provides user input.","label":0}
+{"text_a":"An SSD provides persistent storage.","text_b":"A display presents visual information.","label":0}
+
+{"text_a":"The CPU performs computations.","text_b":"RAM holds temporary data.","label":0}
+{"text_a":"A monitor shows graphics.","text_b":"A keyboard accepts input.","label":0}
+{"text_a":"The processor executes instructions.","text_b":"System software manages hardware resources.","label":0}
+{"text_a":"An SSD stores files.","text_b":"The CPU processes instructions.","label":0}
+
+{"text_a":"A keyboard enters text.","text_b":"A monitor displays images.","label":0}
+{"text_a":"RAM supports running applications.","text_b":"An SSD provides persistent storage.","label":0}
+{"text_a":"The operating system manages resources.","text_b":"The CPU performs calculations.","label":0}
+{"text_a":"A display produces visual output.","text_b":"A printer produces paper copies.","label":0}

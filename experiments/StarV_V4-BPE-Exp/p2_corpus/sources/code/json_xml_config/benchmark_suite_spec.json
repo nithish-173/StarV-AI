@@ -1,0 +1,28 @@
+{
+  "tokenizer_benchmarks": {
+    "baseline_id": "v4_1_250k_baseline",
+    "candidate_id": "v4_bpe_32k_candidate",
+    "splits": ["train", "validation", "test"],
+    "metrics": [
+      {"name": "tamil_fertility", "target": "<= 3.2", "unit": "tokens/word"},
+      {"name": "tanglish_fertility", "target": "<= 2.3", "unit": "tokens/word"},
+      {"name": "code_bytes_per_token", "target": ">= 2.2", "unit": "bytes/token"},
+      {"name": "overall_bytes_per_token", "target": ">= 2.6", "unit": "bytes/token"},
+      {"name": "unknown_token_rate", "target": "== 0.0", "unit": "ratio"}
+    ]
+  },
+  "storage_layout": {
+    "raw_prose_dir": "p2_corpus/raw/prose",
+    "raw_code_dir": "p2_corpus/raw/code",
+    "validated_file": "p2_corpus/validated/p2_validated_records.jsonl",
+    "rejected_file": "p2_corpus/rejected/excluded_candidates.jsonl",
+    "manifest_file": "p2_corpus/manifests/p2_corpus_manifest.json",
+    "report_file": "p2_corpus/reports/p2_collection_status_report.json"
+  },
+  "environment": {
+    "python": "3.12.9",
+    "pygments": "2.21.0",
+    "network_required": false,
+    "external_ai_apis": false
+  }
+}

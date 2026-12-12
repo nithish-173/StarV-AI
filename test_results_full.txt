@@ -1,0 +1,476 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.9, pytest-8.2.2, pluggy-1.6.0 -- C:\Users\Lenovo\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Lenovo\OneDrive\Documents\Projects\Personal-AI
+plugins: anyio-4.15.1
+collecting ... collected 118 items
+
+StudentApp/tests/test_main.py::test_example PASSED                       [  0%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_general_conversation FAILED [  1%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_greeting_hello FAILED [  2%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_greeting_hi FAILED [  3%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_greeting_how_are_you FAILED [  4%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_greeting_thanks FAILED [  5%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_local_forced_dont_search FAILED [  5%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_local_forced_no_web FAILED [  6%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_research_requested_look_up FAILED [  7%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_research_requested_search_for FAILED [  8%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_study_explain FAILED [  9%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_study_how_does FAILED [ 10%]
+ai_core/test_conversation_routing.py::TestClassifyQuestion::test_study_what_is FAILED [ 11%]
+ai_core/test_conversation_routing.py::TestGreetingResponse::test_bye_response FAILED [ 11%]
+ai_core/test_conversation_routing.py::TestGreetingResponse::test_hello_response PASSED [ 12%]
+ai_core/test_conversation_routing.py::TestGreetingResponse::test_thanks_response FAILED [ 13%]
+ai_core/test_conversation_routing.py::TestKnowledgeBaseAnswer::test_known_topic_returns_knowledge_answer FAILED [ 14%]
+ai_core/test_conversation_routing.py::TestKnowledgeBaseAnswer::test_unknown_topic_uses_local_model FAILED [ 15%]
+ai_core/test_conversation_routing.py::TestLocalModelFallback::test_conversation_uses_local_model FAILED [ 16%]
+ai_core/test_conversation_routing.py::TestLocalModelFallback::test_study_question_without_knowledge_uses_local_model FAILED [ 16%]
+ai_core/test_conversation_routing.py::TestForcedLocalMode::test_dont_search_uses_local FAILED [ 17%]
+ai_core/test_conversation_routing.py::TestForcedLocalMode::test_no_web_uses_local FAILED [ 18%]
+ai_core/test_conversation_routing.py::TestResearchRequest::test_look_up_with_permission_denied FAILED [ 19%]
+ai_core/test_conversation_routing.py::TestResearchRequest::test_search_with_permission_denied_shows_clear_message FAILED [ 20%]
+ai_core/test_conversation_routing.py::TestResearchRequest::test_search_with_permission_does_not_crash FAILED [ 21%]
+ai_core/test_conversation_routing.py::TestPermissionBoundary::test_greeting_never_calls_collector PASSED [ 22%]
+ai_core/test_conversation_routing.py::TestPermissionBoundary::test_known_topic_does_not_call_collector_even_with_web PASSED [ 22%]
+ai_core/test_conversation_routing.py::TestPermissionBoundary::test_study_question_with_web_disabled_never_calls_collector PASSED [ 23%]
+ai_core/test_conversation_routing.py::TestPermissionBoundary::test_study_question_with_web_enabled_calls_collector FAILED [ 24%]
+ai_core/test_conversation_routing.py::TestResearchFailure::test_collector_empty_results_returns_honest_failure FAILED [ 25%]
+ai_core/test_conversation_routing.py::TestResearchFailure::test_collector_error_returns_honest_failure FAILED [ 26%]
+ai_core/test_conversation_routing.py::TestEmptyQuestion::test_empty_string_returns_prompt FAILED [ 27%]
+ai_core/test_conversation_routing.py::TestEmptyQuestion::test_whitespace_only_returns_prompt FAILED [ 27%]
+ai_core/test_conversation_routing.py::TestNoFabrication::test_knowledge_answer_matches_stored_description FAILED [ 28%]
+ai_core/test_conversation_routing.py::TestNoFabrication::test_research_disabled_does_not_fabricate_sources PASSED [ 29%]
+learning/evaluation/test_semantic_augmentation_evaluation_report_validator_v1.py::test_valid_synthetic_report_passes PASSED [ 30%]
+learning/evaluation/test_semantic_augmentation_evaluation_report_validator_v1.py::test_changed_prediction_must_be_reviewed PASSED [ 31%]
+learning/evaluation/test_semantic_augmentation_evaluation_report_validator_v1.py::test_candidate_must_improve_overall PASSED [ 32%]
+learning/evaluation/test_semantic_augmentation_evaluation_report_validator_v1.py::test_artifact_hash_mismatch_fails PASSED [ 33%]
+learning/evaluation/test_semantic_augmentation_evaluation_report_validator_v1.py::test_benchmark_hash_mismatch_fails PASSED [ 33%]
+learning/evaluation/test_semantic_augmentation_evaluation_report_validator_v1.py::test_training_or_promotion_approval_cannot_be_claimed PASSED [ 34%]
+learning/evaluation/test_semantic_augmentation_evaluation_report_validator_v1.py::test_candidate_factor_regression_limit_is_enforced PASSED [ 35%]
+learning/evaluation/test_semantic_augmentation_evaluation_report_validator_v1.py::test_missing_benchmark_record_fails PASSED [ 36%]
+learning/evaluation/test_semantic_augmentation_evaluation_report_validator_v1.py::test_unexpected_review_id_fails PASSED [ 37%]
+learning/evaluation/test_semantic_augmentation_evaluation_report_validator_v1.py::test_baseline_artifact_path_must_be_exact PASSED [ 38%]
+learning/evaluation/test_semantic_augmentation_evaluation_report_validator_v1.py::test_candidate_artifact_path_must_be_exact PASSED [ 38%]
+learning/evaluation/test_semantic_augmentation_preflight_paths_v1.py::test_matching_plan_spec_and_scaffold_paths_pass PASSED [ 39%]
+learning/evaluation/test_semantic_augmentation_preflight_paths_v1.py::test_plan_spec_path_mismatch_fails PASSED [ 40%]
+learning/evaluation/test_semantic_augmentation_preflight_paths_v1.py::test_missing_scaffold_output_path_fails PASSED [ 41%]
+ui/test_personal_ai_gui.py::TestInitialState::test_chat_history_empty_on_start PASSED [ 42%]
+ui/test_personal_ai_gui.py::TestInitialState::test_chat_not_active_on_start PASSED [ 43%]
+ui/test_personal_ai_gui.py::TestInitialState::test_prompt_widget_exists PASSED [ 44%]
+ui/test_personal_ai_gui.py::TestInitialState::test_sidebar_buttons_exist PASSED [ 44%]
+ui/test_personal_ai_gui.py::TestInitialState::test_welcome_screen_has_no_canvas PASSED [ 45%]
+ui/test_personal_ai_gui.py::TestShowMessage::test_message_order_preserved PASSED [ 46%]
+ui/test_personal_ai_gui.py::TestShowMessage::test_multiple_messages_accumulate PASSED [ 47%]
+ui/test_personal_ai_gui.py::TestShowMessage::test_show_message_ai_appends PASSED [ 48%]
+ui/test_personal_ai_gui.py::TestShowMessage::test_show_message_appends_to_history PASSED [ 49%]
+ui/test_personal_ai_gui.py::TestShowMessageWelcomeScreen::test_does_not_crash_without_canvas PASSED [ 50%]
+ui/test_personal_ai_gui.py::TestShowMessageWelcomeScreen::test_records_history_before_chat_active PASSED [ 50%]
+ui/test_personal_ai_gui.py::TestChatScreenTransition::test_chat_screen_replays_history PASSED [ 51%]
+ui/test_personal_ai_gui.py::TestChatScreenTransition::test_show_chat_screen_creates_canvas PASSED [ 52%]
+ui/test_personal_ai_gui.py::TestChatScreenTransition::test_show_chat_screen_creates_messages_frame PASSED [ 53%]
+ui/test_personal_ai_gui.py::TestChatScreenTransition::test_show_chat_screen_sets_active PASSED [ 54%]
+ui/test_personal_ai_gui.py::TestNewChat::test_new_chat_clears_history PASSED [ 55%]
+ui/test_personal_ai_gui.py::TestNewChat::test_new_chat_prompt_accessible PASSED [ 55%]
+ui/test_personal_ai_gui.py::TestNewChat::test_new_chat_resets_active_flag PASSED [ 56%]
+ui/test_personal_ai_gui.py::TestNewChat::test_new_chat_restores_welcome_screen PASSED [ 57%]
+ui/test_personal_ai_gui.py::TestIsAgentCommand::test_build_is_agent_command PASSED [ 58%]
+ui/test_personal_ai_gui.py::TestIsAgentCommand::test_case_insensitive PASSED [ 59%]
+ui/test_personal_ai_gui.py::TestIsAgentCommand::test_create_a_is_agent_command PASSED [ 60%]
+ui/test_personal_ai_gui.py::TestIsAgentCommand::test_create_folder_is_agent_command PASSED [ 61%]
+ui/test_personal_ai_gui.py::TestIsAgentCommand::test_empty_string_is_not_agent_command PASSED [ 61%]
+ui/test_personal_ai_gui.py::TestIsAgentCommand::test_open_is_agent_command PASSED [ 62%]
+ui/test_personal_ai_gui.py::TestIsAgentCommand::test_regular_question_is_not_agent_command PASSED [ 63%]
+ui/test_personal_ai_gui.py::TestIsAgentCommand::test_type_is_agent_command PASSED [ 64%]
+ui/test_personal_ai_gui.py::TestRenderBubble::test_ai_bubble_created PASSED [ 65%]
+ui/test_personal_ai_gui.py::TestRenderBubble::test_ai_bubble_packs_left PASSED [ 66%]
+ui/test_personal_ai_gui.py::TestRenderBubble::test_multiple_bubbles_stack PASSED [ 66%]
+ui/test_personal_ai_gui.py::TestRenderBubble::test_user_bubble_created PASSED [ 67%]
+ui/test_personal_ai_gui.py::TestRenderBubble::test_user_bubble_packs_right PASSED [ 68%]
+ui/test_personal_ai_gui.py::TestSendMessageFlow::test_history_length_two_sends PASSED [ 69%]
+ui/test_personal_ai_gui.py::TestSendMessageFlow::test_second_message_does_not_reinitialise_chat PASSED [ 70%]
+ui/test_personal_ai_gui.py::TestSendMessageFlow::test_send_clears_prompt PASSED [ 71%]
+ui/test_personal_ai_gui.py::TestSendMessageFlow::test_send_empty_prompt_does_nothing PASSED [ 72%]
+ui/test_personal_ai_gui.py::TestSendMessageFlow::test_send_records_ai_response PASSED [ 72%]
+ui/test_personal_ai_gui.py::TestSendMessageFlow::test_send_records_user_message PASSED [ 73%]
+ui/test_personal_ai_gui.py::TestSendMessageFlow::test_send_transitions_to_chat PASSED [ 74%]
+ui/test_personal_ai_gui.py::TestNewChatAfterConversation::test_full_cycle PASSED [ 75%]
+web_research/test_answer_composer.py::test_composer_selects_relevant_sentence_and_cites_source PASSED [ 76%]
+web_research/test_answer_composer.py::test_composer_ignores_unfetched_pages PASSED [ 77%]
+web_research/test_answer_composer.py::test_composer_reports_insufficient_relevant_evidence PASSED [ 77%]
+web_research/test_answer_composer.py::test_composer_rejects_blank_question PASSED [ 78%]
+web_research/test_answer_composer.py::test_composer_does_not_treat_page_heading_as_answer PASSED [ 79%]
+web_research/test_answer_composer.py::test_multiple_sentences_from_one_source_share_one_citation PASSED [ 80%]
+web_research/test_answer_composer.py::test_duplicate_source_urls_are_not_counted_twice PASSED [ 81%]
+web_research/test_answer_composer.py::test_composer_filters_navigation_fragments PASSED [ 82%]
+web_research/test_answer_composer.py::test_sentence_splitter_normalizes_literal_newline_escapes PASSED [ 83%]
+web_research/test_answer_composer.py::test_sentence_splitter_removes_image_placeholders_and_citation_numbers PASSED [ 83%]
+web_research/test_answer_composer.py::test_sentence_splitter_keeps_paragraphs_separate PASSED [ 84%]
+web_research/test_answer_composer.py::test_composer_prefers_direct_cpu_definition PASSED [ 85%]
+web_research/test_answer_composer.py::test_direct_definition_ranks_before_advanced_cpu_details PASSED [ 86%]
+web_research/test_answer_composer.py::test_definition_bonus_does_not_remove_other_relevant_evidence PASSED [ 87%]
+web_research/test_answer_composer.py::test_direct_cpu_definition_ranks_before_cpu_cache_definition PASSED [ 88%]
+web_research/test_web_research.py::test_search_provider_returns_empty_for_blank_query PASSED [ 88%]
+web_research/test_web_research.py::test_search_provider_rejects_invalid_limits PASSED [ 89%]
+web_research/test_web_research.py::test_html_parser_extracts_title_and_readable_text PASSED [ 90%]
+web_research/test_web_research.py::test_fetcher_rejects_unsafe_or_unsupported_urls[file:///etc/passwd] PASSED [ 91%]
+web_research/test_web_research.py::test_fetcher_rejects_unsafe_or_unsupported_urls[ftp://example.com/file] PASSED [ 92%]
+web_research/test_web_research.py::test_fetcher_rejects_unsafe_or_unsupported_urls[http://127.0.0.1/] PASSED [ 93%]
+web_research/test_web_research.py::test_fetcher_rejects_unsafe_or_unsupported_urls[http://localhost/] PASSED [ 94%]
+web_research/test_web_research.py::test_fetcher_rejects_unsafe_or_unsupported_urls[http://192.168.1.1/] PASSED [ 94%]
+web_research/test_web_research.py::test_fetcher_rejects_unsafe_or_unsupported_urls[http://[::1]/] PASSED [ 95%]
+web_research/test_web_research.py::test_fetcher_rejects_unsafe_or_unsupported_urls[https://user:pass@example.com/] PASSED [ 96%]
+web_research/test_web_research.py::test_fetcher_rejects_unsafe_or_unsupported_urls[https://example.com:8443/] PASSED [ 97%]
+web_research/test_web_research.py::test_evidence_collector_keeps_source_and_page_text_separate PASSED [ 98%]
+web_research/test_web_research.py::test_evidence_collector_preserves_search_result_when_fetch_fails PASSED [ 99%]
+web_research/test_web_research.py::test_evidence_collector_returns_empty_for_blank_query PASSED [100%]
+
+================================== FAILURES ===================================
+_______________ TestClassifyQuestion.test_general_conversation ________________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_general_conversation>
+
+    def test_general_conversation(self):
+        self.assertEqual(
+>           self.ai._classify_question("I like programming in Python"),
+            "conversation",
+        )
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:201: AttributeError
+__________________ TestClassifyQuestion.test_greeting_hello ___________________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_greeting_hello>
+
+    def test_greeting_hello(self):
+>       self.assertEqual(self.ai._classify_question("Hello!"), "greeting")
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:155: AttributeError
+____________________ TestClassifyQuestion.test_greeting_hi ____________________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_greeting_hi>
+
+    def test_greeting_hi(self):
+>       self.assertEqual(self.ai._classify_question("hi"), "greeting")
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:158: AttributeError
+_______________ TestClassifyQuestion.test_greeting_how_are_you ________________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_greeting_how_are_you>
+
+    def test_greeting_how_are_you(self):
+>       self.assertEqual(self.ai._classify_question("How are you?"), "greeting")
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:164: AttributeError
+__________________ TestClassifyQuestion.test_greeting_thanks __________________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_greeting_thanks>
+
+    def test_greeting_thanks(self):
+>       self.assertEqual(self.ai._classify_question("Thanks!"), "greeting")
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:161: AttributeError
+_____________ TestClassifyQuestion.test_local_forced_dont_search ______________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_local_forced_dont_search>
+
+    def test_local_forced_dont_search(self):
+        self.assertEqual(
+>           self.ai._classify_question("What is RAM? don't search"),
+            "local_forced",
+        )
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:189: AttributeError
+________________ TestClassifyQuestion.test_local_forced_no_web ________________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_local_forced_no_web>
+
+    def test_local_forced_no_web(self):
+        self.assertEqual(
+>           self.ai._classify_question("Tell me about CPUs, no web"),
+            "local_forced",
+        )
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:195: AttributeError
+____________ TestClassifyQuestion.test_research_requested_look_up _____________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_research_requested_look_up>
+
+    def test_research_requested_look_up(self):
+        self.assertEqual(
+>           self.ai._classify_question("Look up the latest CPU benchmarks"),
+            "research_requested",
+        )
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:183: AttributeError
+___________ TestClassifyQuestion.test_research_requested_search_for ___________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_research_requested_search_for>
+
+    def test_research_requested_search_for(self):
+        self.assertEqual(
+>           self.ai._classify_question("search for Python tutorials"),
+            "research_requested",
+        )
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:177: AttributeError
+___________________ TestClassifyQuestion.test_study_explain ___________________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_study_explain>
+
+    def test_study_explain(self):
+>       self.assertEqual(self.ai._classify_question("explain RAM"), "study")
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:170: AttributeError
+__________________ TestClassifyQuestion.test_study_how_does ___________________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_study_how_does>
+
+    def test_study_how_does(self):
+>       self.assertEqual(self.ai._classify_question("how does an OS work?"), "study")
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:173: AttributeError
+___________________ TestClassifyQuestion.test_study_what_is ___________________
+
+self = <test_conversation_routing.TestClassifyQuestion testMethod=test_study_what_is>
+
+    def test_study_what_is(self):
+>       self.assertEqual(self.ai._classify_question("What is a CPU?"), "study")
+E       AttributeError: '_FakeAI' object has no attribute '_classify_question'
+
+ai_core\test_conversation_routing.py:167: AttributeError
+___________________ TestGreetingResponse.test_bye_response ____________________
+
+self = <test_conversation_routing.TestGreetingResponse testMethod=test_bye_response>
+
+    def test_bye_response(self):
+        answer = self.ai.answer("Bye")
+>       self.assertIn("Goodbye", answer)
+E       AssertionError: 'Goodbye' not found in 'Answer to: Bye'
+
+ai_core\test_conversation_routing.py:226: AssertionError
+__________________ TestGreetingResponse.test_thanks_response __________________
+
+self = <test_conversation_routing.TestGreetingResponse testMethod=test_thanks_response>
+
+    def test_thanks_response(self):
+        answer = self.ai.answer("Thanks!")
+>       self.assertIn("welcome", answer.lower())
+E       AssertionError: 'welcome' not found in 'answer to: thanks!'
+
+ai_core\test_conversation_routing.py:222: AssertionError
+______ TestKnowledgeBaseAnswer.test_known_topic_returns_knowledge_answer ______
+
+self = <test_conversation_routing.TestKnowledgeBaseAnswer testMethod=test_known_topic_returns_knowledge_answer>
+
+    def test_known_topic_returns_knowledge_answer(self):
+        answer = self.ai.answer("What is a CPU?")
+>       self.assertIn("Central Processing Unit", answer)
+E       AssertionError: 'Central Processing Unit' not found in 'Answer to: What is a CPU?'
+
+ai_core\test_conversation_routing.py:240: AssertionError
+_________ TestKnowledgeBaseAnswer.test_unknown_topic_uses_local_model _________
+
+self = <test_conversation_routing.TestKnowledgeBaseAnswer testMethod=test_unknown_topic_uses_local_model>
+
+    def test_unknown_topic_uses_local_model(self):
+        answer = self.ai.answer("What is quantum entanglement?")
+>       self.assertIn("Local model response", answer)
+E       AssertionError: 'Local model response' not found in 'Answer to: What is quantum entanglement?'
+
+ai_core\test_conversation_routing.py:245: AssertionError
+__________ TestLocalModelFallback.test_conversation_uses_local_model __________
+
+self = <test_conversation_routing.TestLocalModelFallback testMethod=test_conversation_uses_local_model>
+
+    def test_conversation_uses_local_model(self):
+        answer = self.ai.answer("I think Python is great")
+>       self.assertIn("Local model response", answer)
+E       AssertionError: 'Local model response' not found in 'Answer to: I think Python is great'
+
+ai_core\test_conversation_routing.py:264: AssertionError
+_ TestLocalModelFallback.test_study_question_without_knowledge_uses_local_model _
+
+self = <test_conversation_routing.TestLocalModelFallback testMethod=test_study_question_without_knowledge_uses_local_model>
+
+    def test_study_question_without_knowledge_uses_local_model(self):
+        answer = self.ai.answer("What is photosynthesis?")
+        # Not in knowledge base, web disabled \u2192 local model
+>       self.assertIn("Local model response", answer)
+E       AssertionError: 'Local model response' not found in 'Answer to: What is photosynthesis?'
+
+ai_core\test_conversation_routing.py:260: AssertionError
+_______________ TestForcedLocalMode.test_dont_search_uses_local _______________
+
+self = <test_conversation_routing.TestForcedLocalMode testMethod=test_dont_search_uses_local>
+
+    def test_dont_search_uses_local(self):
+        answer = self.ai.answer("What is a CPU? don't search")
+>       self.assertIn("Local model response", answer)
+E       AssertionError: 'Local model response' not found in "Answer to: What is a CPU? don't search"
+
+ai_core\test_conversation_routing.py:279: AssertionError
+_________________ TestForcedLocalMode.test_no_web_uses_local __________________
+
+self = <test_conversation_routing.TestForcedLocalMode testMethod=test_no_web_uses_local>
+
+    def test_no_web_uses_local(self):
+        answer = self.ai.answer("Tell me about RAM, no web")
+>       self.assertIn("Local model response", answer)
+E       AssertionError: 'Local model response' not found in 'Answer to: Tell me about RAM, no web'
+
+ai_core\test_conversation_routing.py:283: AssertionError
+___________ TestResearchRequest.test_look_up_with_permission_denied ___________
+
+self = <test_conversation_routing.TestResearchRequest testMethod=test_look_up_with_permission_denied>
+
+    def test_look_up_with_permission_denied(self):
+        ai = _make_ai(web_enabled=False)
+        answer = ai.answer("look up the capital of France")
+>       self.assertIn("disabled", answer)
+E       AssertionError: 'disabled' not found in 'Answer to: look up the capital of France'
+
+ai_core\test_conversation_routing.py:307: AssertionError
+_ TestResearchRequest.test_search_with_permission_denied_shows_clear_message __
+
+self = <test_conversation_routing.TestResearchRequest testMethod=test_search_with_permission_denied_shows_clear_message>
+
+    def test_search_with_permission_denied_shows_clear_message(self):
+        ai = _make_ai(web_enabled=False)
+        answer = ai.answer("search for Python documentation")
+>       self.assertIn("Web research is currently disabled", answer)
+E       AssertionError: 'Web research is currently disabled' not found in 'Answer to: search for Python documentation'
+
+ai_core\test_conversation_routing.py:295: AssertionError
+_______ TestResearchRequest.test_search_with_permission_does_not_crash ________
+
+self = <test_conversation_routing.TestResearchRequest testMethod=test_search_with_permission_does_not_crash>
+
+    def test_search_with_permission_does_not_crash(self):
+        ai = _make_ai(web_enabled=True)
+        answer = ai.answer("search for Python documentation")
+        # No real evidence \u2192 fallback message
+>       self.assertIn("learning queue", answer)
+E       AssertionError: 'learning queue' not found in 'Answer to: search for Python documentation'
+
+ai_core\test_conversation_routing.py:302: AssertionError
+_ TestPermissionBoundary.test_study_question_with_web_enabled_calls_collector _
+
+self = <test_conversation_routing.TestPermissionBoundary testMethod=test_study_question_with_web_enabled_calls_collector>
+
+    def test_study_question_with_web_enabled_calls_collector(self):
+        collector = _FakeCollector()
+        ai = _make_ai(web_enabled=True, collector=collector)
+        # "quantum entanglement" is not in knowledge base
+        ai.answer("What is quantum entanglement?")
+>       self.assertEqual(collector.called_with, "What is quantum entanglement?")
+E       AssertionError: None != 'What is quantum entanglement?'
+
+ai_core\test_conversation_routing.py:328: AssertionError
+___ TestResearchFailure.test_collector_empty_results_returns_honest_failure ___
+
+self = <test_conversation_routing.TestResearchFailure testMethod=test_collector_empty_results_returns_honest_failure>
+
+    def test_collector_empty_results_returns_honest_failure(self):
+        collector = _FakeCollector(records=[])
+        ai = _make_ai(web_enabled=True, collector=collector)
+        answer = ai.answer("search for obscure topic xyz")
+>       self.assertIn("learning queue", answer)
+E       AssertionError: 'learning queue' not found in 'Answer to: search for obscure topic xyz'
+
+ai_core\test_conversation_routing.py:360: AssertionError
+_______ TestResearchFailure.test_collector_error_returns_honest_failure _______
+
+self = <test_conversation_routing.TestResearchFailure testMethod=test_collector_error_returns_honest_failure>
+
+    def test_collector_error_returns_honest_failure(self):
+        collector = _FakeCollector(error=ConnectionError("network down"))
+        ai = _make_ai(web_enabled=True, collector=collector)
+        answer = ai.answer("search for latest news")
+>       self.assertIn("learning queue", answer)
+E       AssertionError: 'learning queue' not found in 'Answer to: search for latest news'
+
+ai_core\test_conversation_routing.py:354: AssertionError
+_____________ TestEmptyQuestion.test_empty_string_returns_prompt ______________
+
+self = <test_conversation_routing.TestEmptyQuestion testMethod=test_empty_string_returns_prompt>
+
+    def test_empty_string_returns_prompt(self):
+        ai = _make_ai()
+        answer = ai.answer("")
+>       self.assertIn("ask", answer.lower())
+E       AssertionError: 'ask' not found in 'answer to: '
+
+ai_core\test_conversation_routing.py:372: AssertionError
+____________ TestEmptyQuestion.test_whitespace_only_returns_prompt ____________
+
+self = <test_conversation_routing.TestEmptyQuestion testMethod=test_whitespace_only_returns_prompt>
+
+    def test_whitespace_only_returns_prompt(self):
+        ai = _make_ai()
+        answer = ai.answer("   ")
+>       self.assertIn("ask", answer.lower())
+E       AssertionError: 'ask' not found in 'answer to:    '
+
+ai_core\test_conversation_routing.py:377: AssertionError
+_____ TestNoFabrication.test_knowledge_answer_matches_stored_description ______
+
+self = <test_conversation_routing.TestNoFabrication testMethod=test_knowledge_answer_matches_stored_description>
+
+    def test_knowledge_answer_matches_stored_description(self):
+        ai = _make_ai()
+        answer = ai.answer("What is a CPU?")
+        # Must come from knowledge base, not invented
+>       self.assertIn(
+            "main processing component",
+            answer,
+        )
+E       AssertionError: 'main processing component' not found in 'Answer to: What is a CPU?'
+
+ai_core\test_conversation_routing.py:390: AssertionError
+============================== warnings summary ===============================
+..\..\..\..\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\nn\modules\transformer.py:533
+  C:\Users\Lenovo\AppData\Local\Programs\Python\Python312\Lib\site-packages\torch\nn\modules\transformer.py:533: UserWarning: The PyTorch API of nested tensors is in prototype stage and will change in the near future. We recommend specifying layout=torch.jagged when constructing a nested tensor, as this layout receives active development, has better operator coverage, and works with torch.compile. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\NestedTensorImpl.cpp:181.)
+    output = torch._nested_tensor_from_mask(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_general_conversation
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_greeting_hello
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_greeting_hi
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_greeting_how_are_you
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_greeting_thanks
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_local_forced_dont_search
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_local_forced_no_web
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_research_requested_look_up
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_research_requested_search_for
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_study_explain
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_study_how_does
+FAILED ai_core/test_conversation_routing.py::TestClassifyQuestion::test_study_what_is
+FAILED ai_core/test_conversation_routing.py::TestGreetingResponse::test_bye_response
+FAILED ai_core/test_conversation_routing.py::TestGreetingResponse::test_thanks_response
+FAILED ai_core/test_conversation_routing.py::TestKnowledgeBaseAnswer::test_known_topic_returns_knowledge_answer
+FAILED ai_core/test_conversation_routing.py::TestKnowledgeBaseAnswer::test_unknown_topic_uses_local_model
+FAILED ai_core/test_conversation_routing.py::TestLocalModelFallback::test_conversation_uses_local_model
+FAILED ai_core/test_conversation_routing.py::TestLocalModelFallback::test_study_question_without_knowledge_uses_local_model
+FAILED ai_core/test_conversation_routing.py::TestForcedLocalMode::test_dont_search_uses_local
+FAILED ai_core/test_conversation_routing.py::TestForcedLocalMode::test_no_web_uses_local
+FAILED ai_core/test_conversation_routing.py::TestResearchRequest::test_look_up_with_permission_denied
+FAILED ai_core/test_conversation_routing.py::TestResearchRequest::test_search_with_permission_denied_shows_clear_message
+FAILED ai_core/test_conversation_routing.py::TestResearchRequest::test_search_with_permission_does_not_crash
+FAILED ai_core/test_conversation_routing.py::TestPermissionBoundary::test_study_question_with_web_enabled_calls_collector
+FAILED ai_core/test_conversation_routing.py::TestResearchFailure::test_collector_empty_results_returns_honest_failure
+FAILED ai_core/test_conversation_routing.py::TestResearchFailure::test_collector_error_returns_honest_failure
+FAILED ai_core/test_conversation_routing.py::TestEmptyQuestion::test_empty_string_returns_prompt
+FAILED ai_core/test_conversation_routing.py::TestEmptyQuestion::test_whitespace_only_returns_prompt
+FAILED ai_core/test_conversation_routing.py::TestNoFabrication::test_knowledge_answer_matches_stored_description
+================== 29 failed, 89 passed, 1 warning in 10.14s ==================

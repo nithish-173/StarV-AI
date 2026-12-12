@@ -1,0 +1,79 @@
+{
+  "manifest_version": "v1",
+  "source_proposal": "learning\\dataset\\semantic_augmentation_proposal_v1_revised.jsonl",
+  "purpose": "Track candidate review decisions without merging candidates into training data.",
+  "training_approved": false,
+  "independent_ground_truth_verified": false,
+  "records": [
+    {
+      "source_pair_id": "manual_cpu_synonym_001",
+      "sentence_a": "The processor executes instructions.",
+      "sentence_b": "The CPU executes instructions.",
+      "proposed_label": "SAME",
+      "review_decision": "PROVISIONALLY_ACCEPT",
+      "review_rationale": "CPU and processor refer to the same entity in this context.",
+      "augmentation_type": "synonym_equivalence",
+      "derived_from": null
+    },
+    {
+      "source_pair_id": "manual_ram_synonym_001",
+      "sentence_a": "Main memory temporarily stores data.",
+      "sentence_b": "RAM temporarily stores data.",
+      "proposed_label": "SAME",
+      "review_decision": "PROVISIONALLY_ACCEPT",
+      "review_rationale": "RAM and main memory describe the same temporary-storage function here.",
+      "augmentation_type": "synonym_equivalence",
+      "derived_from": null
+    },
+    {
+      "source_pair_id": "manual_os_narrowed_001",
+      "sentence_a": "The operating system manages hardware resources.",
+      "sentence_b": "The operating system controls hardware resources.",
+      "proposed_label": "SAME",
+      "review_decision": "PROVISIONALLY_ACCEPT",
+      "review_rationale": "Same subject and closely related actions; retain as a contextual paraphrase candidate.",
+      "augmentation_type": "narrowed_paraphrase",
+      "derived_from": null
+    },
+    {
+      "source_pair_id": "manual_hard_negative_001",
+      "sentence_a": "The display presents visual information.",
+      "sentence_b": "The keyboard accepts user input.",
+      "proposed_label": "DIFFERENT",
+      "review_decision": "PROVISIONALLY_ACCEPT",
+      "review_rationale": "Display output and keyboard input describe different primary functions.",
+      "augmentation_type": "hard_negative",
+      "derived_from": null
+    },
+    {
+      "source_pair_id": "manual_cpu_synonym_001_reversed",
+      "sentence_a": "The CPU executes instructions.",
+      "sentence_b": "The processor executes instructions.",
+      "proposed_label": "SAME",
+      "review_decision": "PROVISIONALLY_ACCEPT",
+      "review_rationale": "Reversed order of the CPU/processor SAME candidate.",
+      "augmentation_type": "reversed_pair",
+      "derived_from": "manual_cpu_synonym_001"
+    },
+    {
+      "source_pair_id": "manual_ram_synonym_001_reversed",
+      "sentence_a": "RAM temporarily stores data.",
+      "sentence_b": "Main memory temporarily stores data.",
+      "proposed_label": "SAME",
+      "review_decision": "PROVISIONALLY_ACCEPT",
+      "review_rationale": "Reversed order of the RAM/main-memory SAME candidate.",
+      "augmentation_type": "reversed_pair",
+      "derived_from": "manual_ram_synonym_001"
+    },
+    {
+      "source_pair_id": "manual_os_narrowed_001_reversed",
+      "sentence_a": "The operating system controls hardware resources.",
+      "sentence_b": "The operating system manages hardware resources.",
+      "proposed_label": "SAME",
+      "review_decision": "PROVISIONALLY_ACCEPT",
+      "review_rationale": "Reversed order of the narrowed operating-system paraphrase candidate.",
+      "augmentation_type": "reversed_pair",
+      "derived_from": "manual_os_narrowed_001"
+    }
+  ]
+}

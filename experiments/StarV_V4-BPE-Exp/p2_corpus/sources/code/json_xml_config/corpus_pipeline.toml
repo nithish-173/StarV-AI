@@ -1,0 +1,33 @@
+[pipeline]
+name = "multilingual-corpus-prep"
+revision = 3
+offline_only = true
+
+[tokenizer]
+type = "byte-level-bpe"
+vocab_size = 32768
+special_tokens = ["<PAD>", "<UNK>", "<BOS>", "<EOS>", "<USER>", "<ASSISTANT>", "<SYSTEM>"]
+
+[splits]
+train_ratio = 0.90
+validation_ratio = 0.05
+test_ratio = 0.05
+enforce_document_isolation = true
+
+[quotas.prose]
+english_general_knowledge_communication = 20000
+english_science_technology = 15000
+tamil = 20000
+tanglish = 20000
+cs_technical_explanations = 15000
+reasoning_instructions = 10000
+
+[quotas.code]
+python = 4000
+c_cpp_java = 4000
+javascript_html_css = 3000
+sql_database = 2000
+json_xml_config = 2000
+shell = 2000
+algorithms_pseudocode = 2000
+paths_operators_identifiers = 1000

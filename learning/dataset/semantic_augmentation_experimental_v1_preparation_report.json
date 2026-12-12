@@ -1,0 +1,11 @@
+{
+  "dataset_version": "semantic_augmentation_experimental_v1",
+  "records": 7,
+  "same": 6,
+  "different": 1,
+  "source_artifacts_validated": true,
+  "training_approved": false,
+  "independent_ground_truth_verified": false,
+  "reversed_pairs_are_derived_examples": true,
+  "purpose": "Isolated experimental candidate dataset; not yet approved for training."
+}

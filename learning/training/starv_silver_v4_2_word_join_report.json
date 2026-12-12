@@ -1,0 +1,36 @@
+{
+  "version": "v4.2",
+  "version_name": "Starv Silver-4",
+  "stage": "separate_words_to_joined_sentences",
+  "vocab_size": 500000,
+  "pretrain_sequences": 12073,
+  "start_val_loss": 9.1082,
+  "end_val_loss": 7.1588,
+  "end_val_ppl": 1285.36,
+  "sft_samples": 258,
+  "sft_unk_count": 120,
+  "sft_history": [
+    {
+      "epoch": 1,
+      "train_loss": 4.478,
+      "heldout_loss": 7.6363,
+      "heldout_ppl": 2072.05,
+      "seconds": 46.2
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.9932,
+      "heldout_loss": 7.4553,
+      "heldout_ppl": 1729.03,
+      "seconds": 45.4
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.309,
+      "heldout_loss": 7.3834,
+      "heldout_ppl": 1609.05,
+      "seconds": 43.8
+    }
+  ],
+  "total_seconds": 23380.0
+}

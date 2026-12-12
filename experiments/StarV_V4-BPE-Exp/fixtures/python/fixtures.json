@@ -1,0 +1,109 @@
+{
+  "fixture_group": "python",
+  "spec_version": "P1_V1.3",
+  "fixtures": [
+    {
+      "fixture_id": "py_01_fstring_basic",
+      "test_groups": ["fstring_normalization", "determinism", "source_offsets", "full_reconstruction"],
+      "language": "python",
+      "dialect": null,
+      "source": "f\"hello {name}\"",
+      "expected_status": "PASS",
+      "expected_lexer_version": "3.12.9",
+      "expected_grammar_version": null,
+      "expected_normalization_version": "1.3.0",
+      "expected_classification": ["CODE"],
+      "expected_code_lexical_token_count": 6,
+      "expected_prose_word_count": 0,
+      "expected_tokens": [
+        {"category": "TEMPLATE_OR_FSTRING_BOUNDARY", "text": "f\"", "start": 0, "end": 2},
+        {"category": "STRING_LITERAL", "text": "hello ", "start": 2, "end": 8},
+        {"category": "INTERPOLATION_BOUNDARY", "text": "{", "start": 8, "end": 9},
+        {"category": "IDENTIFIER", "text": "name", "start": 9, "end": 13},
+        {"category": "INTERPOLATION_BOUNDARY", "text": "}", "start": 13, "end": 14},
+        {"category": "TEMPLATE_OR_FSTRING_BOUNDARY", "text": "\"", "start": 14, "end": 15}
+      ]
+    },
+    {
+      "fixture_id": "py_02_fstring_escaped_braces",
+      "test_groups": ["fstring_normalization", "canonical_consistency"],
+      "language": "python",
+      "dialect": null,
+      "source": "f\"{{lit}} {x + 1}\"",
+      "expected_status": "PASS",
+      "expected_lexer_version": "3.12.9",
+      "expected_grammar_version": null,
+      "expected_normalization_version": "1.3.0",
+      "expected_classification": ["CODE"],
+      "expected_code_lexical_token_count": 8,
+      "expected_prose_word_count": 0,
+      "expected_tokens": [
+        {"category": "TEMPLATE_OR_FSTRING_BOUNDARY", "text": "f\"", "start": 0, "end": 2},
+        {"category": "STRING_LITERAL", "text": "{{lit}} ", "start": 2, "end": 10},
+        {"category": "INTERPOLATION_BOUNDARY", "text": "{", "start": 10, "end": 11},
+        {"category": "IDENTIFIER", "text": "x", "start": 11, "end": 12},
+        {"category": "OPERATOR", "text": "+", "start": 13, "end": 14},
+        {"category": "NUMERIC_LITERAL", "text": "1", "start": 15, "end": 16},
+        {"category": "INTERPOLATION_BOUNDARY", "text": "}", "start": 16, "end": 17},
+        {"category": "TEMPLATE_OR_FSTRING_BOUNDARY", "text": "\"", "start": 17, "end": 18}
+      ]
+    },
+    {
+      "fixture_id": "py_03_unicode_comment_string_coalesce",
+      "test_groups": ["unicode_identifiers", "whitespace_comment_exclusion", "strings_and_literals"],
+      "language": "python",
+      "dialect": null,
+      "source": "விலை = 10 + 2.5 # cmt\ns = \"hello world\"",
+      "expected_status": "PASS",
+      "expected_lexer_version": "3.12.9",
+      "expected_grammar_version": null,
+      "expected_normalization_version": "1.3.0",
+      "expected_classification": ["CODE", "COMMENT"],
+      "expected_code_lexical_token_count": 8,
+      "expected_prose_word_count": 0,
+      "expected_tokens": [
+        {"category": "IDENTIFIER", "text": "விலை", "start": 0, "end": 4},
+        {"category": "OPERATOR", "text": "=", "start": 5, "end": 6},
+        {"category": "NUMERIC_LITERAL", "text": "10", "start": 7, "end": 9},
+        {"category": "OPERATOR", "text": "+", "start": 10, "end": 11},
+        {"category": "NUMERIC_LITERAL", "text": "2.5", "start": 12, "end": 15},
+        {"category": "IDENTIFIER", "text": "s", "start": 22, "end": 23},
+        {"category": "OPERATOR", "text": "=", "start": 24, "end": 25},
+        {"category": "STRING_LITERAL", "text": "\"hello world\"", "start": 26, "end": 39}
+      ]
+    },
+    {
+      "fixture_id": "py_04_negative_number",
+      "test_groups": ["json_negative_number", "strings_and_literals"],
+      "language": "python",
+      "dialect": null,
+      "source": "-2.5",
+      "expected_status": "PASS",
+      "expected_lexer_version": "3.12.9",
+      "expected_grammar_version": null,
+      "expected_normalization_version": "1.3.0",
+      "expected_classification": ["CODE"],
+      "expected_code_lexical_token_count": 2,
+      "expected_prose_word_count": 0,
+      "expected_tokens": [
+        {"category": "OPERATOR", "text": "-", "start": 0, "end": 1},
+        {"category": "NUMERIC_LITERAL", "text": "2.5", "start": 1, "end": 4}
+      ]
+    },
+    {
+      "fixture_id": "py_05_incomplete_unclosed_string",
+      "test_groups": ["invalid_incomplete_syntax"],
+      "language": "python",
+      "dialect": null,
+      "source": "def f():\n    return \"unclosed",
+      "expected_status": "INVALID_INPUT",
+      "expected_lexer_version": "2.21.0",
+      "expected_grammar_version": null,
+      "expected_normalization_version": "1.3.0",
+      "expected_classification": ["CODE"],
+      "expected_code_lexical_token_count": null,
+      "expected_prose_word_count": 0,
+      "expected_tokens": []
+    }
+  ]
+}

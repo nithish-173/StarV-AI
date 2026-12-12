@@ -1,0 +1,106 @@
+{
+  "lesson": {
+    "id": "T0_01",
+    "track": "technology",
+    "level": "T0",
+    "subject": "Computer Components",
+    "title": "Introduction to Computer Components",
+
+    "prerequisites": [],
+
+    "learning_objectives": [
+      "Understand what a computer is",
+      "Identify the major components of a computer",
+      "Understand the basic purpose of each component"
+    ],
+
+    "concepts": [
+      {
+        "name": "CPU",
+        "description": "The CPU processes instructions and performs calculations."
+      },
+      {
+        "name": "RAM",
+        "description": "RAM temporarily stores data and programs that are currently being used."
+      },
+      {
+        "name": "Storage",
+        "description": "Storage keeps data and programs for long-term use."
+      },
+      {
+        "name": "Input",
+        "description": "Input devices allow users to provide information to a computer."
+      },
+      {
+        "name": "Output",
+        "description": "Output devices present information produced by a computer."
+      }
+    ],
+
+    "examples": [
+      {
+        "component": "CPU",
+        "examples": ["Intel Core", "AMD Ryzen"]
+      },
+      {
+        "component": "RAM",
+        "examples": ["8 GB RAM", "16 GB RAM"]
+      },
+      {
+        "component": "Storage",
+        "examples": ["SSD", "HDD"]
+      },
+      {
+        "component": "Input",
+        "examples": ["Keyboard", "Mouse", "Microphone"]
+      },
+      {
+        "component": "Output",
+        "examples": ["Monitor", "Speaker", "Printer"]
+      }
+    ],
+
+    "practice_questions": [
+      {
+        "question": "What does CPU stand for?",
+        "answer": "Central Processing Unit"
+      },
+      {
+        "question": "What is the main purpose of RAM?",
+        "answer": "To temporarily store data and programs currently being used."
+      },
+      {
+        "question": "Give two examples of storage devices.",
+        "answer": "SSD and HDD"
+      }
+    ],
+
+    "test": {
+      "passing_score": 80,
+      "questions": [
+        {
+          "question": "Which component processes instructions?",
+          "answer": "CPU"
+        },
+        {
+          "question": "Which component temporarily stores data currently being used?",
+          "answer": "RAM"
+        },
+        {
+          "question": "Which is a storage device?",
+          "answer": "SSD"
+        },
+        {
+          "question": "Which is an input device?",
+          "answer": "Keyboard"
+        },
+        {
+          "question": "Which is an output device?",
+          "answer": "Monitor"
+        }
+      ]
+    },
+
+    "difficulty": "beginner"
+  }
+}

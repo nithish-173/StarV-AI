@@ -1,0 +1,20 @@
+{"review_id": 41, "text_a": "Arithmetic operations are handled by the CPU.", "text_b": "The CPU coordinates instruction execution.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 42, "text_a": "Arithmetic operations are handled by the CPU.", "text_b": "The processor controls the execution of instructions.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 43, "text_a": "Arithmetic operations are handled by the CPU.", "text_b": "Instruction execution is coordinated by the CPU.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 44, "text_a": "Arithmetic operations are handled by the CPU.", "text_b": "The central processing unit manages instruction processing.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 45, "text_a": "The central processing unit performs calculations.", "text_b": "The CPU coordinates instruction execution.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 46, "text_a": "The central processing unit performs calculations.", "text_b": "The processor controls the execution of instructions.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 47, "text_a": "The central processing unit performs calculations.", "text_b": "Instruction execution is coordinated by the CPU.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 48, "text_a": "The central processing unit performs calculations.", "text_b": "The central processing unit manages instruction processing.", "category": "CPU", "label": 0, "review_status": "PENDING"}
+{"review_id": 49, "text_a": "The display presents visual information.", "text_b": "Display resolution determines the number of pixels shown.", "category": "Display", "label": 0, "review_status": "PENDING"}
+{"review_id": 50, "text_a": "The display presents visual information.", "text_b": "Screen resolution specifies the pixel dimensions of an image.", "category": "Display", "label": 0, "review_status": "PENDING"}
+{"review_id": 51, "text_a": "The display presents visual information.", "text_b": "The number of displayed pixels is determined by resolution.", "category": "Display", "label": 0, "review_status": "PENDING"}
+{"review_id": 52, "text_a": "The display presents visual information.", "text_b": "Resolution defines the pixel dimensions of a display.", "category": "Display", "label": 0, "review_status": "PENDING"}
+{"review_id": 53, "text_a": "The screen shows visual content to the user.", "text_b": "Display resolution determines the number of pixels shown.", "category": "Display", "label": 0, "review_status": "PENDING"}
+{"review_id": 54, "text_a": "The screen shows visual content to the user.", "text_b": "Screen resolution specifies the pixel dimensions of an image.", "category": "Display", "label": 0, "review_status": "PENDING"}
+{"review_id": 55, "text_a": "The screen shows visual content to the user.", "text_b": "The number of displayed pixels is determined by resolution.", "category": "Display", "label": 0, "review_status": "PENDING"}
+{"review_id": 56, "text_a": "The screen shows visual content to the user.", "text_b": "Resolution defines the pixel dimensions of a display.", "category": "Display", "label": 0, "review_status": "PENDING"}
+{"review_id": 57, "text_a": "Visual information is presented on the display.", "text_b": "Display resolution determines the number of pixels shown.", "category": "Display", "label": 0, "review_status": "PENDING"}
+{"review_id": 58, "text_a": "Visual information is presented on the display.", "text_b": "Screen resolution specifies the pixel dimensions of an image.", "category": "Display", "label": 0, "review_status": "PENDING"}
+{"review_id": 59, "text_a": "Visual information is presented on the display.", "text_b": "The number of displayed pixels is determined by resolution.", "category": "Display", "label": 0, "review_status": "PENDING"}
+{"review_id": 60, "text_a": "Visual information is presented on the display.", "text_b": "Resolution defines the pixel dimensions of a display.", "category": "Display", "label": 0, "review_status": "PENDING"}

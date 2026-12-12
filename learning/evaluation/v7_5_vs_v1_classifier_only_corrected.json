@@ -1,0 +1,874 @@
+{
+  "experiment": "V7.5 vs V1 classifier-only prediction comparison",
+  "benchmark_records": 48,
+  "benchmark_identical": true,
+  "threshold": 0.5,
+  "training_performed": false,
+  "checkpoints_modified": false,
+  "overall": {
+    "v7_5": {
+      "correct": 37,
+      "total": 48,
+      "accuracy_percent": 77.08
+    },
+    "v1_classifier_only": {
+      "correct": 38,
+      "total": 48,
+      "accuracy_percent": 79.17
+    }
+  },
+  "prediction_agreement": 47,
+  "prediction_changes": 1,
+  "correctness_transition": {
+    "both_correct": 37,
+    "v7_5_only_correct": 0,
+    "v1_only_correct": 1,
+    "both_wrong": 10
+  },
+  "by_category": {
+    "CPU": {
+      "v7_5": {
+        "correct": 6,
+        "total": 8,
+        "accuracy_percent": 75.0
+      },
+      "v1_classifier_only": {
+        "correct": 6,
+        "total": 8,
+        "accuracy_percent": 75.0
+      }
+    },
+    "DISPLAY": {
+      "v7_5": {
+        "correct": 7,
+        "total": 8,
+        "accuracy_percent": 87.5
+      },
+      "v1_classifier_only": {
+        "correct": 7,
+        "total": 8,
+        "accuracy_percent": 87.5
+      }
+    },
+    "KEYBOARD": {
+      "v7_5": {
+        "correct": 8,
+        "total": 8,
+        "accuracy_percent": 100.0
+      },
+      "v1_classifier_only": {
+        "correct": 8,
+        "total": 8,
+        "accuracy_percent": 100.0
+      }
+    },
+    "OS": {
+      "v7_5": {
+        "correct": 5,
+        "total": 8,
+        "accuracy_percent": 62.5
+      },
+      "v1_classifier_only": {
+        "correct": 6,
+        "total": 8,
+        "accuracy_percent": 75.0
+      }
+    },
+    "RAM": {
+      "v7_5": {
+        "correct": 4,
+        "total": 8,
+        "accuracy_percent": 50.0
+      },
+      "v1_classifier_only": {
+        "correct": 4,
+        "total": 8,
+        "accuracy_percent": 50.0
+      }
+    },
+    "SSD": {
+      "v7_5": {
+        "correct": 7,
+        "total": 8,
+        "accuracy_percent": 87.5
+      },
+      "v1_classifier_only": {
+        "correct": 7,
+        "total": 8,
+        "accuracy_percent": 87.5
+      }
+    }
+  },
+  "by_factor": {
+    "BOTH_UNSEEN": {
+      "v7_5": {
+        "correct": 6,
+        "total": 6,
+        "accuracy_percent": 100.0
+      },
+      "v1_classifier_only": {
+        "correct": 6,
+        "total": 6,
+        "accuracy_percent": 100.0
+      }
+    },
+    "DIFFERENT_CONTROL": {
+      "v7_5": {
+        "correct": 4,
+        "total": 6,
+        "accuracy_percent": 66.67
+      },
+      "v1_classifier_only": {
+        "correct": 5,
+        "total": 6,
+        "accuracy_percent": 83.33
+      }
+    },
+    "KNOWN_BASELINE": {
+      "v7_5": {
+        "correct": 5,
+        "total": 6,
+        "accuracy_percent": 83.33
+      },
+      "v1_classifier_only": {
+        "correct": 5,
+        "total": 6,
+        "accuracy_percent": 83.33
+      }
+    },
+    "REVERSED": {
+      "v7_5": {
+        "correct": 2,
+        "total": 6,
+        "accuracy_percent": 33.33
+      },
+      "v1_classifier_only": {
+        "correct": 2,
+        "total": 6,
+        "accuracy_percent": 33.33
+      }
+    },
+    "SEEN_ENTITY_UNSEEN_RELATION": {
+      "v7_5": {
+        "correct": 6,
+        "total": 6,
+        "accuracy_percent": 100.0
+      },
+      "v1_classifier_only": {
+        "correct": 6,
+        "total": 6,
+        "accuracy_percent": 100.0
+      }
+    },
+    "UNSEEN_ENTITY": {
+      "v7_5": {
+        "correct": 5,
+        "total": 6,
+        "accuracy_percent": 83.33
+      },
+      "v1_classifier_only": {
+        "correct": 5,
+        "total": 6,
+        "accuracy_percent": 83.33
+      }
+    },
+    "UNSEEN_ENTITY_SEEN_RELATION": {
+      "v7_5": {
+        "correct": 3,
+        "total": 6,
+        "accuracy_percent": 50.0
+      },
+      "v1_classifier_only": {
+        "correct": 3,
+        "total": 6,
+        "accuracy_percent": 50.0
+      }
+    },
+    "UNSEEN_RELATION": {
+      "v7_5": {
+        "correct": 6,
+        "total": 6,
+        "accuracy_percent": 100.0
+      },
+      "v1_classifier_only": {
+        "correct": 6,
+        "total": 6,
+        "accuracy_percent": 100.0
+      }
+    }
+  },
+  "records": [
+    {
+      "id": "known_001",
+      "category": "CPU",
+      "factor": "KNOWN_BASELINE",
+      "sentence_a": "The CPU executes instructions.",
+      "sentence_b": "The processor carries out instructions.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9988834261894226,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.998040497303009,
+      "v1_correct": true
+    },
+    {
+      "id": "known_002",
+      "category": "DISPLAY",
+      "factor": "KNOWN_BASELINE",
+      "sentence_a": "The display shows visual information.",
+      "sentence_b": "The monitor presents visual information.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9976951479911804,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.996055006980896,
+      "v1_correct": true
+    },
+    {
+      "id": "known_003",
+      "category": "RAM",
+      "factor": "KNOWN_BASELINE",
+      "sentence_a": "RAM temporarily stores data.",
+      "sentence_b": "Memory temporarily holds data.",
+      "label": 1,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.4552372097969055,
+      "v7_5_correct": false,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.3773457705974579,
+      "v1_correct": false
+    },
+    {
+      "id": "known_004",
+      "category": "KEYBOARD",
+      "factor": "KNOWN_BASELINE",
+      "sentence_a": "The keyboard accepts user input.",
+      "sentence_b": "The keyboard receives input from the user.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9938421249389648,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9897973537445068,
+      "v1_correct": true
+    },
+    {
+      "id": "known_005",
+      "category": "SSD",
+      "factor": "KNOWN_BASELINE",
+      "sentence_a": "The SSD stores files.",
+      "sentence_b": "The storage drive keeps files.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9989527463912964,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9981650710105896,
+      "v1_correct": true
+    },
+    {
+      "id": "known_006",
+      "category": "OS",
+      "factor": "KNOWN_BASELINE",
+      "sentence_a": "The operating system manages hardware.",
+      "sentence_b": "System software controls hardware resources.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9991963505744934,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9985621571540833,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_001",
+      "category": "CPU",
+      "factor": "UNSEEN_ENTITY",
+      "sentence_a": "The processor executes instructions.",
+      "sentence_b": "The CPU carries out instructions.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9983572363853455,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9971727132797241,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_002",
+      "category": "DISPLAY",
+      "factor": "UNSEEN_ENTITY",
+      "sentence_a": "The screen presents visual information.",
+      "sentence_b": "The monitor displays visual information.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9929500818252563,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9884176850318909,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_003",
+      "category": "RAM",
+      "factor": "UNSEEN_ENTITY",
+      "sentence_a": "Main memory temporarily holds data.",
+      "sentence_b": "RAM temporarily keeps data.",
+      "label": 1,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.35170087218284607,
+      "v7_5_correct": false,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.2875320017337799,
+      "v1_correct": false
+    },
+    {
+      "id": "entity_004",
+      "category": "KEYBOARD",
+      "factor": "UNSEEN_ENTITY",
+      "sentence_a": "The input device receives user input.",
+      "sentence_b": "The keyboard accepts user input.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9559456706047058,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9320108890533447,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_005",
+      "category": "SSD",
+      "factor": "UNSEEN_ENTITY",
+      "sentence_a": "The solid-state drive stores files.",
+      "sentence_b": "The SSD keeps files.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9974400997161865,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9956409931182861,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_006",
+      "category": "OS",
+      "factor": "UNSEEN_ENTITY",
+      "sentence_a": "The system software manages hardware.",
+      "sentence_b": "The operating system controls hardware resources.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9960764050483704,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.993317723274231,
+      "v1_correct": true
+    },
+    {
+      "id": "relation_001",
+      "category": "CPU",
+      "factor": "UNSEEN_RELATION",
+      "sentence_a": "The CPU is responsible for instruction processing.",
+      "sentence_b": "The processor handles instruction execution.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.999413013458252,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9989155530929565,
+      "v1_correct": true
+    },
+    {
+      "id": "relation_002",
+      "category": "DISPLAY",
+      "factor": "UNSEEN_RELATION",
+      "sentence_a": "The display provides a visual output.",
+      "sentence_b": "The monitor gives visual output.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.8842818737030029,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.8313045501708984,
+      "v1_correct": true
+    },
+    {
+      "id": "relation_003",
+      "category": "RAM",
+      "factor": "UNSEEN_RELATION",
+      "sentence_a": "RAM provides temporary working storage.",
+      "sentence_b": "Memory acts as temporary working storage.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9993226528167725,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9987760186195374,
+      "v1_correct": true
+    },
+    {
+      "id": "relation_004",
+      "category": "KEYBOARD",
+      "factor": "UNSEEN_RELATION",
+      "sentence_a": "The keyboard is used to enter information.",
+      "sentence_b": "The input device allows information entry.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9994370341300964,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9989516735076904,
+      "v1_correct": true
+    },
+    {
+      "id": "relation_005",
+      "category": "SSD",
+      "factor": "UNSEEN_RELATION",
+      "sentence_a": "The SSD provides persistent data storage.",
+      "sentence_b": "The storage drive maintains data permanently.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9992572665214539,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9986571073532104,
+      "v1_correct": true
+    },
+    {
+      "id": "relation_006",
+      "category": "OS",
+      "factor": "UNSEEN_RELATION",
+      "sentence_a": "The operating system coordinates hardware resources.",
+      "sentence_b": "System software coordinates hardware components.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9991338849067688,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9984594583511353,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_seen_relation_unseen_001",
+      "category": "CPU",
+      "factor": "SEEN_ENTITY_UNSEEN_RELATION",
+      "sentence_a": "The CPU is responsible for instruction execution.",
+      "sentence_b": "The processor handles the execution of instructions.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9994063377380371,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9988960027694702,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_seen_relation_unseen_002",
+      "category": "DISPLAY",
+      "factor": "SEEN_ENTITY_UNSEEN_RELATION",
+      "sentence_a": "The display provides visual output.",
+      "sentence_b": "The monitor gives visual output.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9020487666130066,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.8561925292015076,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_seen_relation_unseen_003",
+      "category": "RAM",
+      "factor": "SEEN_ENTITY_UNSEEN_RELATION",
+      "sentence_a": "RAM provides temporary working storage.",
+      "sentence_b": "Memory acts as temporary storage.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9992077946662903,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9985766410827637,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_seen_relation_unseen_004",
+      "category": "KEYBOARD",
+      "factor": "SEEN_ENTITY_UNSEEN_RELATION",
+      "sentence_a": "The keyboard allows information entry.",
+      "sentence_b": "The input device is used to enter information.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.999406099319458,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9989032745361328,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_seen_relation_unseen_005",
+      "category": "SSD",
+      "factor": "SEEN_ENTITY_UNSEEN_RELATION",
+      "sentence_a": "The SSD maintains persistent storage.",
+      "sentence_b": "The storage drive keeps data permanently.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9987987279891968,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9978826642036438,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_seen_relation_unseen_006",
+      "category": "OS",
+      "factor": "SEEN_ENTITY_UNSEEN_RELATION",
+      "sentence_a": "The operating system coordinates hardware resources.",
+      "sentence_b": "System software coordinates hardware components.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9991338849067688,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9984594583511353,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_unseen_relation_seen_001",
+      "category": "CPU",
+      "factor": "UNSEEN_ENTITY_SEEN_RELATION",
+      "sentence_a": "The processor executes instructions.",
+      "sentence_b": "The CPU executes instructions.",
+      "label": 1,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.04579085484147072,
+      "v7_5_correct": false,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.038267575204372406,
+      "v1_correct": false
+    },
+    {
+      "id": "entity_unseen_relation_seen_002",
+      "category": "DISPLAY",
+      "factor": "UNSEEN_ENTITY_SEEN_RELATION",
+      "sentence_a": "The screen shows visual information.",
+      "sentence_b": "The monitor shows visual information.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9984354376792908,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9973026514053345,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_unseen_relation_seen_003",
+      "category": "RAM",
+      "factor": "UNSEEN_ENTITY_SEEN_RELATION",
+      "sentence_a": "Main memory temporarily stores data.",
+      "sentence_b": "RAM temporarily stores data.",
+      "label": 1,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.05013807490468025,
+      "v7_5_correct": false,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.04192722961306572,
+      "v1_correct": false
+    },
+    {
+      "id": "entity_unseen_relation_seen_004",
+      "category": "KEYBOARD",
+      "factor": "UNSEEN_ENTITY_SEEN_RELATION",
+      "sentence_a": "The input device accepts user input.",
+      "sentence_b": "The keyboard accepts user input.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9837391376495361,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9738041758537292,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_unseen_relation_seen_005",
+      "category": "SSD",
+      "factor": "UNSEEN_ENTITY_SEEN_RELATION",
+      "sentence_a": "The solid-state drive stores files.",
+      "sentence_b": "The SSD stores files.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9926006197929382,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9877424240112305,
+      "v1_correct": true
+    },
+    {
+      "id": "entity_unseen_relation_seen_006",
+      "category": "OS",
+      "factor": "UNSEEN_ENTITY_SEEN_RELATION",
+      "sentence_a": "System software manages hardware.",
+      "sentence_b": "The operating system manages hardware.",
+      "label": 1,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.002599346451461315,
+      "v7_5_correct": false,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.002304559340700507,
+      "v1_correct": false
+    },
+    {
+      "id": "both_unseen_001",
+      "category": "CPU",
+      "factor": "BOTH_UNSEEN",
+      "sentence_a": "The processing unit handles program instructions.",
+      "sentence_b": "The processor performs instruction processing.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.976924479007721,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9631763100624084,
+      "v1_correct": true
+    },
+    {
+      "id": "both_unseen_002",
+      "category": "DISPLAY",
+      "factor": "BOTH_UNSEEN",
+      "sentence_a": "The visual panel produces image output.",
+      "sentence_b": "The screen provides visual output.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9981114864349365,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.996749997138977,
+      "v1_correct": true
+    },
+    {
+      "id": "both_unseen_003",
+      "category": "RAM",
+      "factor": "BOTH_UNSEEN",
+      "sentence_a": "Working memory holds temporary information.",
+      "sentence_b": "Main memory provides temporary data storage.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9992362260818481,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9986238479614258,
+      "v1_correct": true
+    },
+    {
+      "id": "both_unseen_004",
+      "category": "KEYBOARD",
+      "factor": "BOTH_UNSEEN",
+      "sentence_a": "The typing device enables information entry.",
+      "sentence_b": "The input device allows text entry.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9993448853492737,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9988020658493042,
+      "v1_correct": true
+    },
+    {
+      "id": "both_unseen_005",
+      "category": "SSD",
+      "factor": "BOTH_UNSEEN",
+      "sentence_a": "The solid-state storage preserves files.",
+      "sentence_b": "The storage device retains data persistently.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9994433522224426,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9989700317382812,
+      "v1_correct": true
+    },
+    {
+      "id": "both_unseen_006",
+      "category": "OS",
+      "factor": "BOTH_UNSEEN",
+      "sentence_a": "The system layer controls hardware resources.",
+      "sentence_b": "The operating environment coordinates hardware.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9245668649673462,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.8847034573554993,
+      "v1_correct": true
+    },
+    {
+      "id": "reversed_001",
+      "category": "CPU",
+      "factor": "REVERSED",
+      "sentence_a": "The processor executes instructions.",
+      "sentence_b": "The CPU executes instructions.",
+      "label": 1,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.04579085484147072,
+      "v7_5_correct": false,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.038267575204372406,
+      "v1_correct": false
+    },
+    {
+      "id": "reversed_002",
+      "category": "DISPLAY",
+      "factor": "REVERSED",
+      "sentence_a": "The monitor displays visual information.",
+      "sentence_b": "The display shows visual information.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9983282685279846,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9971191883087158,
+      "v1_correct": true
+    },
+    {
+      "id": "reversed_003",
+      "category": "RAM",
+      "factor": "REVERSED",
+      "sentence_a": "Memory temporarily stores data.",
+      "sentence_b": "RAM temporarily stores data.",
+      "label": 1,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.0018611035775393248,
+      "v7_5_correct": false,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.0017138631083071232,
+      "v1_correct": false
+    },
+    {
+      "id": "reversed_004",
+      "category": "KEYBOARD",
+      "factor": "REVERSED",
+      "sentence_a": "The keyboard accepts user input.",
+      "sentence_b": "The input device accepts user input.",
+      "label": 1,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9990357160568237,
+      "v7_5_correct": true,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9982960820198059,
+      "v1_correct": true
+    },
+    {
+      "id": "reversed_005",
+      "category": "SSD",
+      "factor": "REVERSED",
+      "sentence_a": "The storage drive stores files.",
+      "sentence_b": "The SSD stores files.",
+      "label": 1,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.46982938051223755,
+      "v7_5_correct": false,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.39067816734313965,
+      "v1_correct": false
+    },
+    {
+      "id": "reversed_006",
+      "category": "OS",
+      "factor": "REVERSED",
+      "sentence_a": "System software manages hardware.",
+      "sentence_b": "The operating system manages hardware.",
+      "label": 1,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.002599346451461315,
+      "v7_5_correct": false,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.002304559340700507,
+      "v1_correct": false
+    },
+    {
+      "id": "different_001",
+      "category": "CPU",
+      "factor": "DIFFERENT_CONTROL",
+      "sentence_a": "The CPU executes instructions.",
+      "sentence_b": "RAM temporarily stores data.",
+      "label": 0,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.001863015117123723,
+      "v7_5_correct": true,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.0016935911262407899,
+      "v1_correct": true
+    },
+    {
+      "id": "different_002",
+      "category": "DISPLAY",
+      "factor": "DIFFERENT_CONTROL",
+      "sentence_a": "The display presents visual information.",
+      "sentence_b": "The keyboard accepts user input.",
+      "label": 0,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.9381501078605652,
+      "v7_5_correct": false,
+      "v1_prediction": 1,
+      "v1_probability_same": 0.9076715707778931,
+      "v1_correct": false
+    },
+    {
+      "id": "different_003",
+      "category": "RAM",
+      "factor": "DIFFERENT_CONTROL",
+      "sentence_a": "RAM stores temporary data.",
+      "sentence_b": "The SSD stores files permanently.",
+      "label": 0,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.012348207645118237,
+      "v7_5_correct": true,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.01084809098392725,
+      "v1_correct": true
+    },
+    {
+      "id": "different_004",
+      "category": "KEYBOARD",
+      "factor": "DIFFERENT_CONTROL",
+      "sentence_a": "The keyboard receives user input.",
+      "sentence_b": "The display shows visual information.",
+      "label": 0,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.10762212425470352,
+      "v7_5_correct": true,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.08739042282104492,
+      "v1_correct": true
+    },
+    {
+      "id": "different_005",
+      "category": "SSD",
+      "factor": "DIFFERENT_CONTROL",
+      "sentence_a": "The SSD provides persistent storage.",
+      "sentence_b": "The CPU processes instructions.",
+      "label": 0,
+      "v7_5_prediction": 0,
+      "v7_5_probability_same": 0.034846894443035126,
+      "v7_5_correct": true,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.02965369075536728,
+      "v1_correct": true
+    },
+    {
+      "id": "different_006",
+      "category": "OS",
+      "factor": "DIFFERENT_CONTROL",
+      "sentence_a": "System software manages hardware.",
+      "sentence_b": "The monitor presents visual information.",
+      "label": 0,
+      "v7_5_prediction": 1,
+      "v7_5_probability_same": 0.509729266166687,
+      "v7_5_correct": false,
+      "v1_prediction": 0,
+      "v1_probability_same": 0.42546743154525757,
+      "v1_correct": true
+    }
+  ]
+}
